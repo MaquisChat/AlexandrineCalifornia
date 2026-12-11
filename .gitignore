@@ -1,0 +1,25 @@
+# Generated scene/GIS/build artifacts (regenerate from data + tools)
+/build/
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+*.blend1
+*.blend2
+
+# Research originals may have redistribution restrictions.
+/research/originals/
+
+# Unreal generated and machine-local files
+**/Binaries/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/.vs/
+**/*.sln
+**/*.suo
+**/*.xcworkspace/
+**/*.xcodeproj/
+**/Content/Maps/
+**/Content/Generated/
+**/Content/PrototypeAssets/

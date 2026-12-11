@@ -1,0 +1,765 @@
+{
+  "schema_version": 1,
+  "scene_id": "highland_stage0",
+  "title": "Hollywood and Highland \u2014 Stage 0 geometry prototype",
+  "target_date": "circa January 1939 (provisional)",
+  "historical_status": "Synthetic dimension and massing study; not a measured 1939 reconstruction.",
+  "coordinate_system": {
+    "geographic_origin": {
+      "longitude": -118.338695,
+      "latitude": 34.101545
+    },
+    "projected_crs": "EPSG:32611",
+    "local_axes": "X=grid east,Y=grid north,Z=up",
+    "units": "metres",
+    "origin_status": "approximate modern intersection anchor from G01",
+    "elevation_status": "synthetic flat ground; elevation datum not established"
+  },
+  "bounds_m": [
+    -70,
+    -95,
+    180,
+    95
+  ],
+  "spawn": {
+    "position_m": [
+      -35,
+      -6,
+      0.85
+    ],
+    "heading_deg": 0
+  },
+  "primitives": [
+    {
+      "id": "ground",
+      "name": "Ground datum (synthetic)",
+      "kind": "ground",
+      "center_m": [
+        55,
+        0,
+        -0.6
+      ],
+      "size_m": [
+        250,
+        190,
+        1
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.64,
+        0.68,
+        0.59
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "road_highland",
+      "name": "Highland road experiment",
+      "kind": "road",
+      "center_m": [
+        0,
+        0,
+        -0.12
+      ],
+      "size_m": [
+        24,
+        180,
+        0.24
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.16,
+        0.19,
+        0.2
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "road_hollywood_w",
+      "name": "Hollywood west approach",
+      "kind": "road",
+      "center_m": [
+        -36,
+        0,
+        -0.12
+      ],
+      "size_m": [
+        48,
+        24,
+        0.24
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.16,
+        0.19,
+        0.2
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "road_hollywood_e",
+      "name": "Hollywood east prototype",
+      "kind": "road",
+      "center_m": [
+        91,
+        0,
+        -0.12
+      ],
+      "size_m": [
+        158,
+        24,
+        0.24
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.16,
+        0.19,
+        0.2
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "sidewalk_ne",
+      "name": "Sidewalk placeholder ne",
+      "kind": "sidewalk",
+      "center_m": [
+        91,
+        17,
+        0.08
+      ],
+      "size_m": [
+        158,
+        10,
+        0.16
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.72,
+        0.68,
+        0.57
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "sidewalk_se",
+      "name": "Sidewalk placeholder se",
+      "kind": "sidewalk",
+      "center_m": [
+        91,
+        -17,
+        0.08
+      ],
+      "size_m": [
+        158,
+        10,
+        0.16
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.72,
+        0.68,
+        0.57
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "sidewalk_nw",
+      "name": "Sidewalk placeholder nw",
+      "kind": "sidewalk",
+      "center_m": [
+        -36,
+        17,
+        0.08
+      ],
+      "size_m": [
+        48,
+        10,
+        0.16
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.72,
+        0.68,
+        0.57
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "sidewalk_sw",
+      "name": "Sidewalk placeholder sw",
+      "kind": "sidewalk",
+      "center_m": [
+        -36,
+        -17,
+        0.08
+      ],
+      "size_m": [
+        48,
+        10,
+        0.16
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.72,
+        0.68,
+        0.57
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "sidewalk_n_e",
+      "name": "Sidewalk placeholder n_e",
+      "kind": "sidewalk",
+      "center_m": [
+        17,
+        56,
+        0.08
+      ],
+      "size_m": [
+        10,
+        68,
+        0.16
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.72,
+        0.68,
+        0.57
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "sidewalk_n_w",
+      "name": "Sidewalk placeholder n_w",
+      "kind": "sidewalk",
+      "center_m": [
+        -17,
+        56,
+        0.08
+      ],
+      "size_m": [
+        10,
+        68,
+        0.16
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.72,
+        0.68,
+        0.57
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "sidewalk_s_e",
+      "name": "Sidewalk placeholder s_e",
+      "kind": "sidewalk",
+      "center_m": [
+        17,
+        -56,
+        0.08
+      ],
+      "size_m": [
+        10,
+        68,
+        0.16
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.72,
+        0.68,
+        0.57
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "sidewalk_s_w",
+      "name": "Sidewalk placeholder s_w",
+      "kind": "sidewalk",
+      "center_m": [
+        -17,
+        -56,
+        0.08
+      ],
+      "size_m": [
+        10,
+        68,
+        0.16
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.72,
+        0.68,
+        0.57
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "bank_base",
+      "name": "First National Bank location study \u2014 base",
+      "kind": "landmark",
+      "center_m": [
+        36,
+        38,
+        12
+      ],
+      "size_m": [
+        28,
+        32,
+        24
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.65,
+        0.55,
+        0.36
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [
+        "H01"
+      ],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "bank_tower",
+      "name": "First National Bank location study \u2014 tower",
+      "kind": "landmark",
+      "center_m": [
+        36,
+        38,
+        35
+      ],
+      "size_m": [
+        19,
+        23,
+        22
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.65,
+        0.55,
+        0.36
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [
+        "H01"
+      ],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "bank_crown",
+      "name": "First National Bank location study \u2014 crown",
+      "kind": "landmark",
+      "center_m": [
+        36,
+        38,
+        49
+      ],
+      "size_m": [
+        13,
+        17,
+        6
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.65,
+        0.55,
+        0.36
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [
+        "H01"
+      ],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "mass_n02",
+      "name": "Unidentified north frontage n02",
+      "kind": "mass",
+      "center_m": [
+        67,
+        36.0,
+        4.5
+      ],
+      "size_m": [
+        26,
+        28,
+        9
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.69,
+        0.59,
+        0.43
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "mass_n03",
+      "name": "Unidentified north frontage n03",
+      "kind": "mass",
+      "center_m": [
+        96,
+        37.0,
+        6.5
+      ],
+      "size_m": [
+        28,
+        30,
+        13
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.69,
+        0.59,
+        0.43
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "mass_n04",
+      "name": "Unidentified north frontage n04",
+      "kind": "mass",
+      "center_m": [
+        128,
+        35.5,
+        5.0
+      ],
+      "size_m": [
+        32,
+        27,
+        10
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.69,
+        0.59,
+        0.43
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "mass_n05",
+      "name": "Unidentified north frontage n05",
+      "kind": "mass",
+      "center_m": [
+        158,
+        38.0,
+        8.0
+      ],
+      "size_m": [
+        22,
+        32,
+        16
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.69,
+        0.59,
+        0.43
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "mass_s01",
+      "name": "Unidentified south frontage s01",
+      "kind": "mass",
+      "center_m": [
+        38,
+        -37.5,
+        4.0
+      ],
+      "size_m": [
+        32,
+        31,
+        8
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.63,
+        0.53,
+        0.43
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "mass_s02",
+      "name": "Unidentified south frontage s02",
+      "kind": "mass",
+      "center_m": [
+        73,
+        -36.5,
+        6.0
+      ],
+      "size_m": [
+        32,
+        29,
+        12
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.63,
+        0.53,
+        0.43
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "mass_s03",
+      "name": "Unidentified south frontage s03",
+      "kind": "mass",
+      "center_m": [
+        108,
+        -39.5,
+        5.5
+      ],
+      "size_m": [
+        32,
+        35,
+        11
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.63,
+        0.53,
+        0.43
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "mass_s04",
+      "name": "Unidentified south frontage s04",
+      "kind": "mass",
+      "center_m": [
+        145,
+        -38.0,
+        8.5
+      ],
+      "size_m": [
+        38,
+        32,
+        17
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.63,
+        0.53,
+        0.43
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "mass_nw",
+      "name": "Unidentified northwest context",
+      "kind": "mass",
+      "center_m": [
+        -41,
+        43,
+        7
+      ],
+      "size_m": [
+        38,
+        42,
+        14
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.65,
+        0.6,
+        0.49
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "mass_sw",
+      "name": "Unidentified southwest context",
+      "kind": "mass",
+      "center_m": [
+        -41,
+        -43,
+        6
+      ],
+      "size_m": [
+        38,
+        42,
+        12
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.65,
+        0.6,
+        0.49
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "limit_west",
+      "name": "Development boundary west",
+      "kind": "boundary",
+      "center_m": [
+        -65,
+        0,
+        1
+      ],
+      "size_m": [
+        1,
+        190,
+        2
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.63,
+        0.25,
+        0.19
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "limit_east",
+      "name": "Development boundary east",
+      "kind": "boundary",
+      "center_m": [
+        175,
+        0,
+        1
+      ],
+      "size_m": [
+        1,
+        190,
+        2
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.63,
+        0.25,
+        0.19
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "limit_north",
+      "name": "Development boundary north",
+      "kind": "boundary",
+      "center_m": [
+        55,
+        94,
+        1
+      ],
+      "size_m": [
+        240,
+        1,
+        2
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.63,
+        0.25,
+        0.19
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    },
+    {
+      "id": "limit_south",
+      "name": "Development boundary south",
+      "kind": "boundary",
+      "center_m": [
+        55,
+        -94,
+        1
+      ],
+      "size_m": [
+        240,
+        1,
+        2
+      ],
+      "rotation_deg": 0,
+      "color_rgb": [
+        0.63,
+        0.25,
+        0.19
+      ],
+      "collision": true,
+      "geometry_status": "invented_placeholder",
+      "source_ids": [],
+      "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+    }
+  ]
+}

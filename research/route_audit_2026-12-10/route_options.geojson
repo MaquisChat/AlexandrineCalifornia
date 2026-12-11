@@ -1,0 +1,134 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -118.338695,
+            34.101545
+          ],
+          [
+            -118.334749,
+            34.10157
+          ],
+          [
+            -118.3309,
+            34.10159
+          ],
+          [
+            -118.329534,
+            34.101604
+          ],
+          [
+            -118.32668,
+            34.101622
+          ],
+          [
+            -118.32667,
+            34.09985
+          ],
+          [
+            -118.326655,
+            34.097994
+          ]
+        ]
+      },
+      "properties": {
+        "id": "P1",
+        "name": "Main: Highland to Vine/Sunset",
+        "length_m": 1511,
+        "geometry_status": "planning geometry only",
+        "source_ids": "G01;M01;M02;M03;M05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -118.338695,
+            34.101545
+          ],
+          [
+            -118.334749,
+            34.10157
+          ],
+          [
+            -118.3309,
+            34.10159
+          ],
+          [
+            -118.329534,
+            34.101604
+          ],
+          [
+            -118.32668,
+            34.101622
+          ],
+          [
+            -118.32667,
+            34.09985
+          ],
+          [
+            -118.3309,
+            34.09983
+          ],
+          [
+            -118.3309,
+            34.10159
+          ]
+        ]
+      },
+      "properties": {
+        "id": "P2",
+        "name": "Alternative: Highland approach then Wilcox\u2013Vine\u2013Selma loop",
+        "length_m": 1891,
+        "geometry_status": "planning geometry only",
+        "source_ids": "G01;M01;M02;M03;M05"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -118.3309,
+            34.10159
+          ],
+          [
+            -118.329534,
+            34.101604
+          ],
+          [
+            -118.32668,
+            34.101622
+          ],
+          [
+            -118.32667,
+            34.09985
+          ],
+          [
+            -118.3309,
+            34.09983
+          ],
+          [
+            -118.3309,
+            34.10159
+          ]
+        ]
+      },
+      "properties": {
+        "id": "P3",
+        "name": "Closed loop only: Wilcox\u2013Vine\u2013Selma",
+        "length_m": 1172,
+        "geometry_status": "planning geometry only",
+        "source_ids": "G01;M01;M02;M03;M05"
+      }
+    }
+  ]
+}

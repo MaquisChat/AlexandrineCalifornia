@@ -1,0 +1,12 @@
+source_id,attribute,finding,basis,limitation
+H01,Photographic scope,Wide elevated view along Hollywood Boulevard; Highland junction in foreground,direct visual inspection,Camera pose and dimensions uncalibrated; not a matching view to H03
+H01,Street infrastructure,"Rails, overhead wiring, junction track curvature and excavation visible",direct visual inspection,Observed in 1937; persistence into January 1939 unverified
+H01,Building composition,Tall bank at left; lower shopfronts beyond; Christie mass/sign at right,visual plus archive identification,No complete bank tower silhouette or rear elevations; do not derive exact heights
+H01,Signage,"Montmartre, J.C. Penney and Hotel Christie identifiable",direct visual inspection,Record labels differ in spelling; 1939 tenancy/sign survival unverified
+H01,Traffic and curbs,Moving and curbside automobiles and a foreground streetcar visible,direct visual inspection,Lane/parking rules and surveyed curb widths not established
+H01,Dating,1937 catalog date devised from Captains Courageous release; Bob Plunkett credited,primary institutional API metadata,No exact exposure date
+H03,Photographic scope,Tilted close-up of theatre frontage and adjacent illuminated signs,direct visual inspection,No road geometry; unsuitable for whole-block day/night camera matching
+H03,Theatre signage,"Tall HOLLYWOOD blade sign, projecting marquee, bright borders",direct visual inspection,Movie wording not reliably transcribed at public resolution
+H03,Adjacent details,"Vertical DENTIST sign, smaller cursive sign, decorated lamp/tree and stars",direct visual inspection,Practitioner/shop identity and colours unresolved
+H03,Dating,Circa 1938 catalog date; description narrows marquee to December 1938 or January 1939,primary institutional API metadata,Description date window not an independently checked theatre programme
+H03,Geometry coverage,Upper facade details and seasonal lighting only,direct visual inspection,"No visible pavement, rails, parked vehicles or opposite curb"

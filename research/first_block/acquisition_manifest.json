@@ -1,0 +1,26 @@
+[
+  {
+    "source_id": "H01",
+    "record_url": "https://www.huntington.org/collections/lib-p15150coll2-18029",
+    "metadata_url": "https://hdl.huntington.org/digital/api/singleitem/collection/p15150coll2/id/18029",
+    "image_url": "https://rail.huntington.org/IIIF3/Image/22APN4639IJC/full/!1200,1200/0/default.jpg",
+    "reference_filename": "h01_reference_1200.jpg",
+    "bytes": 134125,
+    "sha256": "a5a1f95c68607fead75006fb35648ca21cd7db6559aa2bfd8290d37d0b8c2095",
+    "inspection": "visually inspected 2026-12-11",
+    "redistribution": "not cleared; do not commit image bytes",
+    "dimensions": "900 x 1200"
+  },
+  {
+    "source_id": "H03",
+    "record_url": "https://tessa2.lapl.org/digital/collection/photos/id/36468",
+    "metadata_url": "https://tessa2.lapl.org/digital/api/singleitem/collection/photos/id/36468",
+    "image_url": "https://tessa2.lapl.org/iiif/2/photos:36468/full/full/0/default.jpg",
+    "reference_filename": "h03_reference.jpg",
+    "bytes": 76511,
+    "sha256": "0224d6110347f93a952e50e9f7e47a956b9ffde9e6cb3cfcac76b90c95c02cf7",
+    "inspection": "visually inspected 2026-12-11",
+    "redistribution": "not cleared; do not commit image bytes",
+    "dimensions": "800 x 528"
+  }
+]

@@ -1,0 +1,124 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.338695,
+          34.101545
+        ]
+      },
+      "properties": {
+        "id": "P_H",
+        "name": "Highland / Hollywood",
+        "source_ids": "H01;H02;H03;H04",
+        "view": "east",
+        "location_quality": "vicinity only; exact camera not established"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3309,
+          34.10159
+        ]
+      },
+      "properties": {
+        "id": "P_W",
+        "name": "Wilcox / Hollywood",
+        "source_ids": "W01;W02;A01;W03;W04",
+        "view": "east; aerial southeast",
+        "location_quality": "intersection proxy for oblique aerial, NOT actual aircraft position"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.329534,
+          34.101604
+        ]
+      },
+      "properties": {
+        "id": "P_C",
+        "name": "Cahuenga / Hollywood",
+        "source_ids": "A01;D02",
+        "view": "aerial",
+        "location_quality": "intersection proxy"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.32668,
+          34.101622
+        ]
+      },
+      "properties": {
+        "id": "P_V",
+        "name": "Vine / Hollywood",
+        "source_ids": "A01;V02;V04",
+        "view": "aerial and west-facing approach lead",
+        "location_quality": "not exact camera location"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.326655,
+          34.097994
+        ]
+      },
+      "properties": {
+        "id": "P_S",
+        "name": "Vine / Sunset",
+        "source_ids": "A01;V03;V05",
+        "view": "aerial; later ground-level comparison",
+        "location_quality": "not exact camera location"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3309,
+          34.09983
+        ]
+      },
+      "properties": {
+        "id": "P_L",
+        "name": "Wilcox / Selma",
+        "source_ids": "M05;P02",
+        "view": "map / permit context",
+        "location_quality": "estimated intersection"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.32667,
+          34.09985
+        ]
+      },
+      "properties": {
+        "id": "P_VS",
+        "name": "Vine / Selma",
+        "source_ids": "A01;V01;M05",
+        "view": "aerial / menu context",
+        "location_quality": "estimated intersection"
+      }
+    }
+  ]
+}

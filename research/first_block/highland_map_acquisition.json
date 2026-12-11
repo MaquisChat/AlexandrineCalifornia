@@ -1,0 +1,19 @@
+{
+  "source_url": "https://cityclerk.lacity.org/onlinedocs/2018/18-0499_misc_05-31-2018.pdf",
+  "bytes": 64756008,
+  "sha256": "60034c09996938e3d8057d2cdd4c628317646ea0bedc15a56496a82109d4e9ec",
+  "inspected_pdf_pages": [
+    143,
+    144
+  ],
+  "sheet": "1048",
+  "adjacent_sheets": {
+    "north": "1019",
+    "west": "1047",
+    "east": "1049",
+    "south": "1079"
+  },
+  "georeferenced": false,
+  "dimensions_adopted": false,
+  "redistribution": "scratch only; primary LOC acquisition preferred"
+}

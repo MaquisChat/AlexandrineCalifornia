@@ -1,0 +1,205 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -118.338695,
+            34.101545
+          ],
+          [
+            -118.334749,
+            34.10157
+          ]
+        ]
+      },
+      "properties": {
+        "id": "R1",
+        "name": "Highland to Cherokee",
+        "length_m": 364,
+        "role": "main",
+        "confidence": "high near Highland; gaps east",
+        "source_ids": "H01;H02;H03;H04;D02",
+        "geometry_status": "approximate modern anchors; not surveyed or georeferenced to period map"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -118.334749,
+            34.10157
+          ],
+          [
+            -118.3309,
+            34.10159
+          ]
+        ]
+      },
+      "properties": {
+        "id": "R2",
+        "name": "Cherokee to Wilcox",
+        "length_m": 355,
+        "role": "main",
+        "confidence": "moderate / gaps",
+        "source_ids": "D01;D02;W01;M01;M02",
+        "geometry_status": "approximate modern anchors; not surveyed or georeferenced to period map"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -118.3309,
+            34.10159
+          ],
+          [
+            -118.329534,
+            34.101604
+          ]
+        ]
+      },
+      "properties": {
+        "id": "R3",
+        "name": "Wilcox to Cahuenga",
+        "length_m": 126,
+        "role": "main",
+        "confidence": "high at nodes",
+        "source_ids": "W01;W02;A01;W03;W04",
+        "geometry_status": "approximate modern anchors; not surveyed or georeferenced to period map"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -118.329534,
+            34.101604
+          ],
+          [
+            -118.32668,
+            34.101622
+          ]
+        ]
+      },
+      "properties": {
+        "id": "R4",
+        "name": "Cahuenga to Vine",
+        "length_m": 263,
+        "role": "main",
+        "confidence": "high for massing; mixed facade evidence",
+        "source_ids": "A01;W01;V02;V06",
+        "geometry_status": "approximate modern anchors; not surveyed or georeferenced to period map"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -118.32668,
+            34.101622
+          ],
+          [
+            -118.32667,
+            34.09985
+          ]
+        ]
+      },
+      "properties": {
+        "id": "R5",
+        "name": "Vine to Selma",
+        "length_m": 197,
+        "role": "main",
+        "confidence": "high for massing; mixed facade evidence",
+        "source_ids": "A01;V01;D02",
+        "geometry_status": "approximate modern anchors; not surveyed or georeferenced to period map"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -118.32667,
+            34.09985
+          ],
+          [
+            -118.326655,
+            34.097994
+          ]
+        ]
+      },
+      "properties": {
+        "id": "R6",
+        "name": "Selma to Sunset",
+        "length_m": 206,
+        "role": "main",
+        "confidence": "moderate; aerial and later comparative view",
+        "source_ids": "A01;V03",
+        "geometry_status": "approximate modern anchors; not surveyed or georeferenced to period map"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -118.32667,
+            34.09985
+          ],
+          [
+            -118.3309,
+            34.09983
+          ]
+        ]
+      },
+      "properties": {
+        "id": "L1",
+        "name": "Selma west to Wilcox",
+        "length_m": 390,
+        "role": "loop_option",
+        "confidence": "low street-level; topology candidate",
+        "source_ids": "M03;M05",
+        "geometry_status": "approximate modern anchors; not surveyed or georeferenced to period map"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            -118.3309,
+            34.09983
+          ],
+          [
+            -118.3309,
+            34.10159
+          ]
+        ]
+      },
+      "properties": {
+        "id": "L2",
+        "name": "Wilcox north to Hollywood",
+        "length_m": 195,
+        "role": "loop_option",
+        "confidence": "mixed; permit evidence near corner",
+        "source_ids": "M05;W03;W04;P02",
+        "geometry_status": "approximate modern anchors; not surveyed or georeferenced to period map"
+      }
+    }
+  ]
+}

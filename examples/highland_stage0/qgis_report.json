@@ -1,0 +1,18 @@
+{
+  "scene_id": "highland_stage0",
+  "qgis_version": "3.40.6-Bratislava",
+  "input_sha256": "3f0223cb4fd44730641f72b3aa261616ea9e9a13b66474b5b305151225a77555",
+  "projected_crs": "EPSG:32611",
+  "origin_easting_m": 376517.51049308735,
+  "origin_northing_m": 3774224.055582638,
+  "origin_roundtrip_error_degrees": [
+    0.0,
+    7.105427357601002e-15
+  ],
+  "box_count": 29,
+  "anchor_count": 2,
+  "route_option_count": 3,
+  "geometry_valid": true,
+  "historical_georeferencing_performed": false,
+  "limitations": "Synthetic box footprints and dimensions; no historic raster was aligned; no real road measurements."
+}
