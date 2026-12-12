@@ -40,6 +40,10 @@ LAYER_SPECS = [
     ("residuals", "Transformation residuals - vectors at actual scale", "checks", True),
 ]
 RASTER_IDS = ["1919_1019", "1919_1048", "1950_1019", "1950_1048"]
+FOLLOWUP_SPECS = [
+    ("frontage_diagnostics", "Toberman modern-parcel correspondence - provisional, diagnostic only (not fit)", "followup", False),
+    ("frontage_residuals", "Toberman adopted residuals - actual scale, diagnostic only (not fit)", "followup", False),
+]
 
 
 def digest(path):
@@ -140,7 +144,8 @@ def style_vector(layer, layer_id):
     kind = QgsWkbTypes.geometryType(layer.wkbType())
     colors = {"candidate_1939": "#bd1d59", "footprints_1919": "#1370af",
               "footprints_1950": "#d18b24", "street_reservations": "#536469",
-              "controls": "#27a29d", "residuals": "#c83d31", "stage0_comparison": "#655987"}
+              "controls": "#27a29d", "residuals": "#c83d31", "stage0_comparison": "#655987",
+              "frontage_diagnostics": "#b87813", "frontage_residuals": "#8c5605"}
     color = colors[layer_id]
     if kind == QgsWkbTypes.PolygonGeometry:
         fill = "189,29,89,34" if layer_id == "candidate_1939" else "255,255,255,0"
@@ -151,7 +156,7 @@ def style_vector(layer, layer_id):
         symbol = QgsLineSymbol.createSimple({"line_color": color, "line_width": "0.55",
                                              "line_style": "dash" if layer_id == "street_reservations" else "solid"})
     else:
-        symbol = QgsMarkerSymbol.createSimple({"name": "circle", "color": color,
+        symbol = QgsMarkerSymbol.createSimple({"name": "triangle" if layer_id == "frontage_diagnostics" else "circle", "color": color,
                                                "outline_color": "#ffffff", "outline_width": "0.25", "size": "3.4"})
     layer.setRenderer(QgsSingleSymbolRenderer(symbol))
     if layer_id == "controls":
@@ -208,7 +213,7 @@ def render_overview(output, crs, extent, layers):
     painter.setPen(QColor("#18333e"))
     painter.setFont(QFont("DejaVu Sans", 11))
     painter.drawText(24, 1142, "Rose: provisional 1939 candidates    Dashed grey: street reservations (not curbs)    Background: revised 1950 sheets")
-    painter.drawText(24, 1169, "Source-date outlines do not establish January 1939 continuity. All candidate footprints and metric heights remain provisional.")
+    painter.drawText(24, 1169, "Source-date outlines do not establish January 1939 continuity. The 6765-6773 front-region back edge includes a provisional cutoff.")
     painter.drawText(24, 1198, "Working positional review allowances are not confidence intervals or guaranteed bounds. Toggle dates, controls and Stage 0 for comparison.")
     painter.drawText(24, 1234, "Library of Congress, Geography and Map Division, Sanborn Maps Collection. Modern reference controls are optional layers.")
     # A geometric scale and explicit grid-north symbol; no true-north claim.
@@ -281,6 +286,14 @@ def build(source_dir, output):
     if (source_dir / "stage0_comparison.geojson").is_file():
         specs.append(("stage0_comparison", "Stage 0 boxes - invented dimensions (before comparison)", "stage0", True))
     source_paths = {name: source_dir / f"{name}.geojson" for name, _, _, _ in specs}
+    followup_ids = set()
+    for spec in FOLLOWUP_SPECS:
+        name = spec[0]
+        path = source_dir.parent / "followup" / "north_frontage" / f"{name}.geojson"
+        if path.is_file():
+            specs.append(spec)
+            source_paths[name] = path
+            followup_ids.add(name)
     raster_paths = {name: output / "rasters" / f"{name}.tif" for name in RASTER_IDS}
     missing = [str(path) for path in list(source_paths.values()) + list(raster_paths.values()) if not path.is_file()]
     if missing:
@@ -298,6 +311,7 @@ def build(source_dir, output):
         "1950": root.addGroup("1950 Sanborn - later source state (toggle)"),
         "checks": root.addGroup("Modern controls and transformation checks (optional)"),
         "stage0": root.addGroup("Synthetic Stage 0 comparison (optional)"),
+        "followup": root.addGroup("Toberman parcel diagnostics - provisional correspondence, not fit (optional)"),
     }
     gpkg = output / "highland_sanborn.gpkg"
     prepared = {}
@@ -317,8 +331,8 @@ def build(source_dir, output):
     report = {"qgis_version": Qgis.QGIS_VERSION, "projected_crs": CRS,
               "target_date": "1939-01", "historical_accuracy_claim": False,
               "canonical_stage0_modified": False, "network_basemap_used": False,
-              "project_relative_paths": True, "vector_layers": {}, "rasters": {},
-              "limitations": "Registration to modern controls does not prove historical stability. Candidate January 1939 continuity and metric heights remain provisional. Street reservations are not curb lines. Positional allowances are working review allowances, not confidence intervals or guaranteed bounds. Candidate-outline disagreements with nominal street-reservation guides remain visible rather than being snapped to an assumed curb."}
+              "project_relative_paths": True, "vector_layers": {}, "followup_vector_layers": {}, "rasters": {},
+              "limitations": "Registration to modern controls does not prove historical stability. Candidate January 1939 continuity and metric heights remain provisional. The 6765-6773 front region has a partly pasted-seam cutoff, not a measured rear wall; geometry_semantics and provisional_cutoff_segments_json preserve this distinction. Street reservations are not curb lines. Positional allowances are working review allowances, not confidence intervals or guaranteed bounds. Candidate-outline disagreements with nominal street-reservation guides remain visible rather than being snapped to an assumed curb. The optional Toberman parcel diagnostics are a separate provisional modern-property correspondence group, not fitting controls or independent evidence of historical wall identity."}
     saved_vectors, expected = {}, {}
     for index, (name, title, group, visible) in enumerate(specs):
         source = prepared[name]
@@ -327,20 +341,24 @@ def build(source_dir, output):
         style_vector(saved, name)
         explanation = ("Original Stage 0 synthetic geometry, retained only for before/after comparison. Its positions and dimensions are invented placeholders, not historical map measurements."
                        if name == "stage0_comparison" else report["limitations"] + " Complete source/date/uncertainty attributes are preserved from the derived GeoJSON. See the research evidence tables for source-state decisions.")
+        if name in followup_ids:
+            explanation = ("Three modern County parcel references compared with the unchanged adopted northern transformation. Their correspondence to historical Toberman walls is provisional. These are diagnostic-only, correlated parcel observations, not fitting controls; they remain separate from the earlier bank parcel diagnostic group and original independent map checks. The 10 m working allowance is not a confidence interval or guaranteed bound. All source attributes and actual-scale residual geometry are preserved.")
         describe(saved, title, explanation)
         project.addMapLayer(saved, False)
         node = groups[group].addLayer(saved)
         node.setItemVisibilityChecked(visible)
         saved_vectors[name] = saved
-        report["vector_layers"][name] = {
+        result_group = "followup_vector_layers" if name in followup_ids else "vector_layers"
+        report[result_group][name] = {
             "feature_count": saved.featureCount(), "valid_geometries": True,
             "crs": saved.crs().authid(), "input_sha256": digest(source_paths[name]),
             "input_fields": field_schema(source), "output_fields": field_schema(saved),
             "source_field_types_preserved": True, "attribute_values_preserved": True,
             "geometry_bytes_preserved": True,
             "geometry_type": QgsWkbTypes.displayString(saved.wkbType()),
+            "default_visibility": visible and group not in {"checks", "stage0", "1919", "followup"},
         }
-        expected[name] = report["vector_layers"][name]
+        expected[name] = report[result_group][name]
     for name, raster in raster_layers.items():
         raster.setCustomProperty("review_layer_id", name)
         describe(raster, raster.name(), "Sanborn source raster transformed to UTM 11N. Source year is a map state, not proof of January 1939 conditions. Raster registration and independent check residuals are documented in the research report.")
@@ -353,11 +371,13 @@ def build(source_dir, output):
     groups["1919"].setItemVisibilityChecked(False)
     groups["checks"].setItemVisibilityChecked(False)
     groups["stage0"].setItemVisibilityChecked(False)
+    groups["followup"].setItemVisibilityChecked(False)
     groups["candidate"].setExpanded(True)
     groups["1950"].setExpanded(True)
     groups["1919"].setExpanded(False)
     groups["checks"].setExpanded(False)
     groups["stage0"].setExpanded(False)
+    groups["followup"].setExpanded(False)
     transform = QgsCoordinateTransform(QgsCoordinateReferenceSystem("EPSG:4326"), crs, project)
     anchor = transform.transform(QgsPointXY(-118.338695, 34.101545))
     extent = QgsRectangle(anchor.x() - 60, anchor.y() - 100, anchor.x() + 250, anchor.y() + 110)
@@ -378,9 +398,12 @@ def build(source_dir, output):
         raster_layers["1950_1019"], raster_layers["1950_1048"],
     ])
     report["relocation_check"] = verify_relocation(output, expected)
+    report["vector_layer_count"] = len(report["vector_layers"]) + len(report["followup_vector_layers"])
+    report["project_layer_count"] = len(expected)
     (output / "qgis_report.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({"project": "highland_sanborn.qgz", "qgis_version": Qgis.QGIS_VERSION,
                       "vector_counts": {k: v["feature_count"] for k, v in report["vector_layers"].items()},
+                      "followup_vector_counts": {k: v["feature_count"] for k, v in report["followup_vector_layers"].items()},
                       "raster_count": len(raster_layers), "relative_paths": True,
                       "portable_relocation_passed": report["relocation_check"]["passed"]}, indent=2))
 

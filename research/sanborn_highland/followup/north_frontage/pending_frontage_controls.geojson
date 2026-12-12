@@ -1,0 +1,98 @@
+{
+  "type": "FeatureCollection",
+  "name": "pending_north_frontage_controls",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "NF_TOB_W",
+        "label": "West frontage corner of provisional west Toberman shell",
+        "sheet_id": "1950_1019",
+        "native_pixel_xy": [
+          1780,
+          7500
+        ],
+        "native_trace_source": "n50_toberman_west",
+        "trace_tolerance_px": 8,
+        "reference_ain": [
+          "5547011001",
+          "5547011016"
+        ],
+        "role": "pending_correspondence_review_not_fit",
+        "status": "Candidate validation feature only; existing transforms and withheld checks unchanged",
+        "correspondence_basis": "South-front parcel boundary topology compared with pre-existing native Sanborn trace vertices. Modern parcel/current address and historic building identity are distinct. Confirm dated facade-wall/property coincidence before accepting.",
+        "independence": "New geographic coordinates from current County parcel dataset, not MapSnap GCPs or City centerline nodes. Three candidates share one County data lineage and two adjoining frontage components.",
+        "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "reference_epoch": "2026-12-12 query; historic continuity unproved"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33801761652796,
+          34.10169138192362
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "NF_TOB_M",
+        "label": "Shared frontage corner between provisional west/east Toberman shells",
+        "sheet_id": "1950_1019",
+        "native_pixel_xy": [
+          2231,
+          7511
+        ],
+        "native_trace_source": "n50_toberman_west",
+        "trace_tolerance_px": 8,
+        "reference_ain": [
+          "5547011016",
+          "5547011015"
+        ],
+        "role": "pending_correspondence_review_not_fit",
+        "status": "Candidate validation feature only; existing transforms and withheld checks unchanged",
+        "correspondence_basis": "South-front parcel boundary topology compared with pre-existing native Sanborn trace vertices. Modern parcel/current address and historic building identity are distinct. Confirm dated facade-wall/property coincidence before accepting.",
+        "independence": "New geographic coordinates from current County parcel dataset, not MapSnap GCPs or City centerline nodes. Three candidates share one County data lineage and two adjoining frontage components.",
+        "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "reference_epoch": "2026-12-12 query; historic continuity unproved"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33777047320729,
+          34.10169297982482
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "NF_TOB_E",
+        "label": "East frontage corner at north McCadden side",
+        "sheet_id": "1950_1019",
+        "native_pixel_xy": [
+          2678,
+          7527
+        ],
+        "native_trace_source": "n50_toberman_east",
+        "trace_tolerance_px": 8,
+        "reference_ain": [
+          "5547011015"
+        ],
+        "role": "pending_correspondence_review_not_fit",
+        "status": "Candidate validation feature only; existing transforms and withheld checks unchanged",
+        "correspondence_basis": "South-front parcel boundary topology compared with pre-existing native Sanborn trace vertices. Modern parcel/current address and historic building identity are distinct. Confirm dated facade-wall/property coincidence before accepting.",
+        "independence": "New geographic coordinates from current County parcel dataset, not MapSnap GCPs or City centerline nodes. Three candidates share one County data lineage and two adjoining frontage components.",
+        "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "reference_epoch": "2026-12-12 query; historic continuity unproved"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33751480778886,
+          34.10169465598249
+        ]
+      }
+    }
+  ]
+}

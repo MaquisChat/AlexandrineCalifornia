@@ -401,6 +401,69 @@
           779
         ],
         [
+          2244.07018,
+          991
+        ],
+        [
+          2091,
+          991
+        ],
+        [
+          2091,
+          1060
+        ],
+        [
+          2243.76754,
+          1060
+        ],
+        [
+          2243,
+          1235
+        ],
+        [
+          1861,
+          1230
+        ],
+        [
+          1861,
+          1057
+        ],
+        [
+          1985,
+          1057
+        ],
+        [
+          1985,
+          988
+        ],
+        [
+          1861,
+          988
+        ],
+        [
+          1861,
+          789
+        ]
+      ],
+      "source_labels": [
+        "S.",
+        "REST.",
+        "6762-6756"
+      ],
+      "notes": "NPS item 62 gives 1914/1932 at representative address 6758 only. It does not directly date the complete 6762-6756 range or establish these well shapes for January 1939. This refinement is usable now for source-date comparison; any later visible target mass must disclose bracketing/date-transfer inference and preserve the voids. Outer corners are retained from the parent trace. New notch picks follow source well boundaries; where a notch meets an outer edge, its intersection is calculated on the existing parent edge to avoid introducing an inconsistent outer outline.",
+      "target_status_recommended": "comparison_only",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false,
+      "previous_gross_pixel_ring": [
+        [
+          1861,
+          789
+        ],
+        [
+          2245,
+          779
+        ],
+        [
           2243,
           1235
         ],
@@ -413,15 +476,11 @@
           789
         ]
       ],
-      "source_labels": [
-        "S.",
-        "REST.",
-        "6762-6756"
-      ],
-      "notes": "Outer envelope; open light-well recesses omitted from grossoutline; no solidcandidate.",
-      "target_status_recommended": "comparison_only",
-      "tracing_tolerance_px": 10,
-      "height_adopted": false
+      "geometry_semantics": "Existing gross source envelope refined by two side-opening light-well notches. Thin enclosing frames and stair symbols are omitted at this tracing resolution.",
+      "source_refinement_id": "s50_middle_shops_lightwells",
+      "evidence_ids": [
+        "E04"
+      ]
     },
     {
       "id": "s50_stores_6754",
@@ -510,6 +569,101 @@
           781
         ],
         [
+          3216.32426,
+          1078
+        ],
+        [
+          3012,
+          1078
+        ],
+        [
+          3012,
+          1123
+        ],
+        [
+          3215.76733,
+          1123
+        ],
+        [
+          3213.11881,
+          1337
+        ],
+        [
+          3048,
+          1337
+        ],
+        [
+          3048,
+          1386
+        ],
+        [
+          3212.51238,
+          1386
+        ],
+        [
+          3210,
+          1589
+        ],
+        [
+          2750,
+          1585
+        ],
+        [
+          2751.48522,
+          1384
+        ],
+        [
+          2925,
+          1384
+        ],
+        [
+          2925,
+          1334
+        ],
+        [
+          2751.85468,
+          1334
+        ],
+        [
+          2753.42857,
+          1121
+        ],
+        [
+          2925,
+          1121
+        ],
+        [
+          2925,
+          1068
+        ],
+        [
+          2753.8202,
+          1068
+        ],
+        [
+          2756,
+          773
+        ]
+      ],
+      "source_labels": [
+        "O.",
+        "S.",
+        "6738-6728"
+      ],
+      "notes": "Historical_dates re-read the 1919 source as HOTEL GLIDDEN, 70 ROOMS. Use the neutral address-range name for this 1950 office/store geometry. Neither Golden nor Gladden should be introduced as a target-date tenant label. The 1919/1950 outer envelopes bracket the target, but exact continuity and January 1939 use remain unresolved pending independent evidence. Outer corners retained from the legacy parent trace; notch intersections use its existing straight outer edges. The legacy ID contains golden, but it is not a reliable historical name.",
+      "target_status_recommended": "comparison_only",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false,
+      "previous_gross_pixel_ring": [
+        [
+          2756,
+          773
+        ],
+        [
+          3220,
+          781
+        ],
+        [
           3210,
           1589
         ],
@@ -522,15 +676,11 @@
           773
         ]
       ],
-      "source_labels": [
-        "O.",
-        "S.",
-        "6738-6728"
-      ],
-      "notes": "Grossouterenvelope with untracedlight-wells. Comparisononly; not included in1939solidscene.",
-      "target_status_recommended": "comparison_only",
-      "tracing_tolerance_px": 10,
-      "height_adopted": false
+      "geometry_semantics": "Existing gross envelope refined by four side-opening light-well notches. Exterior stair flights and thin frame/parapet thicknesses are excluded.",
+      "source_refinement_id": "s50_office_store_6738_6728_notched",
+      "evidence_ids": [
+        "E05"
+      ]
     },
     {
       "id": "s50_christie_hotel",

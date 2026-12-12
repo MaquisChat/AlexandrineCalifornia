@@ -1,0 +1,31 @@
+[
+  {
+    "file": "commons_ground_plan.png",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Hollywood_First_National_Building_ground_floor_plan.png",
+    "final_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Hollywood_First_National_Building_ground_floor_plan.png",
+    "status": 200,
+    "bytes": 476842,
+    "sha256": "ff0a49c294e4135ba06b6f1f848c0c3416622ad9405a81487a490e0eaee2feaf"
+  },
+  {
+    "file": "commons_ground_plan_record.html",
+    "url": "https://commons.wikimedia.org/wiki/File:Hollywood_First_National_Building_ground_floor_plan.png",
+    "final_url": "https://commons.wikimedia.org/wiki/File:Hollywood_First_National_Building_ground_floor_plan.png",
+    "status": 200,
+    "bytes": 92197,
+    "sha256": "d91f1db84447c396fcc397012a07f11d33bed2296427ba53400e16ca55be71a5"
+  },
+  {
+    "file": "archive_title_search.json",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%22Buildings+and+Building+Management%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=100&page=1&output=json",
+    "final_url": "https://archive.org/advancedsearch.php?q=title%3A%22Buildings+and+Building+Management%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=100&page=1&output=json",
+    "status": 200,
+    "bytes": 287,
+    "sha256": "03ddbdb907a320a45069bc47f2a25e60c6e72157fb4e78c97cb48188caf34720"
+  },
+  {
+    "file": "google_books_search.json",
+    "url": "https://www.googleapis.com/books/v1/volumes?q=intitle%3ABuildings+and+Building+Management&maxResults=40",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+]

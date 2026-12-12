@@ -85,21 +85,66 @@
       "source_ids": [
         "M50N",
         "H01",
-        "P01"
+        "P01",
+        "KEY50"
       ],
       "map_states": [
         "1950-11"
       ],
       "transform_id": "1950_1019_mapsnap_projected",
       "uncertainty_m": 10.0,
-      "notes": "Ground outer shell only, including southwest chamfer. Internal octagonal/tower divisions and stepped elevations are not adopted as separate upper geometry. JAN.1938 is a local construction/fire-equipment annotation, not a whole-sheet date. Height is an unmeasured review extrusion, not 1939 architectural evidence.",
+      "notes": "Ground outer shell including the southwest chamfer. The printed corner-tower region is tracked separately as an upper-placement hypothesis; its level assignment remains inferred. JAN.1938 is a local construction/fire-equipment annotation, not a whole-sheet date. The verified edition key interprets 70/90/183-prime annotations as source-state ground-to-roof-line heights; exact January 1939 applicability is unverified and these values are not adopted for the scene Z. Height is an unmeasured review extrusion, not 1939 architectural evidence.",
       "color_rgb": [
         0.66,
         0.46,
         0.3
       ],
       "collision": true,
-      "comparison_only": false
+      "comparison_only": false,
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "n50_bank_ground",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": [],
+      "source_height_annotations": [
+        {
+          "source_label": "70'",
+          "source_value_ft": 70,
+          "converted_m": 21.336,
+          "source_id": "M50N",
+          "interpretation_source_id": "KEY50",
+          "source_state": "1950-11",
+          "scope": "Northern bank part marked 6B; edition key defines ground-to-roof-line height, not finial or flag top.",
+          "adopted_for_target_date": false,
+          "target_date_applicability": "January 1939 applicability and precise part/level scope remain provisional.",
+          "key_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json"
+        },
+        {
+          "source_label": "90'",
+          "source_value_ft": 90,
+          "converted_m": 27.432,
+          "source_id": "M50N",
+          "interpretation_source_id": "KEY50",
+          "source_state": "1950-11",
+          "scope": "Middle bank part marked 8B; edition key defines ground-to-roof-line height, not finial or flag top.",
+          "adopted_for_target_date": false,
+          "target_date_applicability": "January 1939 applicability and precise part/level scope remain provisional.",
+          "key_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json"
+        },
+        {
+          "source_label": "183'",
+          "source_value_ft": 183,
+          "converted_m": 55.7784,
+          "source_id": "M50N",
+          "interpretation_source_id": "KEY50",
+          "source_state": "1950-11",
+          "scope": "Printed corner-tower region marked 14B; edition key defines ground-to-roof-line height, not finial or flag top.",
+          "adopted_for_target_date": false,
+          "target_date_applicability": "January 1939 applicability and precise part/level scope remain provisional.",
+          "key_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json"
+        }
+      ]
     },
     {
       "id": "n50_toberman_west",
@@ -149,7 +194,13 @@
         0.37
       ],
       "collision": true,
-      "comparison_only": false
+      "comparison_only": false,
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "n50_toberman_west",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
     },
     {
       "id": "n50_toberman_east",
@@ -199,7 +250,224 @@
         0.42
       ],
       "collision": true,
-      "comparison_only": false
+      "comparison_only": false,
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "n50_toberman_east",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
+    },
+    {
+      "id": "n50_frontage_6765_6773_region",
+      "name": "6765-6773 frontage: provisional rear cutoff",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          36.55046,
+          26.56533
+        ],
+        [
+          59.34521,
+          26.01008
+        ],
+        [
+          59.34239,
+          25.54179
+        ],
+        [
+          61.79895,
+          25.37071
+        ],
+        [
+          61.67039,
+          12.72725
+        ],
+        [
+          36.3671,
+          13.50593
+        ],
+        [
+          36.55046,
+          26.56533
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 8.0,
+      "xy_status": "inferred",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "M50N",
+        "P01",
+        "CITYINV_EXP"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "NPS item 38 dates the 6765 office/retail building to 1928; the City inventory associates 6765-6773. This supports pre-target frontage presence, not the deep CORSET MFG rear. A visible review mass may use this mask only with the cutoff explicitly disclosed. Preserve the original full-depth trace as hidden source-date comparison. Height is an unmeasured review extrusion, not 1939 architectural evidence.",
+      "color_rgb": [
+        0.64,
+        0.54,
+        0.4
+      ],
+      "collision": true,
+      "comparison_only": false,
+      "geometry_semantics": "Frontage review mask within the existing full-depth envelope. Its north edge follows a partly visible line and a pasted-paper seam; that edge is NOT authenticated as an exterior rear wall.",
+      "source_trace_id": "n50_frontage_6765_6773_region",
+      "parent_trace_id": "n50_intermediate_factory_stores",
+      "provisional_cutoff_segments": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "boundary_note": "The first three ring segments are a source-region cutoff, partly coincident with a pasted-map seam. They must never be exported as a measured 1939 rear wall or used to infer the rear building depth.",
+      "evidence_ids": [
+        "E01"
+      ]
+    },
+    {
+      "id": "n50_mccadden_east_corner",
+      "name": "6745-6747 corner: inferred Pickwick-group shell",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          124.90698,
+          50.5346
+        ],
+        [
+          137.45468,
+          50.24996
+        ],
+        [
+          137.41482,
+          43.64189
+        ],
+        [
+          134.85305,
+          43.70954
+        ],
+        [
+          134.8206,
+          29.66058
+        ],
+        [
+          137.12092,
+          29.59452
+        ],
+        [
+          136.90116,
+          10.49941
+        ],
+        [
+          124.61458,
+          10.73042
+        ],
+        [
+          124.90698,
+          50.5346
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 6.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "M50N",
+        "P01",
+        "CITYINV_EXP"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Outer shell excludes the unroofed rear recess in the east edge and first-floor projection toward McCadden. NPS item 35 describes two buildings with 1917/1925/1936 dates; City records associate 6743-6747 and McCadden addresses with the group. Allocation of each date to this shell and exact corrected-plan continuity remain unresolved. No exact January 1939 restaurant identity is asserted. Height is an unmeasured review extrusion, not 1939 architectural evidence.",
+      "color_rgb": [
+        0.59,
+        0.47,
+        0.35
+      ],
+      "collision": true,
+      "comparison_only": false,
+      "geometry_semantics": "Separate corner-building outer shell; side recess preserved. Revised 1950 configuration used as an inferred January 1939 proxy, not a contemporaneous plan.",
+      "source_trace_id": "n50_mccadden_east_corner",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": [
+        "E02"
+      ]
+    },
+    {
+      "id": "n50_store_6743",
+      "name": "6743 store: inferred Pickwick-group shell",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          137.7684,
+          50.24804
+        ],
+        [
+          145.34661,
+          49.62947
+        ],
+        [
+          144.74457,
+          10.50362
+        ],
+        [
+          137.31946,
+          10.49686
+        ],
+        [
+          137.7684,
+          50.24804
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 6.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "M50N",
+        "P01",
+        "CITYINV_EXP"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Long store shell east of the corner. NPS item 35 and City rows support pre-target presence of the two-building group; exact date allocation, facade and corrected-outline continuity remain unresolved. Visible pasteovers do not establish an individual correction date. Height is an unmeasured review extrusion, not 1939 architectural evidence.",
+      "color_rgb": [
+        0.61,
+        0.51,
+        0.38
+      ],
+      "collision": true,
+      "comparison_only": false,
+      "geometry_semantics": "Separate eastern store shell; not merged with the neighboring corner building. 1950 configuration is an inferred target-date proxy.",
+      "source_trace_id": "n50_store_6743",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": [
+        "E02"
+      ]
     },
     {
       "id": "s50_bank_southeast",
@@ -249,7 +517,13 @@
         0.46
       ],
       "collision": true,
-      "comparison_only": false
+      "comparison_only": false,
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "s50_bank_southeast",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
     },
     {
       "id": "s50_hollywood_theatre",
@@ -299,7 +573,13 @@
         0.32
       ],
       "collision": true,
-      "comparison_only": false
+      "comparison_only": false,
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "s50_hollywood_theatre",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
     },
     {
       "id": "s50_millers_envelope",
@@ -348,7 +628,13 @@
         0.36
       ],
       "collision": true,
-      "comparison_only": false
+      "comparison_only": false,
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "s50_millers_envelope",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
     },
     {
       "id": "s50_christie_hotel",
@@ -399,7 +685,13 @@
         0.46
       ],
       "collision": true,
-      "comparison_only": false
+      "comparison_only": false,
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "s50_christie_hotel",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
     },
     {
       "id": "n50_intermediate_factory_stores",
@@ -447,119 +739,14 @@
         0.62
       ],
       "collision": false,
-      "comparison_only": true
-    },
-    {
-      "id": "n50_mccadden_east_corner",
-      "name": "REST. / 6747 / 6745 / 1700-12 N.McCadden",
-      "kind": "mass",
-      "footprint_local_m": [
-        [
-          124.90698,
-          50.5346
-        ],
-        [
-          137.45468,
-          50.24996
-        ],
-        [
-          137.41482,
-          43.64189
-        ],
-        [
-          134.85305,
-          43.70954
-        ],
-        [
-          134.8206,
-          29.66058
-        ],
-        [
-          137.12092,
-          29.59452
-        ],
-        [
-          136.90116,
-          10.49941
-        ],
-        [
-          124.61458,
-          10.73042
-        ],
-        [
-          124.90698,
-          50.5346
-        ]
-      ],
-      "base_z_m": 0.0,
-      "height_m": 3.0,
-      "xy_status": "map_derived_provisional",
-      "z_status": "invented_placeholder",
-      "target_date_status": "not_asserted_for_1939",
-      "source_ids": [
-        "M50N"
-      ],
-      "map_states": [
-        "1950-11"
-      ],
-      "transform_id": "1950_1019_mapsnap_projected",
-      "uncertainty_m": 10.0,
-      "notes": "Outer shell excludes the unroofed rear recess in the east edge and first-floor projection toward McCadden. No attempt to assign1939 restaurant identity. Wire comparison extrusion only; no 1939 or height claim.",
-      "color_rgb": [
-        0.22,
-        0.49,
-        0.62
-      ],
-      "collision": false,
-      "comparison_only": true
-    },
-    {
-      "id": "n50_store_6743",
-      "name": "S. / 6743",
-      "kind": "mass",
-      "footprint_local_m": [
-        [
-          137.7684,
-          50.24804
-        ],
-        [
-          145.34661,
-          49.62947
-        ],
-        [
-          144.74457,
-          10.50362
-        ],
-        [
-          137.31946,
-          10.49686
-        ],
-        [
-          137.7684,
-          50.24804
-        ]
-      ],
-      "base_z_m": 0.0,
-      "height_m": 3.0,
-      "xy_status": "map_derived_provisional",
-      "z_status": "invented_placeholder",
-      "target_date_status": "not_asserted_for_1939",
-      "source_ids": [
-        "M50N"
-      ],
-      "map_states": [
-        "1950-11"
-      ],
-      "transform_id": "1950_1019_mapsnap_projected",
-      "uncertainty_m": 10.0,
-      "notes": "Long store shell east of corner; visible pasteovers preclude a date-continuity assertion. Wire comparison extrusion only; no 1939 or height claim.",
-      "color_rgb": [
-        0.22,
-        0.49,
-        0.62
-      ],
-      "collision": false,
-      "comparison_only": true
+      "comparison_only": true,
+      "comparison_reason": "Source-date configuration is not admitted as January 1939 building geometry.",
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "n50_intermediate_factory_stores",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
     },
     {
       "id": "n50_stores_6739_35",
@@ -607,7 +794,14 @@
         0.62
       ],
       "collision": false,
-      "comparison_only": true
+      "comparison_only": true,
+      "comparison_reason": "Source-date configuration is not admitted as January 1939 building geometry.",
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "n50_stores_6739_35",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
     },
     {
       "id": "n50_stores_6733_31",
@@ -655,7 +849,14 @@
         0.62
       ],
       "collision": false,
-      "comparison_only": true
+      "comparison_only": true,
+      "comparison_reason": "Source-date configuration is not admitted as January 1939 building geometry.",
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "n50_stores_6733_31",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
     },
     {
       "id": "n50_store_6727",
@@ -703,7 +904,14 @@
         0.62
       ],
       "collision": false,
-      "comparison_only": true
+      "comparison_only": true,
+      "comparison_reason": "Source-date configuration is not admitted as January 1939 building geometry.",
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "n50_store_6727",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
     },
     {
       "id": "n50_frontage_6725_21",
@@ -767,7 +975,14 @@
         0.62
       ],
       "collision": false,
-      "comparison_only": true
+      "comparison_only": true,
+      "comparison_reason": "Source-date configuration is not admitted as January 1939 building geometry.",
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "n50_frontage_6725_21",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
     },
     {
       "id": "n50_frontage_6719_17",
@@ -815,7 +1030,14 @@
         0.62
       ],
       "collision": false,
-      "comparison_only": true
+      "comparison_only": true,
+      "comparison_reason": "Source-date configuration is not admitted as January 1939 building geometry.",
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "n50_frontage_6719_17",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
     },
     {
       "id": "n50_frontage_6715_01",
@@ -871,7 +1093,14 @@
         0.62
       ],
       "collision": false,
-      "comparison_only": true
+      "comparison_only": true,
+      "comparison_reason": "Source-date configuration is not admitted as January 1939 building geometry.",
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "n50_frontage_6715_01",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
     },
     {
       "id": "s50_west_shops",
@@ -919,7 +1148,14 @@
         0.62
       ],
       "collision": false,
-      "comparison_only": true
+      "comparison_only": true,
+      "comparison_reason": "Source-date configuration is not admitted as January 1939 building geometry.",
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "s50_west_shops",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
     },
     {
       "id": "s50_middle_shops",
@@ -935,12 +1171,44 @@
           -14.34325
         ],
         [
+          86.41351,
+          -25.44525
+        ],
+        [
+          78.46674,
+          -25.38093
+        ],
+        [
+          78.44507,
+          -28.99444
+        ],
+        [
+          86.37612,
+          -29.05864
+        ],
+        [
           86.2813,
           -38.22302
         ],
         [
           66.45101,
           -37.80066
+        ],
+        [
+          66.50536,
+          -28.74069
+        ],
+        [
+          72.94293,
+          -28.7928
+        ],
+        [
+          72.9646,
+          -25.17928
+        ],
+        [
+          66.52704,
+          -25.12718
         ],
         [
           66.58955,
@@ -960,14 +1228,23 @@
       ],
       "transform_id": "1950_1048_independent_affine",
       "uncertainty_m": 5.0,
-      "notes": "Outer envelope; open light-well recesses omitted from grossoutline; no solidcandidate. Wire comparison extrusion only; no 1939 or height claim.",
+      "notes": "NPS item 62 gives 1914/1932 at representative address 6758 only. It does not directly date the complete 6762-6756 range or establish these well shapes for January 1939. This refinement is usable now for source-date comparison; any later visible target mass must disclose bracketing/date-transfer inference and preserve the voids. Outer corners are retained from the parent trace. New notch picks follow source well boundaries; where a notch meets an outer edge, its intersection is calculated on the existing parent edge to avoid introducing an inconsistent outer outline. Wire comparison extrusion only; no 1939 or height claim.",
       "color_rgb": [
         0.22,
         0.49,
         0.62
       ],
       "collision": false,
-      "comparison_only": true
+      "comparison_only": true,
+      "comparison_reason": "Source-date configuration is not admitted as January 1939 building geometry.",
+      "geometry_semantics": "Existing gross source envelope refined by two side-opening light-well notches. Thin enclosing frames and stair symbols are omitted at this tracing resolution.",
+      "source_trace_id": "s50_middle_shops",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": [
+        "E04"
+      ]
     },
     {
       "id": "s50_stores_6754",
@@ -1015,7 +1292,14 @@
         0.62
       ],
       "collision": false,
-      "comparison_only": true
+      "comparison_only": true,
+      "comparison_reason": "Source-date configuration is not admitted as January 1939 building geometry.",
+      "geometry_semantics": "Source-date outer-shell trace transferred as a provisional target-date hypothesis.",
+      "source_trace_id": "s50_stores_6754",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": []
     },
     {
       "id": "s50_hotel_golden_envelope",
@@ -1031,12 +1315,76 @@
           -14.85767
         ],
         [
+          136.86158,
+          -30.40995
+        ],
+        [
+          126.25391,
+          -30.32409
+        ],
+        [
+          126.23978,
+          -32.68073
+        ],
+        [
+          136.81853,
+          -32.76635
+        ],
+        [
+          136.6138,
+          -43.97237
+        ],
+        [
+          128.04152,
+          -43.90299
+        ],
+        [
+          128.02613,
+          -46.46911
+        ],
+        [
+          136.56693,
+          -46.53824
+        ],
+        [
           136.37272,
           -57.16825
         ],
         [
           112.49268,
           -56.76548
+        ],
+        [
+          112.63294,
+          -46.23978
+        ],
+        [
+          121.6411,
+          -46.31269
+        ],
+        [
+          121.65681,
+          -43.6942
+        ],
+        [
+          112.66782,
+          -43.62145
+        ],
+        [
+          112.81645,
+          -32.46735
+        ],
+        [
+          121.72373,
+          -32.53944
+        ],
+        [
+          121.74038,
+          -29.76384
+        ],
+        [
+          112.85343,
+          -29.69191
         ],
         [
           113.05927,
@@ -1056,18 +1404,27 @@
       ],
       "transform_id": "1950_1048_independent_affine",
       "uncertainty_m": 5.0,
-      "notes": "Grossouterenvelope with untracedlight-wells. Comparisononly; not included in1939solidscene. Wire comparison extrusion only; no 1939 or height claim.",
+      "notes": "Historical_dates re-read the 1919 source as HOTEL GLIDDEN, 70 ROOMS. Use the neutral address-range name for this 1950 office/store geometry. Neither Golden nor Gladden should be introduced as a target-date tenant label. The 1919/1950 outer envelopes bracket the target, but exact continuity and January 1939 use remain unresolved pending independent evidence. Outer corners retained from the legacy parent trace; notch intersections use its existing straight outer edges. The legacy ID contains golden, but it is not a reliable historical name. Wire comparison extrusion only; no 1939 or height claim.",
       "color_rgb": [
         0.22,
         0.49,
         0.62
       ],
       "collision": false,
-      "comparison_only": true
+      "comparison_only": true,
+      "comparison_reason": "Source-date configuration is not admitted as January 1939 building geometry.",
+      "geometry_semantics": "Existing gross envelope refined by four side-opening light-well notches. Exterior stair flights and thin frame/parapet thicknesses are excluded.",
+      "source_trace_id": "s50_hotel_golden_envelope",
+      "parent_trace_id": "",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": [
+        "E05"
+      ]
     },
     {
       "id": "bank_upper_provisional",
-      "name": "Synthetic bank tower setback",
+      "name": "Previous review: synthetic bank upper box",
       "kind": "landmark",
       "footprint_local_m": [
         [
@@ -1095,25 +1452,27 @@
       "height_m": 22,
       "xy_status": "invented_placeholder",
       "z_status": "invented_placeholder",
-      "target_date_status": "inferred_for_1939",
+      "target_date_status": "not_asserted_for_1939",
       "source_ids": [
         "H01"
       ],
       "map_states": [],
       "transform_id": "provisional_layout",
       "uncertainty_m": 10.0,
-      "notes": "Illustrative tower massing; fractional footprint setbacks are invented. The 24/22/6 m vertical stack is inherited from Stage0 and is not measured from Sanborn.",
+      "notes": "Superseded first-review massing. Fractional footprint setbacks are invented. The 24/22/6 m vertical stack is inherited from Stage0 and is not measured for January 1939. Hidden for comparison with the new printed-region placement hypothesis.",
       "color_rgb": [
         0.7,
         0.55,
         0.38
       ],
-      "collision": true,
-      "comparison_only": false
+      "collision": false,
+      "comparison_only": true,
+      "geometry_semantics": "Synthetic rectangular upper-box footprint from the initial review; no historical map XY claim.",
+      "comparison_reason": "Previous synthetic review option, retained for rollback and placement comparison; not source-date geometry."
     },
     {
       "id": "bank_crown_provisional",
-      "name": "Synthetic bank tower setback",
+      "name": "Previous review: synthetic bank upper box",
       "kind": "landmark",
       "footprint_local_m": [
         [
@@ -1141,21 +1500,201 @@
       "height_m": 6,
       "xy_status": "invented_placeholder",
       "z_status": "invented_placeholder",
-      "target_date_status": "inferred_for_1939",
+      "target_date_status": "not_asserted_for_1939",
       "source_ids": [
         "H01"
       ],
       "map_states": [],
       "transform_id": "provisional_layout",
       "uncertainty_m": 10.0,
-      "notes": "Illustrative tower massing; fractional footprint setbacks are invented. The 24/22/6 m vertical stack is inherited from Stage0 and is not measured from Sanborn.",
+      "notes": "Superseded first-review massing. Fractional footprint setbacks are invented. The 24/22/6 m vertical stack is inherited from Stage0 and is not measured for January 1939. Hidden for comparison with the new printed-region placement hypothesis.",
+      "color_rgb": [
+        0.7,
+        0.55,
+        0.38
+      ],
+      "collision": false,
+      "comparison_only": true,
+      "geometry_semantics": "Synthetic rectangular upper-box footprint from the initial review; no historical map XY claim.",
+      "comparison_reason": "Previous synthetic review option, retained for rollback and placement comparison; not source-date geometry."
+    },
+    {
+      "id": "bank_tower_region_hypothesis",
+      "name": "Bank corner tower: source-region placement hypothesis",
+      "kind": "landmark",
+      "footprint_local_m": [
+        [
+          17.15218,
+          26.73564
+        ],
+        [
+          22.7463,
+          26.59746
+        ],
+        [
+          26.5413,
+          22.93195
+        ],
+        [
+          26.40597,
+          17.83345
+        ],
+        [
+          22.51316,
+          13.95464
+        ],
+        [
+          17.02362,
+          14.09218
+        ],
+        [
+          12.9675,
+          17.81132
+        ],
+        [
+          13.157,
+          23.22169
+        ],
+        [
+          17.15218,
+          26.73564
+        ]
+      ],
+      "base_z_m": 24,
+      "height_m": 22,
+      "xy_status": "inferred",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "M50N",
+        "H01",
+        "P01",
+        "KEY50"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Printed octagonal region at the Hollywood/Highland corner, farther south than the initial synthetic upper rectangles. Interpreting it as an upper mass remains provisional. KEY50 confirms 14B means fourteen stories plus basement and the 183-prime annotation means ground-to-roof-line height in feet. The exact conversion is 55.7784 m in the later source state, not an adopted January 1939 height. Preserve the existing 52 m synthetic review option; do not infer finial height, precise roof level, uniform floor heights or a regularized octagon. Upper-level assignment is inferred. Both upper segments use the same printed region; the 24/22/6 m stack preserves the previous 52 m synthetic comparison height. It does not adopt source roof-line annotations as January 1939 metric dimensions and does not imply a measured crown setback.",
       "color_rgb": [
         0.7,
         0.55,
         0.38
       ],
       "collision": true,
-      "comparison_only": false
+      "comparison_only": false,
+      "geometry_semantics": "Printed octagonal tower-plan region, including obscured corners interpreted within the tracing tolerance; not an authenticated upper-roof footprint at a specified elevation. Reused for synthetic upper placement; this Z segmentation is illustrative, not an authenticated level footprint.",
+      "source_trace_id": "n50_bank_tower_plan_region",
+      "parent_trace_id": "n50_bank_ground",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": [
+        "S01_bank_upper_placement"
+      ],
+      "source_height_annotations": [
+        {
+          "source_label": "183'",
+          "source_value_ft": 183,
+          "converted_m": 55.7784,
+          "source_id": "M50N",
+          "interpretation_source_id": "KEY50",
+          "source_state": "1950-11",
+          "scope": "Printed corner-tower region marked 14B; edition key defines ground-to-roof-line height, not finial or flag top.",
+          "adopted_for_target_date": false,
+          "target_date_applicability": "January 1939 applicability and precise part/level scope remain provisional.",
+          "key_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json"
+        }
+      ]
+    },
+    {
+      "id": "bank_tower_continuation_hypothesis",
+      "name": "Bank corner tower: source-region placement hypothesis",
+      "kind": "landmark",
+      "footprint_local_m": [
+        [
+          17.15218,
+          26.73564
+        ],
+        [
+          22.7463,
+          26.59746
+        ],
+        [
+          26.5413,
+          22.93195
+        ],
+        [
+          26.40597,
+          17.83345
+        ],
+        [
+          22.51316,
+          13.95464
+        ],
+        [
+          17.02362,
+          14.09218
+        ],
+        [
+          12.9675,
+          17.81132
+        ],
+        [
+          13.157,
+          23.22169
+        ],
+        [
+          17.15218,
+          26.73564
+        ]
+      ],
+      "base_z_m": 46,
+      "height_m": 6,
+      "xy_status": "inferred",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "M50N",
+        "H01",
+        "P01",
+        "KEY50"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Printed octagonal region at the Hollywood/Highland corner, farther south than the initial synthetic upper rectangles. Interpreting it as an upper mass remains provisional. KEY50 confirms 14B means fourteen stories plus basement and the 183-prime annotation means ground-to-roof-line height in feet. The exact conversion is 55.7784 m in the later source state, not an adopted January 1939 height. Preserve the existing 52 m synthetic review option; do not infer finial height, precise roof level, uniform floor heights or a regularized octagon. Upper-level assignment is inferred. Both upper segments use the same printed region; the 24/22/6 m stack preserves the previous 52 m synthetic comparison height. It does not adopt source roof-line annotations as January 1939 metric dimensions and does not imply a measured crown setback.",
+      "color_rgb": [
+        0.7,
+        0.55,
+        0.38
+      ],
+      "collision": true,
+      "comparison_only": false,
+      "geometry_semantics": "Printed octagonal tower-plan region, including obscured corners interpreted within the tracing tolerance; not an authenticated upper-roof footprint at a specified elevation. Reused for synthetic upper placement; this Z segmentation is illustrative, not an authenticated level footprint.",
+      "source_trace_id": "n50_bank_tower_plan_region",
+      "parent_trace_id": "n50_bank_ground",
+      "provisional_cutoff_segments": [],
+      "boundary_note": "",
+      "evidence_ids": [
+        "S01_bank_upper_placement"
+      ],
+      "source_height_annotations": [
+        {
+          "source_label": "183'",
+          "source_value_ft": 183,
+          "converted_m": 55.7784,
+          "source_id": "M50N",
+          "interpretation_source_id": "KEY50",
+          "source_state": "1950-11",
+          "scope": "Printed corner-tower region marked 14B; edition key defines ground-to-roof-line height, not finial or flag top.",
+          "adopted_for_target_date": false,
+          "target_date_applicability": "January 1939 applicability and precise part/level scope remain provisional.",
+          "key_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json"
+        }
+      ]
     },
     {
       "id": "review_road_hollywood",
@@ -1708,5 +2247,5 @@
       "comparison_only": false
     }
   ],
-  "notes": "Review candidate only. Seven building shells use provisional map XY with evidence of their identity before January 1939. The 1950 northern sheet has 7.3 m RMS error against independent map checks and a 10 m working review allowance, not a guaranteed bound. Diagnostics from three vertices on one modern bank parcel show closer local agreement but do not prove historical correspondence. Metric Z, tower setbacks, and carriageway/sidewalk division remain synthetic. The 1919/1950 maps are source states, not 1939 snapshots. Canonical Stage0 and Unreal bytes are unchanged."
+  "notes": "Review candidate only. Ten building/frontage components use provisional map XY with independent evidence of their presence before January 1939. The new 6765-6773 front-region cutoff partly follows a pasted-map seam and is not a measured rear wall. The two Pickwick-group components retain their separate corrected-plan configurations as hypotheses. The 1950 northern sheet has 7.3 m RMS error against independent map checks and a 10 m working review allowance, not a guaranteed bound. Diagnostics from three vertices on one modern bank parcel show closer local agreement but do not prove historical correspondence. The bank upper placement uses a printed corner-tower region with inferred level assignment; its 24/22/6 m vertical segmentation remains synthetic. The former upper rectangles remain hidden comparison objects. Metric Z and carriageway/sidewalk division remain unmeasured for January 1939. The 1919/1950 maps are source states, not 1939 snapshots. Canonical Stage0 and Unreal bytes are unchanged."
 }

@@ -7,8 +7,9 @@ Run with Blender::
     --patch data/highland_sanborn_review.json --output examples/highland_sanborn_review --render
 
 No canonical JSON, Stage 0 Blender file, or Unreal file is overwritten. Exact
-polygon XY is transferred; extrusion heights remain provisional. Later-state
-comparisons remain in a separate hidden collection and are not exported to OBJ.
+polygon XY is transferred; extrusion heights remain provisional. Source-state
+and previous-review comparisons remain in a separate hidden collection and are
+not exported to OBJ.
 """
 from __future__ import annotations
 
@@ -74,6 +75,10 @@ def extrude(feature, target):
     obj["collision_requested"] = feature["collision"]
     obj["comparison_only"] = feature["comparison_only"]
     obj["notes"] = feature["notes"]
+    obj["geometry_semantics"] = feature.get("geometry_semantics", "Synthetic review surface")
+    obj["provisional_cutoff_segments_json"] = json.dumps(feature.get("provisional_cutoff_segments", []))
+    obj["source_height_annotations_json"] = json.dumps(feature.get("source_height_annotations", []))
+    obj["comparison_reason"] = feature.get("comparison_reason", "")
     obj["review_record_json"] = json.dumps(feature, sort_keys=True)
     if feature["comparison_only"]:
         obj.hide_render = True
@@ -157,7 +162,7 @@ def main():
             obj["z_status"] = "invented_placeholder"
             originals.append(obj)
     candidates = stage.collection("04_Sanborn_candidate__XY_AND_HEIGHTS_PROVISIONAL", scene.collection)
-    comparisons = stage.collection("05_Later_map_comparison__NOT_ASSERTED_FOR_1939", scene.collection)
+    comparisons = stage.collection("05_Source_and_previous_review_comparisons", scene.collection)
     comparisons.hide_render = True
     comparisons.hide_viewport = True
     new_objects, checks = [], []
@@ -183,7 +188,7 @@ def main():
     obj_path = output / "highland_sanborn_review.obj"
     bpy.ops.wm.save_as_mainfile(filepath=str(blend_path))
     # Include visible candidate geometry and retained scale car only; the hidden
-    # later-state comparisons are deliberately absent from the portable OBJ.
+    # source-state and previous-review comparisons are absent from the OBJ.
     for obj in bpy.context.view_layer.objects:
         obj.select_set(obj.type == "MESH" and not obj.hide_render and not obj.get("comparison_only", False))
     bpy.ops.wm.obj_export(filepath=str(obj_path), export_selected_objects=True,
@@ -208,6 +213,7 @@ def main():
         "review_patch_sha256": scene["review_patch_sha256"],
         "mesh_vertex_checks": checks,
         "comparison_only_collection_hidden": True,
+        "comparison_collection_name": comparisons.name,
         "comparison_only_objects_exported_to_obj": 0,
         "retained_boxes_verified": [],
         "outputs": outputs,

@@ -1,0 +1,187 @@
+{
+  "type": "FeatureCollection",
+  "name": "frontage_residuals",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32611"
+    }
+  },
+  "description": "Three actual-scale residuals drawn from unchanged adopted predictions to the County references; signed error attributes use prediction-minus-reference.",
+  "analysis_date": "2026-12-12",
+  "analysis_crs": "EPSG:32611",
+  "axis_units": "metres",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "NF_TOB_W_residual",
+      "properties": {
+        "control_id": "NF_TOB_W",
+        "label": "West frontage corner of provisional west Toberman shell",
+        "reference_group": "LA_COUNTY_TOBERMAN_FRONTAGE",
+        "reference_group_note": "Three correlated vertices from one County parcel dataset and two adjoining frontage components; not independent surveys.",
+        "source_sheet": "1950_1019",
+        "map_source_id": "M50N",
+        "reference_source_id": "LA_PARCEL",
+        "map_source_url": "https://www.loc.gov/item/sanborn00656_059/",
+        "reference_source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "reference_query_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0/query?f=geojson&where=AIN+IN+%28%275547011001%27%2C%275547011002%27%2C%275547011015%27%2C%275547011016%27%29&outSR=4326&returnGeometry=true&outFields=OBJECTID%2CAIN%2CSitusAddress%2CYearBuilt1%2CAssr_Map%2CSpatialChangeDate",
+        "reference_ain": "5547011001;5547011016",
+        "reference_epoch": "2026-12-12 query of current County geometry",
+        "target_date": "1939-01",
+        "native_pixel_x": 1780,
+        "native_pixel_y": 7500,
+        "native_trace_source": "n50_toberman_west",
+        "pixel_convention": "Native JPEG pixels; origin upper-left; x right, y down. No additional rescaling.",
+        "trace_tolerance_px": 8,
+        "role": "diagnostic_only_not_fit",
+        "correspondence_status": "Toberman property correspondence provisional",
+        "historical_caveat": "Current parcel vertex and historical wall/frontage coincidence remain unproved; current addresses do not authenticate 1939 footprint continuity.",
+        "transform_id": "1950_1019_mapsnap_projected",
+        "refitted": false,
+        "error_east_m": -0.7155114730703644,
+        "error_north_m": -2.7406601668335497,
+        "radial_error_m": 2.8325209298720857,
+        "error_convention": "Adopted prediction minus County reference; negative north means prediction lies south of reference.",
+        "position_allowance_m": 10.0,
+        "allowance_kind": "Working review allowance; neither a guaranteed bound nor a statistical confidence interval.",
+        "allowance_changed": false,
+        "scope_note": "Additional frontage diagnostics only. Existing controls and northern withheld checks remain unchanged; one frontage does not establish north-south accuracy elsewhere.",
+        "diagnostic_input_file": "research/sanborn_highland/followup/north_frontage/frontage_diagnostic_results.json",
+        "diagnostic_input_sha256": "2c935d1e8d94201d27370654242a1328fbf29a6a5a3ca8190f556598d017f05d",
+        "geometry_role": "Residual from adopted prediction to modern County reference",
+        "line_direction": "adopted_prediction_to_reference",
+        "vector_east_m": 0.7155114730703644,
+        "vector_north_m": 2.7406601668335497,
+        "vector_scale_factor": 1.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376579.494296945,
+            3774236.7288882337
+          ],
+          [
+            376580.20980841806,
+            3774239.4695484005
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NF_TOB_M_residual",
+      "properties": {
+        "control_id": "NF_TOB_M",
+        "label": "Shared frontage corner between provisional west/east Toberman shells",
+        "reference_group": "LA_COUNTY_TOBERMAN_FRONTAGE",
+        "reference_group_note": "Three correlated vertices from one County parcel dataset and two adjoining frontage components; not independent surveys.",
+        "source_sheet": "1950_1019",
+        "map_source_id": "M50N",
+        "reference_source_id": "LA_PARCEL",
+        "map_source_url": "https://www.loc.gov/item/sanborn00656_059/",
+        "reference_source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "reference_query_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0/query?f=geojson&where=AIN+IN+%28%275547011001%27%2C%275547011002%27%2C%275547011015%27%2C%275547011016%27%29&outSR=4326&returnGeometry=true&outFields=OBJECTID%2CAIN%2CSitusAddress%2CYearBuilt1%2CAssr_Map%2CSpatialChangeDate",
+        "reference_ain": "5547011016;5547011015",
+        "reference_epoch": "2026-12-12 query of current County geometry",
+        "target_date": "1939-01",
+        "native_pixel_x": 2231,
+        "native_pixel_y": 7511,
+        "native_trace_source": "n50_toberman_west",
+        "pixel_convention": "Native JPEG pixels; origin upper-left; x right, y down. No additional rescaling.",
+        "trace_tolerance_px": 8,
+        "role": "diagnostic_only_not_fit",
+        "correspondence_status": "Toberman property correspondence provisional",
+        "historical_caveat": "Current parcel vertex and historical wall/frontage coincidence remain unproved; current addresses do not authenticate 1939 footprint continuity.",
+        "transform_id": "1950_1019_mapsnap_projected",
+        "refitted": false,
+        "error_east_m": 0.06204751064069569,
+        "error_north_m": -3.3354572453536093,
+        "radial_error_m": 3.3360343117477966,
+        "error_convention": "Adopted prediction minus County reference; negative north means prediction lies south of reference.",
+        "position_allowance_m": 10.0,
+        "allowance_kind": "Working review allowance; neither a guaranteed bound nor a statistical confidence interval.",
+        "allowance_changed": false,
+        "scope_note": "Additional frontage diagnostics only. Existing controls and northern withheld checks remain unchanged; one frontage does not establish north-south accuracy elsewhere.",
+        "diagnostic_input_file": "research/sanborn_highland/followup/north_frontage/frontage_diagnostic_results.json",
+        "diagnostic_input_sha256": "2c935d1e8d94201d27370654242a1328fbf29a6a5a3ca8190f556598d017f05d",
+        "geometry_role": "Residual from adopted prediction to modern County reference",
+        "line_direction": "adopted_prediction_to_reference",
+        "vector_east_m": -0.06204751064069569,
+        "vector_north_m": 3.3354572453536093,
+        "vector_scale_factor": 1.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376603.0724199652,
+            3774236.0127581106
+          ],
+          [
+            376603.01037245453,
+            3774239.348215356
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "NF_TOB_E_residual",
+      "properties": {
+        "control_id": "NF_TOB_E",
+        "label": "East frontage corner at north McCadden side",
+        "reference_group": "LA_COUNTY_TOBERMAN_FRONTAGE",
+        "reference_group_note": "Three correlated vertices from one County parcel dataset and two adjoining frontage components; not independent surveys.",
+        "source_sheet": "1950_1019",
+        "map_source_id": "M50N",
+        "reference_source_id": "LA_PARCEL",
+        "map_source_url": "https://www.loc.gov/item/sanborn00656_059/",
+        "reference_source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "reference_query_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0/query?f=geojson&where=AIN+IN+%28%275547011001%27%2C%275547011002%27%2C%275547011015%27%2C%275547011016%27%29&outSR=4326&returnGeometry=true&outFields=OBJECTID%2CAIN%2CSitusAddress%2CYearBuilt1%2CAssr_Map%2CSpatialChangeDate",
+        "reference_ain": "5547011015",
+        "reference_epoch": "2026-12-12 query of current County geometry",
+        "target_date": "1939-01",
+        "native_pixel_x": 2678,
+        "native_pixel_y": 7527,
+        "native_trace_source": "n50_toberman_east",
+        "pixel_convention": "Native JPEG pixels; origin upper-left; x right, y down. No additional rescaling.",
+        "trace_tolerance_px": 8,
+        "role": "diagnostic_only_not_fit",
+        "correspondence_status": "Toberman property correspondence provisional",
+        "historical_caveat": "Current parcel vertex and historical wall/frontage coincidence remain unproved; current addresses do not authenticate 1939 footprint continuity.",
+        "transform_id": "1950_1019_mapsnap_projected",
+        "refitted": false,
+        "error_east_m": -0.15736233576899394,
+        "error_north_m": -4.187581294681877,
+        "radial_error_m": 4.190536958945502,
+        "error_convention": "Adopted prediction minus County reference; negative north means prediction lies south of reference.",
+        "position_allowance_m": 10.0,
+        "allowance_kind": "Working review allowance; neither a guaranteed bound nor a statistical confidence interval.",
+        "allowance_changed": false,
+        "scope_note": "Additional frontage diagnostics only. Existing controls and northern withheld checks remain unchanged; one frontage does not establish north-south accuracy elsewhere.",
+        "diagnostic_input_file": "research/sanborn_highland/followup/north_frontage/frontage_diagnostic_results.json",
+        "diagnostic_input_sha256": "2c935d1e8d94201d27370654242a1328fbf29a6a5a3ca8190f556598d017f05d",
+        "geometry_role": "Residual from adopted prediction to modern County reference",
+        "line_direction": "adopted_prediction_to_reference",
+        "vector_east_m": 0.15736233576899394,
+        "vector_north_m": 4.187581294681877,
+        "vector_scale_factor": 1.0
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376626.4398243992,
+            3774235.037743118
+          ],
+          [
+            376626.59718673496,
+            3774239.225324413
+          ]
+        ]
+      }
+    }
+  ]
+}

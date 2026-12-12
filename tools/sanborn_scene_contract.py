@@ -179,6 +179,36 @@ def validate_patch(base, base_sha256, patch, known_source_ids=None):
         evidence = feature.get("evidence_ids", [])
         if not isinstance(evidence, list) or any(not isinstance(s, str) or not s for s in evidence):
             raise ReviewError(f"{where}.evidence_ids: expected string array")
+        if "geometry_semantics" in feature:
+            text(feature["geometry_semantics"], f"{where}.geometry_semantics")
+        cutoffs = feature.get("provisional_cutoff_segments", [])
+        if not isinstance(cutoffs, list):
+            raise ReviewError(f"{where}.provisional_cutoff_segments: expected segment array")
+        for segment in cutoffs:
+            if (not isinstance(segment, list) or len(segment) != 2
+                    or any(type(index) is not int for index in segment)
+                    or not 0 <= segment[0] < len(ring) - 1
+                    or segment[1] != segment[0] + 1):
+                raise ReviewError(f"{where}: cutoff segment must index a consecutive edge of the closed ring")
+        if len({tuple(segment) for segment in cutoffs}) != len(cutoffs):
+            raise ReviewError(f"{where}: duplicate cutoff segment")
+        if cutoffs:
+            text(feature.get("geometry_semantics"), f"{where}.geometry_semantics")
+            text(feature.get("boundary_note"), f"{where}.boundary_note")
+            if feature["xy_status"] != "inferred":
+                raise ReviewError(f"{where}: provisional component cutoffs require inferred XY")
+        annotations = feature.get("source_height_annotations", [])
+        if not isinstance(annotations, list):
+            raise ReviewError(f"{where}.source_height_annotations: expected annotation array")
+        for annotation in annotations:
+            if not isinstance(annotation, dict) or annotation.get("adopted_for_target_date") is not False:
+                raise ReviewError(f"{where}: source-state height annotations must remain unadopted for the target date")
+            for field in ["source_label", "source_state", "scope", "target_date_applicability"]:
+                text(annotation.get(field), f"{where}.source_height_annotations.{field}")
+            feet = number(annotation.get("source_value_ft"), f"{where}.source_height_annotations.source_value_ft")
+            metres = number(annotation.get("converted_m"), f"{where}.source_height_annotations.converted_m")
+            if feet <= 0 or abs(metres - feet * 0.3048) > 1e-8:
+                raise ReviewError(f"{where}: source height unit conversion must preserve international feet to metres")
     if not has_candidate:
         raise ReviewError("At least one provisional candidate must be visible")
     spawn = base["spawn"]["position_m"]

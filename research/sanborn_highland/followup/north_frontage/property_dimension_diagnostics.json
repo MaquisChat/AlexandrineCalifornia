@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-12",
+  "source_epoch": "Current County GIS retrieved 2026-12-12; assessor map carries a 2014 revision stamp and 2002 copyright notice",
+  "linear_units": "Printed figures transcribed as feet from the assessor map. GIS check measured in EPSG:32611 metres; feet use 0.3048 m/ft. Decimal precision is not a statement of surveying accuracy.",
+  "status": "Modern property dimensions only. Building-wall coincidence and January1939 continuity provisional. No scale change adopted.",
+  "frontages": {
+    "5547011002": {
+      "west": [
+        -118.33854282084107,
+        34.101687988070545
+      ],
+      "east": [
+        -118.33830499240051,
+        34.10168950600936
+      ],
+      "printed_components_ft": [
+        29,
+        43
+      ],
+      "printed_total_ft": 72,
+      "gis_span_m": 21.94150422920654,
+      "gis_span_ft": 71.98656243177999,
+      "properties": {
+        "OBJECTID": 1328083,
+        "AIN": "5547011002",
+        "SitusAddress": "6777 HOLLYWOOD BLVD",
+        "YearBuilt1": "1928",
+        "Assr_Map": "5547-011",
+        "SpatialChangeDate": null
+      }
+    },
+    "5547011001": {
+      "west": [
+        -118.33830499240051,
+        34.10168950600936
+      ],
+      "east": [
+        -118.33801761652796,
+        34.10169138192362
+      ],
+      "printed_components_ft": [
+        29,
+        58
+      ],
+      "printed_total_ft": 87,
+      "gis_span_m": 26.512669636073245,
+      "gis_span_ft": 86.98382426533216,
+      "properties": {
+        "OBJECTID": 1328082,
+        "AIN": "5547011001",
+        "SitusAddress": "6763 HOLLYWOOD BLVD",
+        "YearBuilt1": "1929",
+        "Assr_Map": "5547-011",
+        "SpatialChangeDate": null
+      }
+    },
+    "5547011016": {
+      "west": [
+        -118.33801761652796,
+        34.10169138192362
+      ],
+      "east": [
+        -118.33777047320729,
+        34.10169297982482
+      ],
+      "printed_components_ft": [
+        74.6
+      ],
+      "printed_total_ft": 74.6,
+      "gis_span_m": 22.800886870666556,
+      "gis_span_ft": 74.80605928696376,
+      "properties": {
+        "OBJECTID": 1328087,
+        "AIN": "5547011016",
+        "SitusAddress": "6755 HOLLYWOOD BLVD",
+        "YearBuilt1": "1922",
+        "Assr_Map": "5547-011",
+        "SpatialChangeDate": null
+      }
+    },
+    "5547011015": {
+      "west": [
+        -118.33777047320729,
+        34.10169297982482
+      ],
+      "east": [
+        -118.33751480778886,
+        34.10169465598249
+      ],
+      "printed_components_ft": [
+        35.3,
+        42.1
+      ],
+      "printed_total_ft": 77.4,
+      "gis_span_m": 23.58713441864373,
+      "gis_span_ft": 77.38561160972351,
+      "properties": {
+        "OBJECTID": 1328086,
+        "AIN": "5547011015",
+        "SitusAddress": "6753 HOLLYWOOD BLVD",
+        "YearBuilt1": "1922",
+        "Assr_Map": "5547-011",
+        "SpatialChangeDate": null
+      }
+    }
+  },
+  "bank_highland_side": {
+    "printed_length_ft": 116,
+    "reference_start_lonlat": [
+      -118.33854282084107,
+      34.101687988070545
+    ],
+    "reference_end_lonlat": [
+      -118.3385444779495,
+      34.102007534620775
+    ],
+    "gis_span_m": 35.438266423447374
+  }
+}

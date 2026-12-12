@@ -1,0 +1,65 @@
+{
+  "source": "Commons original909x659PNG;1929publication attribution from repository record; original magazine issue not recovered",
+  "method": "Visual outer-wall envelope and corner-cut comparison only. Diagram rotated90degrees clockwise to compare with north-up Sanborn. No geographic registration or scale calibration.",
+  "plan_pixel_ring": [
+    [
+      54,
+      33
+    ],
+    [
+      872,
+      33
+    ],
+    [
+      872,
+      474
+    ],
+    [
+      782,
+      562
+    ],
+    [
+      54,
+      562
+    ],
+    [
+      54,
+      33
+    ]
+  ],
+  "manual_pick_tolerance_px": 10,
+  "plan_envelope_short_px": 529,
+  "plan_envelope_long_px": 818,
+  "plan_long_short_ratio": 1.5463137996219283,
+  "sanborn_source_trace": "n50_bank_ground",
+  "sanborn_pixel_ring": [
+    [
+      860,
+      6821
+    ],
+    [
+      1286,
+      6827
+    ],
+    [
+      1276,
+      7483
+    ],
+    [
+      920,
+      7478
+    ],
+    [
+      842,
+      7407
+    ],
+    [
+      860,
+      6821
+    ]
+  ],
+  "sanborn_approx_envelope_short_px": 430.03552615676233,
+  "sanborn_approx_envelope_long_px": 656.6613720870771,
+  "sanborn_long_short_ratio": 1.5269933113565646,
+  "interpretation": "Both envelopes are approximately1.5:1 with a similarly proportioned southwest chamfer. This supports broad pre-1939 shape correspondence, conditional on the source attribution; it supplies no absolute dimensions or geographic position."
+}

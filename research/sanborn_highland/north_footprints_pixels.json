@@ -3,7 +3,7 @@
   "title": "Native-pixel traces: north Hollywood frontage, Sanborn1019",
   "pixel_convention": "Native downloaded JPEG pixels; origin top-left; x right, y down; rings explicitly closed. No resizing applied to coordinates.",
   "method": "Manual visual outer-shell tracing from native JPEG crops; no automatic footprint generation or georeferencing in this file. Pixel picks follow centers of printed outline strokes; approximately8px tracing tolerance, separate from registration/date uncertainty.",
-  "scope": "Selected frontage from Highland through McCadden and eastward toward LasPalmas. Source-date comparison geometry; root builder must choose target1939 candidates and clip scene extent. Not a complete building or parcel inventory.",
+  "scope": "Selected frontage from Highland through McCadden and eastward toward LasPalmas. Source-date comparison geometry; root builder must choose target1939 candidates and clip scene extent. Not a complete building or parcel inventory. Expansion adds a disclosed frontage-region mask and a separate printed bank tower-plan region; not every polygon is an independent ground building.",
   "height_policy": "No story count or prime-marked annotation is converted to metric height here.",
   "source_files": {
     "1919": {
@@ -403,12 +403,50 @@
         "6781",
         "6779"
       ],
-      "notes": "Ground outer shell only, including southwest chamfer. Internal octagonal/tower divisions and stepped elevations are not adopted as separate upper geometry. JAN.1938 is a local construction/fire-equipment annotation, not a whole-sheet date.",
+      "notes": "Ground outer shell including the southwest chamfer. The printed corner-tower region is tracked separately as an upper-placement hypothesis; its level assignment remains inferred. JAN.1938 is a local construction/fire-equipment annotation, not a whole-sheet date. The verified edition key interprets 70/90/183-prime annotations as source-state ground-to-roof-line heights; exact January 1939 applicability is unverified and these values are not adopted for the scene Z.",
       "target_status_recommended": "candidate_inferred_for_1939",
       "target_status_reason": "1937 H01 establishes bank presence; dated/local labels and historic nomination can support pre-target presence. Exact 1950 shell continuity to January1939 remains inferred.",
       "tracing_tolerance_px": 8,
       "height_adopted": false,
-      "inspection_label": "50-01"
+      "inspection_label": "50-01",
+      "source_height_annotations": [
+        {
+          "source_label": "70'",
+          "source_value_ft": 70,
+          "converted_m": 21.336,
+          "source_id": "M50N",
+          "interpretation_source_id": "KEY50",
+          "source_state": "1950-11",
+          "scope": "Northern bank part marked 6B; edition key defines ground-to-roof-line height, not finial or flag top.",
+          "adopted_for_target_date": false,
+          "target_date_applicability": "January 1939 applicability and precise part/level scope remain provisional.",
+          "key_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json"
+        },
+        {
+          "source_label": "90'",
+          "source_value_ft": 90,
+          "converted_m": 27.432,
+          "source_id": "M50N",
+          "interpretation_source_id": "KEY50",
+          "source_state": "1950-11",
+          "scope": "Middle bank part marked 8B; edition key defines ground-to-roof-line height, not finial or flag top.",
+          "adopted_for_target_date": false,
+          "target_date_applicability": "January 1939 applicability and precise part/level scope remain provisional.",
+          "key_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json"
+        },
+        {
+          "source_label": "183'",
+          "source_value_ft": 183,
+          "converted_m": 55.7784,
+          "source_id": "M50N",
+          "interpretation_source_id": "KEY50",
+          "source_state": "1950-11",
+          "scope": "Printed corner-tower region marked 14B; edition key defines ground-to-roof-line height, not finial or flag top.",
+          "adopted_for_target_date": false,
+          "target_date_applicability": "January 1939 applicability and precise part/level scope remain provisional.",
+          "key_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json"
+        }
+      ]
     },
     {
       "id": "n50_intermediate_factory_stores",
@@ -584,12 +622,16 @@
         "6745",
         "1700-12 N.McCadden"
       ],
-      "notes": "Outer shell excludes the unroofed rear recess in the east edge and first-floor projection toward McCadden. No attempt to assign1939 restaurant identity.",
-      "target_status_recommended": "comparison_only",
-      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "notes": "Outer shell excludes the unroofed rear recess in the east edge and first-floor projection toward McCadden. NPS item 35 describes two buildings with 1917/1925/1936 dates; City records associate 6743-6747 and McCadden addresses with the group. Allocation of each date to this shell and exact corrected-plan continuity remain unresolved. No exact January 1939 restaurant identity is asserted.",
+      "target_status_recommended": "candidate_inferred_for_1939",
+      "target_status_reason": "NPS item 35 and City address-group entries support pre-1939 presence of the two-component group; exact assignment of dates and corrected-plan continuity remain provisional.",
       "tracing_tolerance_px": 8,
       "height_adopted": false,
-      "inspection_label": "50-05"
+      "inspection_label": "50-05",
+      "geometry_semantics": "Separate corner-building outer shell; side recess preserved. Revised 1950 configuration used as an inferred January 1939 proxy, not a contemporaneous plan.",
+      "evidence_ids": [
+        "E02"
+      ]
     },
     {
       "id": "n50_store_6743",
@@ -622,12 +664,16 @@
         "S.",
         "6743"
       ],
-      "notes": "Long store shell east of corner; visible pasteovers preclude a date-continuity assertion.",
-      "target_status_recommended": "comparison_only",
-      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "notes": "Long store shell east of the corner. NPS item 35 and City rows support pre-target presence of the two-building group; exact date allocation, facade and corrected-outline continuity remain unresolved. Visible pasteovers do not establish an individual correction date.",
+      "target_status_recommended": "candidate_inferred_for_1939",
+      "target_status_reason": "Independent inventory evidence supports the two-component group before the target; this exact corrected outline remains a proxy.",
       "tracing_tolerance_px": 8,
       "height_adopted": false,
-      "inspection_label": "50-06"
+      "inspection_label": "50-06",
+      "geometry_semantics": "Separate eastern store shell; not merged with the neighboring corner building. 1950 configuration is an inferred target-date proxy.",
+      "evidence_ids": [
+        "E02"
+      ]
     },
     {
       "id": "n50_stores_6739_35",
@@ -887,6 +933,166 @@
       "tracing_tolerance_px": 8,
       "height_adopted": false,
       "inspection_label": "50-12"
+    },
+    {
+      "id": "n50_frontage_6765_6773_region",
+      "parent_trace_id": "n50_intermediate_factory_stores",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          1292,
+          7236
+        ],
+        [
+          1728,
+          7244
+        ],
+        [
+          1728,
+          7253
+        ],
+        [
+          1775,
+          7256
+        ],
+        [
+          1774,
+          7499
+        ],
+        [
+          1290,
+          7487
+        ],
+        [
+          1292,
+          7236
+        ]
+      ],
+      "geometry_semantics": "Frontage review mask within the existing full-depth envelope. Its north edge follows a partly visible line and a pasted-paper seam; that edge is NOT authenticated as an exterior rear wall.",
+      "source_labels": [
+        "6773",
+        "6771-69",
+        "6767",
+        "6765",
+        "S.",
+        "REST.",
+        "ENTR."
+      ],
+      "recommended_xy_status": "inferred",
+      "recommended_target_status": "inferred_for_1939_as_frontage_region_only",
+      "tracing_tolerance_px": 8,
+      "boundary_note": "The first three ring segments are a source-region cutoff, partly coincident with a pasted-map seam. They must never be exported as a measured 1939 rear wall or used to infer the rear building depth.",
+      "notes": "NPS item 38 dates the 6765 office/retail building to 1928; the City inventory associates 6765-6773. This supports pre-target frontage presence, not the deep CORSET MFG rear. A visible review mass may use this mask only with the cutoff explicitly disclosed. Preserve the original full-depth trace as hidden source-date comparison.",
+      "height_adopted": false,
+      "target_status_recommended": "candidate_inferred_for_1939",
+      "target_status_reason": "Independent pre-target identity evidence supports a provisional date transfer; exact geometry and level assignment remain inferred.",
+      "xy_status": "inferred",
+      "scene_role": "candidate_frontage_region",
+      "provisional_cutoff_segments": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "inspection_label": "50-13",
+      "evidence_ids": [
+        "E01"
+      ]
+    },
+    {
+      "id": "n50_bank_tower_plan_region",
+      "parent_trace_id": "n50_bank_ground",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          921,
+          7235
+        ],
+        [
+          1028,
+          7237
+        ],
+        [
+          1101,
+          7307
+        ],
+        [
+          1099,
+          7405
+        ],
+        [
+          1025,
+          7480
+        ],
+        [
+          920,
+          7478
+        ],
+        [
+          842,
+          7407
+        ],
+        [
+          845,
+          7303
+        ],
+        [
+          921,
+          7235
+        ]
+      ],
+      "geometry_semantics": "Printed octagonal tower-plan region, including obscured corners interpreted within the tracing tolerance; not an authenticated upper-roof footprint at a specified elevation.",
+      "source_labels": [
+        "14B",
+        "183'",
+        "BANK"
+      ],
+      "recommended_xy_status": "inferred",
+      "recommended_target_status": "inferred_for_1939_as_upper_mass_placement_hypothesis",
+      "tracing_tolerance_px": 8,
+      "notes": "Printed octagonal region at the Hollywood/Highland corner, farther south than the initial synthetic upper rectangles. Interpreting it as an upper mass remains provisional. KEY50 confirms 14B means fourteen stories plus basement and the 183-prime annotation means ground-to-roof-line height in feet. The exact conversion is 55.7784 m in the later source state, not an adopted January 1939 height. Preserve the existing 52 m synthetic review option; do not infer finial height, precise roof level, uniform floor heights or a regularized octagon.",
+      "height_adopted": false,
+      "story_symbol_reference": {
+        "source_id": "KEY50",
+        "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json",
+        "interpretation": "Edition key: nB identifies stories plus basement; prime-marked heights are feet from ground to roof line. Target-date applicability and part/level scope are separate uncertainties.",
+        "verification": "Native edition-key image inspected by historical_dates; followup/edition_key/edition_key_manifest.json preserves the evidence."
+      },
+      "target_status_recommended": "inferred_upper_region_hypothesis",
+      "target_status_reason": "Independent pre-target identity evidence supports a provisional date transfer; exact geometry and level assignment remain inferred.",
+      "xy_status": "inferred",
+      "scene_role": "upper_region_reference",
+      "provisional_cutoff_segments": [],
+      "inspection_label": "50-14",
+      "evidence_ids": [
+        "S01_bank_upper_placement"
+      ],
+      "source_height_annotations": [
+        {
+          "source_label": "183'",
+          "source_value_ft": 183,
+          "converted_m": 55.7784,
+          "source_id": "M50N",
+          "interpretation_source_id": "KEY50",
+          "source_state": "1950-11",
+          "scope": "Printed corner-tower region marked 14B; edition key defines ground-to-roof-line height, not finial or flag top.",
+          "adopted_for_target_date": false,
+          "target_date_applicability": "January 1939 applicability and precise part/level scope remain provisional.",
+          "key_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json"
+        }
+      ]
     }
   ]
 }

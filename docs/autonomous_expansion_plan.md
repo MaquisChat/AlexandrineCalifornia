@@ -13,7 +13,10 @@ separate, verified integration actually requires a change. Record evidence and
 remaining uncertainty on every added component. Use normal fast-forward updates;
 fetch and reconcile a changed remote head rather than force-pushing over it.
 
-## Completed review checkpoint
+## Initial review checkpoint — published 12 December
+
+Published to `main` as
+[`a2b7bc3`](https://github.com/MaquisChat/AlexandrineCalifornia/commit/a2b7bc3341a25152ab2fd3e8d83b3de179f0b84b).
 
 - Four native LOC scans: Volume 10 sheets 1019 and 1048, 1919 and corrected
   through November 1950, with MapSnap annotations and source hashes.
@@ -69,3 +72,49 @@ Each completed pass should append a dated entry here with the new evidence,
 features added or rejected, relevant validation, and remaining priorities.
 Commit messages should explain the historical or geometric improvement. Avoid
 committing ZIP distributions, temporary crop grids, caches or Blender backups.
+
+## Expansion checkpoint — 12 December 2026
+
+The next model adds the 6765–6773 provisional frontage region and two separate
+Pickwick-associated components. It moves the bank upper masses onto the printed
+corner-tower region while keeping the 52 m vertical stack synthetic. Two southern
+comparison shells preserve their mapped light wells. The previous synthetic
+bank option remains hidden for comparison.
+
+Current results: **37 source polygons/regions, 10 candidate components, 23 visible
+extrusions and 13 hidden comparisons; 24 tests pass**. QGIS now includes two
+optional Toberman frontage-diagnostic layers; all 13 vector/raster layers pass
+portable readback. The three added property diagnostics give 3.50 m RMS and
+4.19 m maximum; existing transforms and allowances are unchanged.
+
+The edition key, recovered unscaled bank plan, modern property diagnostics,
+additional City address associations and two 1938 theatre-photo references are
+documented. The source catalog now contains 48 IDs. See
+[expansion validation](validation_expansion_2026-12-12.md) and the
+[expanded evidence report](../research/sanborn_highland/expansion_2026-12-12.md).
+
+### Priorities for the following passes
+
+1. Develop a clearly provisional Hollywood Theatre facade from the two 1938
+   photograph references: pylon placement, marquee outline and box-office
+   relationship. Do not infer the rear-extension date or absolute dimensions.
+2. Resolve the actual rear wall at 6765–6773 and address-range chronology for the
+   southern shop envelopes before admitting whole ranges as target geometry.
+3. Seek dimensioned bank/widening plans; preserve the visible northern residuals
+   until genuinely independent evidence supports a new registration decision.
+4. Improve review navigation and provenance presentation if it makes these
+   alternatives easier to inspect; keep the underlying source geometry reversible.
+
+### Publication when the command-line checkout has no GitHub credential
+
+The connected GitHub integration has working repository write access. The first
+publication used immutable blob uploads, a tree based on the fetched parent,
+and a commit/ref update with the expected branch head. A missing CLI credential
+does not require asking the user to reconnect this already working integration.
+
+Freeze a coherent staged snapshot before upload. Verify each uploaded Git blob
+SHA and the final remote tree against the local staged tree, then create the
+commit and update `main` only if its expected parent still matches. If the head
+changed, fetch and reconcile instead of overwriting it. Large local binary reads
+may require chunks because command output is capped; preserve full bytes and
+verify hashes. Never expose authentication material or commit temporary payloads.

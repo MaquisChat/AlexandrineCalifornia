@@ -1,0 +1,157 @@
+{
+  "prepared_date": "2026-12-12",
+  "scope": "New north-frontage follow-up only; original inputs, transforms, checks and code unchanged. No commits or pushes performed by this research agent.",
+  "report": "research/sanborn_highland/north_frontage_followup.md",
+  "source_attribution_status": "Commons repository attributes the ground-floor crop to the 8 April 1929 magazine; the complete original issue was not recovered. No absolute plan scale is supplied.",
+  "coordinate_convention": "Candidate image coordinates use native source JPEG pixels, x right and y down. County points use EPSG:4326 longitude/latitude. Dimension diagnostics use EPSG:32611 metres; printed feet are transcribed from the modern assessor map. Pending controls are not fitted.",
+  "failed_requests": [
+    {
+      "file": "google_books_search.json",
+      "url": "https://www.googleapis.com/books/v1/volumes?q=intitle%3ABuildings+and+Building+Management&maxResults=40",
+      "error": "HTTP Error 429: Too Many Requests"
+    },
+    {
+      "file": "google_editions.html",
+      "url": "https://books.google.com/books?id=3U4fAQAAMAAJ&q=editions%3AUOM39015080129102",
+      "error": "HTTP Error 429: Too Many Requests"
+    }
+  ],
+  "entries": [
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/acquisition_log_1.json",
+      "size_bytes": 1574,
+      "sha256": "a713421045f65d95336d5e13c60391e1418912eb7703212057e03a645b1e45b5",
+      "kind": "acquisition_outcome_record"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/acquisition_log_2.json",
+      "size_bytes": 853,
+      "sha256": "100c6439ecc890207e4ad436d8200ff497252ff37497cf59c4a45f43b818b7fd",
+      "kind": "acquisition_outcome_record"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/acquisition_log_3.json",
+      "size_bytes": 1298,
+      "sha256": "e6bd961797fcd41bac5356ae304fa1f19127acf7f700329d94dbac99f808c6f6",
+      "kind": "acquisition_outcome_record"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/archive_issue_probe.json",
+      "size_bytes": 263,
+      "sha256": "31330ae98b0265b0feda827f033409871058fe806a3ffa3fb005895970751273",
+      "source_url": "https://archive.org/advancedsearch.php?q=identifier%3Asim_buildings%2A+AND+year%3A1929&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=200&output=json",
+      "kind": "public_download"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/archive_title_search.json",
+      "size_bytes": 287,
+      "sha256": "03ddbdb907a320a45069bc47f2a25e60c6e72157fb4e78c97cb48188caf34720",
+      "source_url": "https://archive.org/advancedsearch.php?q=title%3A%22Buildings+and+Building+Management%22&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=100&page=1&output=json",
+      "kind": "public_download"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/archive_variants.json",
+      "size_bytes": 31703,
+      "sha256": "bd7d81921a58cef5c256902ff0bc15950774138bc0d1dc21e7e4ecdf7186f8d3",
+      "source_url": "https://archive.org/advancedsearch.php?q=title%3A%28buildings+AND+management%29+OR+identifier%3Abuildingsbuild%2A&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=200&output=json",
+      "kind": "public_download"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/assessor_5547_011.pdf",
+      "size_bytes": 65745,
+      "sha256": "b0101c25073cd1e40fd967cdb763e01885dce016a1745de0446cccc6bdae9c38",
+      "source_url": "https://maps.assessor.lacounty.gov/GeoCortex/Essentials/PAIS/REST/sites/PAIS/Resources/ParcelMap?MapId=5547-011-&f=file",
+      "kind": "public_download"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/assessor_5547_011_full.png",
+      "size_bytes": 1100931,
+      "sha256": "947313329854a85883edc9b3ec622d9c3e0fce179d8df3ebdf70787533386d3e",
+      "kind": "derived_research_artifact"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/assessor_frontage_excerpt.png",
+      "size_bytes": 276612,
+      "sha256": "b5d7e2f589a633496adbd3f58a9e91a901d6178d539faa176231d655ceb58678",
+      "kind": "derived_research_artifact"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/bank_shape_comparison.json",
+      "size_bytes": 1408,
+      "sha256": "cc5e8d7a196aadf449f6c4e7c1fbca20b02cb8f58db2e275199212ac92f47a86",
+      "kind": "derived_research_artifact"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/bank_shape_comparison.png",
+      "size_bytes": 1065806,
+      "sha256": "61707a5c788193deaa4a4c2884baeb9f3e76f12d2177ea16e2fd59774c26152b",
+      "kind": "derived_research_artifact"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/commons_ground_plan.png",
+      "size_bytes": 476842,
+      "sha256": "ff0a49c294e4135ba06b6f1f848c0c3416622ad9405a81487a490e0eaee2feaf",
+      "source_url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Hollywood_First_National_Building_ground_floor_plan.png",
+      "kind": "public_download"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/commons_ground_plan_record.html",
+      "size_bytes": 92197,
+      "sha256": "d91f1db84447c396fcc397012a07f11d33bed2296427ba53400e16ca55be71a5",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Hollywood_First_National_Building_ground_floor_plan.png",
+      "kind": "public_download"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/frontage_diagnostic_results.json",
+      "size_bytes": 6583,
+      "sha256": "2c935d1e8d94201d27370654242a1328fbf29a6a5a3ca8190f556598d017f05d",
+      "kind": "diagnostic_evaluation_without_refit",
+      "source_inputs": [
+        "research/sanborn_highland/transform_validation.json",
+        "research/sanborn_highland/followup/north_frontage/pending_frontage_controls.geojson",
+        "research/sanborn_highland/followup/north_frontage/north_frontage_county_parcels.geojson"
+      ]
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/frontage_diagnostics.geojson",
+      "size_bytes": 9319,
+      "sha256": "bcfc58bbf0850f2094bdec91894c8ea5d7b2e71a8d7b694341a2c27b7a5edc29",
+      "kind": "diagnostic_gis_layer_without_refit",
+      "crs": "EPSG:32611",
+      "feature_count": 3,
+      "source_inputs": [
+        "research/sanborn_highland/followup/north_frontage/frontage_diagnostic_results.json"
+      ]
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/frontage_residuals.geojson",
+      "size_bytes": 10396,
+      "sha256": "81f41afdd62896314f9df9384806751d5233128180c604c3b1f04004050527b9",
+      "kind": "diagnostic_gis_layer_without_refit",
+      "crs": "EPSG:32611",
+      "feature_count": 3,
+      "source_inputs": [
+        "research/sanborn_highland/followup/north_frontage/frontage_diagnostic_results.json"
+      ]
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/north_frontage_county_parcels.geojson",
+      "size_bytes": 2545,
+      "sha256": "4a98076006e6787891095491368d457ba2f85ea379ed0aab8d6e04388c767c1c",
+      "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0/query?f=geojson&where=AIN+IN+%28%275547011001%27%2C%275547011002%27%2C%275547011015%27%2C%275547011016%27%29&outSR=4326&returnGeometry=true&outFields=OBJECTID%2CAIN%2CSitusAddress%2CYearBuilt1%2CAssr_Map%2CSpatialChangeDate",
+      "kind": "public_download"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/pending_frontage_controls.geojson",
+      "size_bytes": 4423,
+      "sha256": "d668eb3bd4248846a8ddcd83cf7232e109d61c7b5cfa0056c0b96d001aae9749",
+      "kind": "derived_research_artifact"
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/property_dimension_diagnostics.json",
+      "size_bytes": 3167,
+      "sha256": "708839c481c4770ec8cf42c8d6d31c072418f0ec3b83f1cb5c53db33d0ab69b6",
+      "kind": "derived_research_artifact"
+    }
+  ]
+}

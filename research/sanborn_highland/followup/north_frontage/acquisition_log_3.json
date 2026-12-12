@@ -1,0 +1,18 @@
+[
+  {
+    "file": "north_frontage_county_parcels.geojson",
+    "url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0/query?f=geojson&where=AIN+IN+%28%275547011001%27%2C%275547011002%27%2C%275547011015%27%2C%275547011016%27%29&outSR=4326&returnGeometry=true&outFields=OBJECTID%2CAIN%2CSitusAddress%2CYearBuilt1%2CAssr_Map%2CSpatialChangeDate",
+    "final_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0/query?f=geojson&where=AIN+IN+%28%275547011001%27%2C%275547011002%27%2C%275547011015%27%2C%275547011016%27%29&outSR=4326&returnGeometry=true&outFields=OBJECTID%2CAIN%2CSitusAddress%2CYearBuilt1%2CAssr_Map%2CSpatialChangeDate",
+    "status": 200,
+    "bytes": 2545,
+    "sha256": "4a98076006e6787891095491368d457ba2f85ea379ed0aab8d6e04388c767c1c"
+  },
+  {
+    "file": "assessor_5547_011.pdf",
+    "url": "https://maps.assessor.lacounty.gov/GeoCortex/Essentials/PAIS/REST/sites/PAIS/Resources/ParcelMap?MapId=5547-011-&f=file",
+    "final_url": "https://maps.assessor.lacounty.gov/GeoCortex/Essentials/PAIS/REST/sites/PAIS/Resources/ParcelMap?MapId=5547-011-&f=file",
+    "status": 200,
+    "bytes": 65745,
+    "sha256": "b0101c25073cd1e40fd967cdb763e01885dce016a1745de0446cccc6bdae9c38"
+  }
+]

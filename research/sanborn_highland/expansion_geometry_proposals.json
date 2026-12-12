@@ -1,0 +1,241 @@
+{
+  "schema_version": 1,
+  "title": "Next geometry pass: source-supported frontage proposals",
+  "created": "2026-12-12",
+  "proposal_only": true,
+  "target_date": "1939-01",
+  "baseline": {
+    "pixel_trace_count": 35,
+    "candidate_building_shell_count": 7,
+    "scene_extrusion_count": 33,
+    "visible_extrusion_count": 20,
+    "hidden_comparison_count": 13,
+    "scene_patch": "data/highland_sanborn_review.json",
+    "canonical_scene_modified": false
+  },
+  "scope": "New proposal files only. No existing traces, canonical data, scene patch, QGIS data, Blender output, commit or push is changed by this pass.",
+  "split_file": "expansion_split_footprints_pixels.json",
+  "inspection_image": "inspection/expansion_proposals.png",
+  "priority_summary": "Three northern components have useful independent pre-target support: the 6765-6773 front region and the two separate Pickwick shells. Their exact 1950 configurations remain hypotheses for January 1939. Full southern shop ranges are conditional because date evidence currently names representative addresses only.",
+  "shared_uncertainty_rules": [
+    "Keep map source state 1950-11 distinct from target date 1939-01; no per-pasteover date is known.",
+    "North geometry retains the MapSnap transformation; use 10 m working review allowance. South uses checked corrected affines; use 5 m working review allowance. These values are not confidence intervals or guaranteed error bounds.",
+    "All metric height, base elevation, grade and detailed facade dimensions remain provisional. Story annotations or dated existence do not establish metre dimensions.",
+    "Do not snap source footprints to the nominal street reservation or current synthetic curbs; admitted registration disagreement must remain inspectable.",
+    "No fabricated extra building outline is added outside the existing trace set. New rings are explicit source-region interpretations or visible light-well refinements, each linked to a parent trace.",
+    "An address-specific historical record cannot silently date an entire multi-bay envelope. Use a disclosed bracketing inference or acquire evidence for the wider scope."
+  ],
+  "proposals": [
+    {
+      "proposal_id": "E01",
+      "priority": 1,
+      "existing_trace_ids": [
+        "n50_intermediate_factory_stores"
+      ],
+      "proposed_component_ids": [
+        "n50_frontage_6765_6773_region"
+      ],
+      "action": "Add a distinctly provisional front-region mass between the bank and Toberman; retain the deep full-parent envelope as hidden comparison.",
+      "decision": "candidate_for_inferred_review_component_with_disclosed_cutoff",
+      "date_evidence": "NPS item 38 records 6765 as a 1928 two-story office/retail building; City designated resources groups 6765-6773. These support frontage presence before the target.",
+      "remaining_date_evidence_needed": "A contemporary plan or photograph resolving the back wall, full building extent and continuity through January 1939; factory use and full-depth rear are not established.",
+      "geometry_caution": "The front-region north edge partly follows a pasted-map seam. It is a review cutoff, not a measured building wall. Do not promote the 60 m-deep parent to a dated 1939 factory building.",
+      "source_ids": [
+        "M50N",
+        "P01",
+        "CITYINV_EXP"
+      ],
+      "source_urls": [
+        "https://npgallery.nps.gov/GetAsset/236d3254-47ee-4b31-9045-c2999cc465f2",
+        "https://planning.lacity.gov/eir/Hollywood_CPU/Deir/files/Appendix%20L%20Designated%20Resources%20in%20the%20Hollywood%20CPA.pdf"
+      ],
+      "allowance_m": 10,
+      "height_policy": "Two-story category may be carried as evidence; metre height and rear cutoff remain provisional."
+    },
+    {
+      "proposal_id": "E02",
+      "priority": 2,
+      "existing_trace_ids": [
+        "n50_mccadden_east_corner",
+        "n50_store_6743"
+      ],
+      "proposed_component_ids": [],
+      "action": "Propose the two existing separate shells at the McCadden corner and 6743 as an inferred Pickwick-group frontage, retaining their recess and separation.",
+      "decision": "candidate_for_inferred_1939_source_configuration_proxy",
+      "date_evidence": "Historical_dates verified NPS item 35 describes two buildings with 1917/1925/1936 dates. City inventory rows associate 6743, 6745, 6747 and 1704-1712 McCadden. A retrospective LAPL catalog lead states a 1938 Pickwick opening.",
+      "remaining_date_evidence_needed": "Exact allocation of each construction/remodel date to each shell and a contemporary tenant/plan record. The retrospective opening date does not establish exact January 1939 facade, sign or plan dimensions.",
+      "geometry_caution": "Keep two components; do not merge them into one fabricated building. The 1950 configuration is a provisional proxy. The 1919 corner outline supports a comparison but is not itself a transfer proof.",
+      "source_ids": [
+        "M19N",
+        "M50N",
+        "P01",
+        "CITYINV_EXP"
+      ],
+      "source_urls": [
+        "https://npgallery.nps.gov/GetAsset/236d3254-47ee-4b31-9045-c2999cc465f2",
+        "https://planning.lacity.gov/eir/Hollywood_CPU/Deir/files/Appendix%20L%20Designated%20Resources%20in%20the%20Hollywood%20CPA.pdf"
+      ],
+      "allowance_m": 10,
+      "height_policy": "No new metric height. Any story hierarchy must identify the exact source annotation and use a separately declared synthetic vertical parameter."
+    },
+    {
+      "proposal_id": "E03",
+      "priority": 3,
+      "existing_trace_ids": [
+        "s19_west_shops",
+        "s50_west_shops"
+      ],
+      "proposed_component_ids": [],
+      "action": "Keep the full southern west-shop range conditional; retain its existing source comparison while seeking evidence covering the range.",
+      "decision": "conditional_not_cleared_for_full_range_by_single_address",
+      "date_evidence": "NPS item 60 dates Stores at representative address 6768 to 1914/1921. The nomination warns that the then-current facade reflected a 1950s alteration. Both map editions show a broader shop envelope.",
+      "remaining_date_evidence_needed": "A plan, permit, directory or contemporary imagery connecting the representative 6768 entry to the complete 6776-6768 range; exact rear extent and target-date facade remain unresolved.",
+      "geometry_caution": "The existing broad outer trace is usable for map comparison. Do not claim all included bays are directly dated by the 6768 entry. If admitted later by bracketing inference, record that logic separately from the single-address evidence.",
+      "source_ids": [
+        "M19S",
+        "M50S",
+        "P01"
+      ],
+      "source_urls": [
+        "https://npgallery.nps.gov/GetAsset/236d3254-47ee-4b31-9045-c2999cc465f2"
+      ],
+      "allowance_m": 5,
+      "height_policy": "No metre or facade treatment is established by the source date."
+    },
+    {
+      "proposal_id": "E04",
+      "priority": 4,
+      "existing_trace_ids": [
+        "s19_middle_shops",
+        "s50_middle_shops"
+      ],
+      "proposed_component_ids": [
+        "s50_middle_shops_lightwells"
+      ],
+      "action": "Replace the gross comparison rectangle with the new source-date notched ring for inspection; hold full-range January 1939 admission pending address scope.",
+      "decision": "source_geometry_refinement_ready_temporal_admission_conditional",
+      "date_evidence": "NPS item 62 dates representative address 6758 to 1914/1932. It does not explicitly date every bay in 6762-6756. Earlier and revised map outer envelopes are comparable.",
+      "remaining_date_evidence_needed": "Independent scope for the 6762-6756 range and continuity of rear light wells to January 1939.",
+      "geometry_caution": "The source expressly marks two light wells; do not fill them with a solid extrusion. New notches omit thin framing and do not establish detailed wall thickness.",
+      "source_ids": [
+        "M19S",
+        "M50S",
+        "P01"
+      ],
+      "source_urls": [
+        "https://npgallery.nps.gov/GetAsset/236d3254-47ee-4b31-9045-c2999cc465f2"
+      ],
+      "allowance_m": 5,
+      "height_policy": "Keep all metric Z provisional; use source story labels only as attributed annotations."
+    },
+    {
+      "proposal_id": "E05",
+      "priority": 5,
+      "existing_trace_ids": [
+        "s19_golden_hotel_envelope",
+        "s50_hotel_golden_envelope"
+      ],
+      "proposed_component_ids": [
+        "s50_office_store_6738_6728_notched"
+      ],
+      "action": "Refine the comparison shell with its four light-well notches and use a neutral address-range name.",
+      "decision": "source_geometry_refinement_ready_temporal_admission_pending",
+      "date_evidence": "Both sheets show related outer envelopes; the 1919 native label has now been re-read as HOTEL GLIDDEN, 70 ROOMS. Historical_dates is seeking independent construction/use evidence. The modern City inventory associates 6728-6738 with Christie but cannot date that association to the target.",
+      "remaining_date_evidence_needed": "A primary pre-1939 building/use record and a continuity explanation for the adjacent Christie complex. Do not infer 1939 tenancy from either the 1919 name or modern designation.",
+      "geometry_caution": "Legacy IDs contain golden; keep those IDs for traceability but do not expose Golden or Gladden as historical names. Four visible light-well notches must survive any future extrusion.",
+      "source_ids": [
+        "M19S",
+        "M50S",
+        "CITYINV_EXP"
+      ],
+      "source_urls": [
+        "https://planning.lacity.gov/eir/Hollywood_CPU/Deir/files/Appendix%20L%20Designated%20Resources%20in%20the%20Hollywood%20CPA.pdf"
+      ],
+      "allowance_m": 5,
+      "height_policy": "No metric height or source floor interpretation adopted."
+    },
+    {
+      "proposal_id": "E06",
+      "priority": 6,
+      "existing_trace_ids": [
+        "s19_stores_6754",
+        "s50_stores_6754"
+      ],
+      "proposed_component_ids": [],
+      "action": "Keep the existing comparison shell for the gap between middle shops and Miller's while seeking a specific date link.",
+      "decision": "comparison_only_pending_independent_chronology",
+      "date_evidence": "Both map editions contain related store envelopes at 6754-6750; this is bracketing evidence, not a direct January 1939 plan.",
+      "remaining_date_evidence_needed": "Independent address-range chronology, remodel dates and target-date tenant/frontage record.",
+      "geometry_caution": "No need to invent extra XY for this component. If a bracketing inference is adopted, keep it explicit and do not claim exact target-date corners.",
+      "source_ids": [
+        "M19S",
+        "M50S"
+      ],
+      "source_urls": [],
+      "allowance_m": 5,
+      "height_policy": "Any review extrusion remains synthetic."
+    },
+    {
+      "proposal_id": "E07",
+      "priority": 7,
+      "existing_trace_ids": [
+        "n50_stores_6739_35",
+        "n50_stores_6733_31",
+        "n50_store_6727",
+        "n50_frontage_6725_21",
+        "n50_frontage_6719_17",
+        "n50_frontage_6715_01"
+      ],
+      "proposed_component_ids": [],
+      "action": "Keep the remaining eastward frontage shells as hidden source-date context until the model extent and independent dates justify them.",
+      "decision": "comparison_only_no_new_target_claim",
+      "date_evidence": "1950 corrected-sheet geometry only in this pass; earlier counterparts exist for a few locations but address correspondence is unresolved.",
+      "remaining_date_evidence_needed": "Building-specific address matches and pre-1939 continuity evidence for each shell.",
+      "geometry_caution": "Do not fill the scene with low boxes merely because source-date footprints are available. The far-eastern broad shell reaches beyond the immediate first-block priority.",
+      "source_ids": [
+        "M50N"
+      ],
+      "source_urls": [],
+      "allowance_m": 10,
+      "height_policy": "Keep the existing hidden comparison Z synthetic."
+    }
+  ],
+  "presentation_proposals": [
+    {
+      "id": "S01_bank_upper_placement",
+      "type": "optional_reversible_massing_hypothesis",
+      "uses_existing_trace_ids": [
+        "n50_bank_ground"
+      ],
+      "uses_split_ids": [
+        "n50_bank_tower_plan_region"
+      ],
+      "proposed_change": "Replace the two unanchored synthetic upper rectangles with an explicitly inferred upper-region placement aligned to the printed corner-tower region, or show the old and new arrangements as mutually exclusive review alternatives.",
+      "evidence": "Native edition key KEY50 confirms nB as stories plus basement and prime-marked numbers as feet from ground to roof line. The bank source contains 70-prime at 6B, 90-prime at 8B and 183-prime at the 14B corner-tower region. These are later source-state annotations; target-date applicability and precise part/level scope remain provisional.",
+      "provisional_dimensions": "The later annotations convert exactly to 21.336, 27.432 and 55.7784 m. These values are recorded as evidence and are not adopted for January 1939. The active review preserves the existing synthetic 24/22/6 m stack, total 52 m, with the same tower-plan XY for both upper segments; this does not imply a real crown setback or uniform floor height.",
+      "retention_policy": "Preserve the original stage0 file and first-review massing option. Do not change the measured source ground outline or normalize the printed octagon to equal angles/sides.",
+      "validation_needed": "Check that the proposed region sits within the traced ground envelope to its 8 px source tracing tolerance; remove any overlap-induced Z fighting; report which vertical hypothesis is active.",
+      "symbol_reference_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json"
+    },
+    {
+      "id": "S02_corner_presentation",
+      "type": "optional_synthetic_road_surface_hypothesis",
+      "uses_existing_trace_ids": [],
+      "proposed_change": "Offer a separate presentation option with four clearly synthetic rounded sidewalk returns. Generate each return from the current nominal road/sidewalk layout and a visible radius parameter; tessellate adjacent road patches so surfaces abut without coplanar overlap.",
+      "provisional_dimensions": "Use an explicit adjustable radius such as 3 m only as a design hypothesis. Existing 20 m carriageway, 5.24 m sidewalks and 0.16 m curb remain unmeasured layout choices. Keep 30.48 m street reservation evidence separate from these choices.",
+      "retention_policy": "Default evidence view keeps the current simple road layout. Do not snap map footprints to curbs or alter disputed footprint positions to improve appearance. One toggle must restore the original rectilinear review layout.",
+      "validation_needed": "Confirm the three main road surfaces and corner patches form a continuous traversable top with no coplanar overlap; verify spawn coverage and feature separation. This is presentation validation, not historical geometry validation."
+    },
+    {
+      "id": "S03_ground_presentation",
+      "type": "optional_synthetic_ground_and_framing",
+      "uses_existing_trace_ids": [],
+      "proposed_change": "Extend the plain presentation ground beyond the current review camera extent and terminate roads outside the visible frame, or use a neutral matte backdrop; keep the actual playable boundary independent.",
+      "provisional_dimensions": "Ground extent, flat Z, backdrop color and road continuation are synthetic display parameters. No terrain survey, grade, drainage or historical paving material is implied.",
+      "retention_policy": "Separate presentation collection, disabled by one toggle; do not enlarge canonical gameplay bounds or add fake map evidence outside the source-supported extent.",
+      "validation_needed": "Inspect both overview and driver framing for abrupt ground edges, voids and intersections; no broad scene rebuild is needed to approve this proposal."
+    }
+  ],
+  "verification_performed": "Visual source inspection and targeted closed-ring/validity/parent-tolerance checks for the four new rings only; no broad tests or scene regeneration.",
+  "pending_historical_handoff": "Historical_dates is preparing independently sourced expansion notes. Incorporate its final citations and any new primary chronology before promoting conditional components."
+}

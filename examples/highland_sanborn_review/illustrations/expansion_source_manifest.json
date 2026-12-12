@@ -1,0 +1,33 @@
+{
+  "source": "research/sanborn_highland/raw/1950_1019.jpg",
+  "native_size_px": [
+    5653,
+    8150
+  ],
+  "panels": [
+    {
+      "crop_box_px": [
+        1230,
+        7160,
+        1825,
+        7545
+      ],
+      "feature_ids": [
+        "n50_frontage_6765_6773_region"
+      ]
+    },
+    {
+      "crop_box_px": [
+        2900,
+        6685,
+        3440,
+        7600
+      ],
+      "feature_ids": [
+        "n50_mccadden_east_corner",
+        "n50_store_6743"
+      ]
+    }
+  ],
+  "warning": "Separate crop scales. A's orange edge is a review cutoff, not a verified rear wall."
+}

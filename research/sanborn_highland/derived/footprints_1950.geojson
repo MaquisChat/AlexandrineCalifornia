@@ -19,14 +19,22 @@
         "target_date": "1939-01",
         "target_status": "candidate_inferred_for_1939",
         "xy_status": "map_derived_provisional",
-        "height_status": "not_measured",
+        "height_status": "source_state_annotations_not_adopted",
         "transform_id": "1950_1019_mapsnap_projected",
         "position_allowance_m": 10.0,
         "trace_tolerance_px": 8,
         "area_m2": 761.927762793377,
         "envelope_short_m": 22.75104431982618,
         "envelope_long_m": 34.1613710122183,
-        "notes": "Ground outer shell only, including southwest chamfer. Internal octagonal/tower divisions and stepped elevations are not adopted as separate upper geometry. JAN.1938 is a local construction/fire-equipment annotation, not a whole-sheet date.",
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[{\"source_label\": \"70'\", \"source_value_ft\": 70, \"converted_m\": 21.336, \"source_id\": \"M50N\", \"interpretation_source_id\": \"KEY50\", \"source_state\": \"1950-11\", \"scope\": \"Northern bank part marked 6B; edition key defines ground-to-roof-line height, not finial or flag top.\", \"adopted_for_target_date\": false, \"target_date_applicability\": \"January 1939 applicability and precise part/level scope remain provisional.\", \"key_url\": \"https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json\"}, {\"source_label\": \"90'\", \"source_value_ft\": 90, \"converted_m\": 27.432, \"source_id\": \"M50N\", \"interpretation_source_id\": \"KEY50\", \"source_state\": \"1950-11\", \"scope\": \"Middle bank part marked 8B; edition key defines ground-to-roof-line height, not finial or flag top.\", \"adopted_for_target_date\": false, \"target_date_applicability\": \"January 1939 applicability and precise part/level scope remain provisional.\", \"key_url\": \"https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json\"}, {\"source_label\": \"183'\", \"source_value_ft\": 183, \"converted_m\": 55.7784, \"source_id\": \"M50N\", \"interpretation_source_id\": \"KEY50\", \"source_state\": \"1950-11\", \"scope\": \"Printed corner-tower region marked 14B; edition key defines ground-to-roof-line height, not finial or flag top.\", \"adopted_for_target_date\": false, \"target_date_applicability\": \"January 1939 applicability and precise part/level scope remain provisional.\", \"key_url\": \"https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json\"}]",
+        "notes": "Ground outer shell including the southwest chamfer. The printed corner-tower region is tracked separately as an upper-placement hypothesis; its level assignment remains inferred. JAN.1938 is a local construction/fire-equipment annotation, not a whole-sheet date. The verified edition key interprets 70/90/183-prime annotations as source-state ground-to-roof-line heights; exact January 1939 applicability is unverified and these values are not adopted for the scene Z.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
       "geometry": {
@@ -79,6 +87,14 @@
         "area_m2": 1513.0951021499932,
         "envelope_short_m": 25.310880406934302,
         "envelope_long_m": 60.36238937545568,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "Full outer shell spans ground storefronts and rear manufacturing area. No footprint/date claim for1939; internal construction/color divisions retained only in raster.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
@@ -128,6 +144,14 @@
         "area_m2": 860.6760734338313,
         "envelope_short_m": 23.587440162198618,
         "envelope_long_m": 36.905108934268355,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "West component of continuous commercial frontage; source prints1912. Label is transcribed without resolving its discrepancy with the earlier sheet or treating all later partitions as original.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
@@ -177,6 +201,14 @@
         "area_m2": 876.8371139438823,
         "envelope_short_m": 23.951676289201714,
         "envelope_long_m": 37.26265225652605,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "Eastern named Toberman outer shell. Four-story map annotation is not converted to a metric height. Modern later upper additions must not be carried into1939.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
@@ -217,7 +249,7 @@
         "source_sheet": "1950_1019",
         "source_date": "1950-11 revised state",
         "target_date": "1939-01",
-        "target_status": "comparison_only",
+        "target_status": "candidate_inferred_for_1939",
         "xy_status": "map_derived_provisional",
         "height_status": "not_measured",
         "transform_id": "1950_1019_mapsnap_projected",
@@ -226,7 +258,15 @@
         "area_m2": 459.6414856715128,
         "envelope_short_m": 12.558131151949055,
         "envelope_long_m": 39.94599813502282,
-        "notes": "Outer shell excludes the unroofed rear recess in the east edge and first-floor projection toward McCadden. No attempt to assign1939 restaurant identity.",
+        "geometry_semantics": "Separate corner-building outer shell; side recess preserved. Revised 1950 configuration used as an inferred January 1939 proxy, not a contemporaneous plan.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[\"E02\"]",
+        "source_height_annotations_json": "[]",
+        "notes": "Outer shell excludes the unroofed rear recess in the east edge and first-floor projection toward McCadden. NPS item 35 describes two buildings with 1917/1925/1936 dates; City records associate 6743-6747 and McCadden addresses with the group. Allocation of each date to this shell and exact corrected-plan continuity remain unresolved. No exact January 1939 restaurant identity is asserted.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
       "geometry": {
@@ -282,7 +322,7 @@
         "source_sheet": "1950_1019",
         "source_date": "1950-11 revised state",
         "target_date": "1939-01",
-        "target_status": "comparison_only",
+        "target_status": "candidate_inferred_for_1939",
         "xy_status": "map_derived_provisional",
         "height_status": "not_measured",
         "transform_id": "1950_1019_mapsnap_projected",
@@ -291,7 +331,15 @@
         "area_m2": 296.01503160223365,
         "envelope_short_m": 7.584709441114683,
         "envelope_long_m": 39.753717462997884,
-        "notes": "Long store shell east of corner; visible pasteovers preclude a date-continuity assertion.",
+        "geometry_semantics": "Separate eastern store shell; not merged with the neighboring corner building. 1950 configuration is an inferred target-date proxy.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[\"E02\"]",
+        "source_height_annotations_json": "[]",
+        "notes": "Long store shell east of the corner. NPS item 35 and City rows support pre-target presence of the two-building group; exact date allocation, facade and corrected-outline continuity remain unresolved. Visible pasteovers do not establish an individual correction date.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
       "geometry": {
@@ -340,6 +388,14 @@
         "area_m2": 212.51224124571308,
         "envelope_short_m": 11.714437115821056,
         "envelope_long_m": 18.519859166815877,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "Outer shell of adjoining one-story frontage units.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
@@ -389,6 +445,14 @@
         "area_m2": 211.16820858232677,
         "envelope_short_m": 8.57670853950549,
         "envelope_long_m": 25.240340289194137,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "Outer shell; later apparent frontage identifiers differ from1919 and are not directly matched by address.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
@@ -438,6 +502,14 @@
         "area_m2": 78.27765933424234,
         "envelope_short_m": 4.549170779238921,
         "envelope_long_m": 17.330817183014005,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "Narrow frontage store; thin open strip to west preserved.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
@@ -487,6 +559,14 @@
         "area_m2": 304.83830674830824,
         "envelope_short_m": 12.917841929127462,
         "envelope_long_m": 24.904798892326653,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "Principal outer shell; north attached pink service room omitted as a separately legible addition. Includes source outline step at north.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
@@ -552,6 +632,14 @@
         "area_m2": 241.02532281167805,
         "envelope_short_m": 10.252474337932654,
         "envelope_long_m": 23.728452779352665,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "Outer building envelope; internal open-to-below/bridge annotations are not a ground-footprint void and are not assigned a height.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
@@ -601,6 +689,14 @@
         "area_m2": 990.3425767235458,
         "envelope_short_m": 32.51392500460497,
         "envelope_long_m": 36.148125239182264,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "Extended eastern context to LasPalmas; some geometry may lie beyond first150m. Retained only for comparison; no January1939 date inference.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
@@ -643,6 +739,144 @@
     {
       "type": "Feature",
       "properties": {
+        "feature_id": "n50_frontage_6765_6773_region",
+        "label": "6773 / 6771-69 / 6767 / 6765 / S. / REST. / ENTR.",
+        "source_id": "M50N",
+        "source_sheet": "1950_1019",
+        "source_date": "1950-11 revised state",
+        "target_date": "1939-01",
+        "target_status": "candidate_inferred_for_1939",
+        "xy_status": "inferred",
+        "height_status": "not_measured",
+        "transform_id": "1950_1019_mapsnap_projected",
+        "position_allowance_m": 10.0,
+        "trace_tolerance_px": 8,
+        "area_m2": 331.0156554481946,
+        "envelope_short_m": 13.22226728266105,
+        "envelope_long_m": 25.44946342741605,
+        "geometry_semantics": "Frontage review mask within the existing full-depth envelope. Its north edge follows a partly visible line and a pasted-paper seam; that edge is NOT authenticated as an exterior rear wall.",
+        "geometry_role": "candidate_frontage_region",
+        "parent_trace_id": "n50_intermediate_factory_stores",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[[0, 1], [1, 2], [2, 3]]",
+        "boundary_note": "The first three ring segments are a source-region cutoff, partly coincident with a pasted-map seam. They must never be exported as a measured 1939 rear wall or used to infer the rear building depth.",
+        "evidence_ids_json": "[\"E01\"]",
+        "source_height_annotations_json": "[]",
+        "notes": "NPS item 38 dates the 6765 office/retail building to 1928; the City inventory associates 6765-6773. This supports pre-target frontage presence, not the deep CORSET MFG rear. A visible review mass may use this mask only with the cutoff explicitly disclosed. Preserve the original full-depth trace as hidden source-date comparison.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_059/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376554.0609530099,
+              3774250.6209130525
+            ],
+            [
+              376576.8557080342,
+              3774250.06566094
+            ],
+            [
+              376576.8528831919,
+              3774249.597372827
+            ],
+            [
+              376579.3094450222,
+              3774249.426293275
+            ],
+            [
+              376579.1808869724,
+              3774236.7828330356
+            ],
+            [
+              376553.87759668176,
+              3774237.561515511
+            ],
+            [
+              376554.0609530099,
+              3774250.6209130525
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "n50_bank_tower_plan_region",
+        "label": "14B / 183' / BANK",
+        "source_id": "M50N",
+        "source_sheet": "1950_1019",
+        "source_date": "1950-11 revised state",
+        "target_date": "1939-01",
+        "target_status": "inferred_upper_region_hypothesis",
+        "xy_status": "inferred",
+        "height_status": "source_state_annotations_not_adopted",
+        "transform_id": "1950_1019_mapsnap_projected",
+        "position_allowance_m": 10.0,
+        "trace_tolerance_px": 8,
+        "area_m2": 140.5248724280391,
+        "envelope_short_m": 12.644695571158081,
+        "envelope_long_m": 13.441286607063375,
+        "geometry_semantics": "Printed octagonal tower-plan region, including obscured corners interpreted within the tracing tolerance; not an authenticated upper-roof footprint at a specified elevation.",
+        "geometry_role": "upper_region_reference",
+        "parent_trace_id": "n50_bank_ground",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[\"S01_bank_upper_placement\"]",
+        "source_height_annotations_json": "[{\"source_label\": \"183'\", \"source_value_ft\": 183, \"converted_m\": 55.7784, \"source_id\": \"M50N\", \"interpretation_source_id\": \"KEY50\", \"source_state\": \"1950-11\", \"scope\": \"Printed corner-tower region marked 14B; edition key defines ground-to-roof-line height, not finial or flag top.\", \"adopted_for_target_date\": false, \"target_date_applicability\": \"January 1939 applicability and precise part/level scope remain provisional.\", \"key_url\": \"https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json\"}]",
+        "notes": "Printed octagonal region at the Hollywood/Highland corner, farther south than the initial synthetic upper rectangles. Interpreting it as an upper mass remains provisional. KEY50 confirms 14B means fourteen stories plus basement and the 183-prime annotation means ground-to-roof-line height in feet. The exact conversion is 55.7784 m in the later source state, not an adopted January 1939 height. Preserve the existing 52 m synthetic review option; do not infer finial height, precise roof level, uniform floor heights or a regularized octagon.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_059/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376534.6626758623,
+              3774250.791219195
+            ],
+            [
+              376540.25679000374,
+              3774250.6530437632
+            ],
+            [
+              376544.0517924429,
+              3774246.98753062
+            ],
+            [
+              376543.9164584342,
+              3774241.889030991
+            ],
+            [
+              376540.0236573393,
+              3774238.01022112
+            ],
+            [
+              376534.53411781247,
+              3774238.1477589556
+            ],
+            [
+              376530.477992708,
+              3774241.866898102
+            ],
+            [
+              376530.6674972523,
+              3774247.2772710077
+            ],
+            [
+              376534.6626758623,
+              3774250.791219195
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "feature_id": "s50_bank_southeast",
         "label": "BANK / 6782/6780 / 1 / 18 feet annotation",
         "source_id": "M50S",
@@ -658,6 +892,14 @@
         "area_m2": 463.5136764422059,
         "envelope_short_m": 19.00113516044803,
         "envelope_long_m": 25.281533082947135,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "1935 low-bank identity corroborated byP01;1950shell transferred provisionally, full1939extent not established.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
@@ -707,6 +949,14 @@
         "area_m2": 484.26473306585103,
         "envelope_short_m": 20.70707737415796,
         "envelope_long_m": 23.99046838656068,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "Revised shops; no individual1939 tenancy/roofstate asserted.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
@@ -756,6 +1006,14 @@
         "area_m2": 688.2664892598987,
         "envelope_short_m": 15.159892850206234,
         "envelope_long_m": 46.452831730712205,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "Theatre identity pre1939 corroboratedP01,H03;sourceaddress6764 vsinventory6766. Rear extends beyond1919outline and timing is unresolved. EntireXY provisional.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
@@ -802,10 +1060,18 @@
         "transform_id": "1950_1048_independent_affine",
         "position_allowance_m": 5.0,
         "trace_tolerance_px": 10,
-        "area_m2": 467.0428786817938,
-        "envelope_short_m": 19.934013499645516,
-        "envelope_long_m": 23.881058134604245,
-        "notes": "Outer envelope; open light-well recesses omitted from grossoutline; no solidcandidate.",
+        "area_m2": 415.0907345912419,
+        "envelope_short_m": 19.934013511694502,
+        "envelope_long_m": 23.881058135069907,
+        "geometry_semantics": "Existing gross source envelope refined by two side-opening light-well notches. Thin enclosing frames and stair symbols are omitted at this tracing resolution.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "s50_middle_shops_lightwells",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[\"E04\"]",
+        "source_height_annotations_json": "[]",
+        "notes": "NPS item 62 gives 1914/1932 at representative address 6758 only. It does not directly date the complete 6762-6756 range or establish these well shapes for January 1939. This refinement is usable now for source-date comparison; any later visible target mass must disclose bracketing/date-transfer inference and preserve the voids. Outer corners are retained from the parent trace. New notch picks follow source well boundaries; where a notch meets an outer edge, its intersection is calculated on the existing parent edge to avoid introducing an inconsistent outer outline.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
       "geometry": {
@@ -821,12 +1087,44 @@
               3774209.712337631
             ],
             [
+              376603.92400484055,
+              3774198.610334708
+            ],
+            [
+              376595.97723560344,
+              3774198.674652864
+            ],
+            [
+              376595.95555909106,
+              3774195.061137959
+            ],
+            [
+              376603.88661651383,
+              3774194.996946968
+            ],
+            [
               376603.79179235676,
               3774185.8325577625
             ],
             [
               376583.96150658996,
               3774186.254918244
+            ],
+            [
+              376584.01585494715,
+              3774195.3148903977
+            ],
+            [
+              376590.4534209407,
+              3774195.2627871637
+            ],
+            [
+              376590.4750974531,
+              3774198.876302069
+            ],
+            [
+              376584.03753145953,
+              3774198.928405303
             ],
             [
               376584.10004777793,
@@ -854,6 +1152,14 @@
         "area_m2": 406.52032299060374,
         "envelope_short_m": 18.013053296832368,
         "envelope_long_m": 22.886209887452424,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "Revised source-state retail envelope only.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
@@ -903,6 +1209,14 @@
         "area_m2": 356.5880929864943,
         "envelope_short_m": 8.514362583635375,
         "envelope_long_m": 42.52551585296169,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "1933remodel at6740 documentedP01;groundshell/datecontinuity provisional; rear relationship to hotel unresolved.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
@@ -949,10 +1263,18 @@
         "transform_id": "1950_1048_independent_affine",
         "position_allowance_m": 5.0,
         "trace_tolerance_px": 10,
-        "area_m2": 1017.6174609493464,
+        "area_m2": 922.4338594190776,
         "envelope_short_m": 24.093371324473992,
         "envelope_long_m": 42.52524928515777,
-        "notes": "Grossouterenvelope with untracedlight-wells. Comparisononly; not included in1939solidscene.",
+        "geometry_semantics": "Existing gross envelope refined by four side-opening light-well notches. Exterior stair flights and thin frame/parapet thicknesses are excluded.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "s50_office_store_6738_6728_notched",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[\"E05\"]",
+        "source_height_annotations_json": "[]",
+        "notes": "Historical_dates re-read the 1919 source as HOTEL GLIDDEN, 70 ROOMS. Use the neutral address-range name for this 1950 office/store geometry. Neither Golden nor Gladden should be introduced as a target-date tenant label. The 1919/1950 outer envelopes bracket the target, but exact continuity and January 1939 use remain unresolved pending independent evidence. Outer corners retained from the legacy parent trace; notch intersections use its existing straight outer edges. The legacy ID contains golden, but it is not a reliable historical name.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },
       "geometry": {
@@ -968,12 +1290,76 @@
               3774209.197915383
             ],
             [
+              376654.37207521894,
+              3774193.6456348556
+            ],
+            [
+              376643.76440660737,
+              3774193.731489329
+            ],
+            [
+              376643.7502697514,
+              3774191.3748491737
+            ],
+            [
+              376654.329024866,
+              3774191.289228715
+            ],
+            [
+              376654.1242960826,
+              3774180.0832084054
+            ],
+            [
+              376645.5520119201,
+              3774180.152589244
+            ],
+            [
+              376645.53661845473,
+              3774177.5864699637
+            ],
+            [
+              376654.07741928543,
+              3774177.5173439393
+            ],
+            [
               376653.8832140024,
               3774166.887334019
             ],
             [
               376630.0031774099,
               3774167.290099334
+            ],
+            [
+              376630.1434284988,
+              3774177.8158012917
+            ],
+            [
+              376639.1515966207,
+              3774177.7428925727
+            ],
+            [
+              376639.16730423836,
+              3774180.361381634
+            ],
+            [
+              376630.17831694824,
+              3774180.4341351106
+            ],
+            [
+              376630.32694124425,
+              3774191.588237185
+            ],
+            [
+              376639.2342186897,
+              3774191.516145037
+            ],
+            [
+              376639.2508687644,
+              3774194.291743443
+            ],
+            [
+              376630.3639231252,
+              3774194.3636710327
             ],
             [
               376630.5697642498,
@@ -1001,6 +1387,14 @@
         "area_m2": 551.3508436242118,
         "envelope_short_m": 13.395358150009997,
         "envelope_long_m": 43.302370542194694,
+        "geometry_semantics": "Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.",
+        "geometry_role": "ground_envelope",
+        "parent_trace_id": "",
+        "source_refinement_id": "",
+        "provisional_cutoff_segments_json": "[]",
+        "boundary_note": "",
+        "evidence_ids_json": "[]",
+        "source_height_annotations_json": "[]",
         "notes": "Use targetnameChristie from1937H01/PHWIDEN;Drakeexcluded. Nine-story/basementmapnotation vsinventoryeightstories unresolved. Literal1924labelnot assumeddate. Footprint/date/metricheightprovisional.",
         "source_url": "https://www.loc.gov/item/sanborn00656_059/"
       },

@@ -1,0 +1,226 @@
+{
+  "schema_version": 1,
+  "source_id": "KEY50",
+  "acquired_date": "2026-12-12",
+  "loc_item": "https://www.loc.gov/item/sanborn00656_059/",
+  "catalog_scope": "Los Angeles Volume 10, base 1919, corrected through November 1950; the key-map sheets themselves carry JAN. 1941 headings.",
+  "files": [
+    {
+      "file": "mapsnap_059_keymap.json",
+      "url": "https://data.mapsnap.org/runs/v1.3/iiif/loc/sanborn00656_059.keymap.iiif.json",
+      "bytes": 4709,
+      "sha256": "1cf7980516a86b66ee4bae35f4e81eda4275923a4300f1bbdb068217bb698d71"
+    },
+    {
+      "file": "1950_p0a.info.json",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000a/info.json",
+      "bytes": 1425,
+      "sha256": "04e1148c9adcbbd6924409721dad0636dad8bac4a649e5b905a3d51f49b797b0"
+    },
+    {
+      "file": "1950_p0b.info.json",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json",
+      "bytes": 1425,
+      "sha256": "c69b78898e7a4bbe6348a1782014682116baf674551d96b1f25dddf94ac5cfaf"
+    },
+    {
+      "file": "1950_p0a_native.jpg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000a/full/full/0/default.jpg",
+      "bytes": 4369478,
+      "sha256": "225d13e5b9e53d3080ed3ad1e2d2c3ca4b843e64fd8211ea7742b17c7a5dfe62",
+      "pixel_dimensions": [
+        5691,
+        8149
+      ]
+    },
+    {
+      "file": "1950_p0b_native.jpg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/full/full/0/default.jpg",
+      "bytes": 4203321,
+      "sha256": "b27f74811f65ccb0adbf59a418f343344448ee87d50f35d4b6ddc090028ad67c",
+      "pixel_dimensions": [
+        5617,
+        8149
+      ]
+    },
+    {
+      "file": "1950_p0a_preview1600.jpg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000a/full/1600,/0/default.jpg",
+      "bytes": 542977,
+      "sha256": "c68b30ce1c55dc346eb69ab7b9d1f11cbbc2a50d00e936eadcdc824c857dce11",
+      "pixel_dimensions": [
+        1600,
+        2291
+      ]
+    },
+    {
+      "file": "1950_p0b_preview1600.jpg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/full/1600,/0/default.jpg",
+      "bytes": 504814,
+      "sha256": "19f40e45603bdae60e03f140a3c605a270dff4e9e8807aa32b1c0ed9ca19bac5",
+      "pixel_dimensions": [
+        1600,
+        2321
+      ]
+    },
+    {
+      "file": "1950_correction_record_native_crop.jpg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000a/700,1370,1050,1850/full/0/default.jpg",
+      "bytes": 215947,
+      "sha256": "18d5ccdcbfffe9a66846f5520a2195be6f8b1f57aece175e678fdef37b87834d",
+      "pixel_dimensions": [
+        1050,
+        1850
+      ]
+    },
+    {
+      "file": "1950_volume10_symbol_key_native_crop.jpg",
+      "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/800,2170,1650,2230/full/0/default.jpg",
+      "bytes": 588597,
+      "sha256": "1b7f1f2099b4c3a31432989e10d839a04944272d190399beca10a6136a825b49",
+      "pixel_dimensions": [
+        1650,
+        2230
+      ]
+    }
+  ],
+  "native_metadata_check": {
+    "p0a": {
+      "jpeg_size": [
+        5691,
+        8149
+      ],
+      "info_size": [
+        5691,
+        8149
+      ],
+      "mapsnap_annotation_size": [
+        5692,
+        8152
+      ]
+    },
+    "p0b": {
+      "jpeg_size": [
+        5617,
+        8149
+      ],
+      "info_size": [
+        5617,
+        8149
+      ],
+      "mapsnap_annotation_size": [
+        5620,
+        8152
+      ]
+    },
+    "interpretation": "Native JPEG andLOC info agree for both halves. Crop coordinates use native image-service pixels, not MapSnap annotation coordinates. No new georeference is attempted."
+  },
+  "crops": [
+    {
+      "file": "1950_correction_record_native_crop.jpg",
+      "parent": "1950_p0a_native.jpg",
+      "native_region_xywh": [
+        700,
+        1370,
+        1050,
+        1850
+      ],
+      "rotation_degrees": 0,
+      "output_size": [
+        1050,
+        1850
+      ],
+      "resampling": "none requested; server JPEG crop"
+    },
+    {
+      "file": "1950_volume10_symbol_key_native_crop.jpg",
+      "parent": "1950_p0b_native.jpg",
+      "native_region_xywh": [
+        800,
+        2170,
+        1650,
+        2230
+      ],
+      "rotation_degrees": 0,
+      "output_size": [
+        1650,
+        2230
+      ],
+      "resampling": "none requested; server JPEG crop"
+    }
+  ],
+  "literal_key_transcriptions": [
+    {
+      "subject": "building_height",
+      "text": "HEIGHT OF BUILDING IN FEET FROM GROUND TO ROOF LINE.",
+      "confidence": "high",
+      "source_file": "1950_volume10_symbol_key_native_crop.jpg",
+      "meaning": "Prime-marked building-height number records ground-to-roof-line feet; it is not a story count or finial height."
+    },
+    {
+      "subject": "story_basement",
+      "text": "TWO STORIES AND BSMT",
+      "symbol": "2B",
+      "confidence": "high",
+      "source_file": "1950_volume10_symbol_key_native_crop.jpg",
+      "meaning": "nB denotes n stories with a basement; no uniform metric floor height follows."
+    },
+    {
+      "subject": "street_width",
+      "text": "Width of street (BETWEEN BLOCK LINES, NOT CURB LINES.)",
+      "confidence": "high",
+      "source_file": "1950_volume10_symbol_key_native_crop.jpg",
+      "meaning": "Printed street width does not give paved carriageway or sidewalk widths."
+    }
+  ],
+  "date_observations": [
+    {
+      "observation": "JAN. 1941 heading on both key-map sheets",
+      "confidence": "high",
+      "scope": "printed key-map material, not all individual corrections"
+    },
+    {
+      "observation": "7-37 (PACIFIC) imprint on the symbol key",
+      "confidence": "high",
+      "scope": "symbol-key imprint, not a building observation date"
+    },
+    {
+      "observation": "11/50 in final populated correction-date row, revision 32",
+      "confidence": "high",
+      "scope": "volume correction record; no per-building slip date inferred"
+    },
+    {
+      "observation": "Attachment-date handwriting not transcribed",
+      "confidence": "unresolved",
+      "scope": "does not change adoption of catalog terminal correction date"
+    }
+  ],
+  "bank_source_height_annotations": [
+    {
+      "story_label": "6B",
+      "height_label": "70′",
+      "height_feet": 70,
+      "exact_unit_conversion_m": 21.336
+    },
+    {
+      "story_label": "8B",
+      "height_label": "90′",
+      "height_feet": 90,
+      "exact_unit_conversion_m": 27.432
+    },
+    {
+      "story_label": "14B",
+      "height_label": "183′",
+      "height_feet": 183,
+      "exact_unit_conversion_m": 55.7784
+    }
+  ],
+  "bank_annotation_source": "../../raw/1950_1019.jpg",
+  "bank_dimension_status": "Source-state roof-line annotations and arithmetic conversions only; January 1939 transfer and exact level scope remain provisional. No adopted target height, flagpole height, uniform floor height or independent elevation survey.",
+  "rights_note": "Source agency URLs and exact bytes retained for historical research. No new blanket licensing claim.",
+  "limitations": [
+    "No individual pasteover date established.",
+    "No horizontal scale or building dimensions calibrated from key.",
+    "No changes to existing fit/check partition, transforms or working review allowances."
+  ]
+}

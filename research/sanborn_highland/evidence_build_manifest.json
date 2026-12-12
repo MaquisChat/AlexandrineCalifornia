@@ -1,7 +1,15 @@
 {
-  "source_state_polygons": 35,
-  "candidate_building_shells": 7,
-  "scene_visible_features": 20,
+  "source_state_polygons": 37,
+  "candidate_building_shells": 10,
+  "source_state_polygon_counts": {
+    "1919": 15,
+    "1950": 22
+  },
+  "source_region_reference_count": 1,
+  "hidden_source_date_comparisons": 11,
+  "hidden_previous_review_options": 2,
+  "scene_patch_sha256": "6e52dac6b943429825c37f72d69b22487e007e512d143247dc8bc2ca401e8d1c",
+  "scene_visible_features": 23,
   "scene_hidden_comparison_features": 13,
   "base_scene_sha256": "3f0223cb4fd44730641f72b3aa261616ea9e9a13b66474b5b305151225a77555",
   "coordinate_origin_utm": [
@@ -146,7 +154,7 @@
       "envelope_short_m": 12.558131151949055,
       "envelope_long_m": 39.94599813502282,
       "position_allowance_m": 10.0,
-      "target_status": "comparison_only"
+      "target_status": "candidate_inferred_for_1939"
     },
     {
       "feature_id": "n50_store_6743",
@@ -155,7 +163,7 @@
       "envelope_short_m": 7.584709441114683,
       "envelope_long_m": 39.753717462997884,
       "position_allowance_m": 10.0,
-      "target_status": "comparison_only"
+      "target_status": "candidate_inferred_for_1939"
     },
     {
       "feature_id": "n50_stores_6739_35",
@@ -210,6 +218,24 @@
       "envelope_long_m": 36.148125239182264,
       "position_allowance_m": 10.0,
       "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n50_frontage_6765_6773_region",
+      "source_sheet": "1950_1019",
+      "area_m2": 331.0156554481946,
+      "envelope_short_m": 13.22226728266105,
+      "envelope_long_m": 25.44946342741605,
+      "position_allowance_m": 10.0,
+      "target_status": "candidate_inferred_for_1939"
+    },
+    {
+      "feature_id": "n50_bank_tower_plan_region",
+      "source_sheet": "1950_1019",
+      "area_m2": 140.5248724280391,
+      "envelope_short_m": 12.644695571158081,
+      "envelope_long_m": 13.441286607063375,
+      "position_allowance_m": 10.0,
+      "target_status": "inferred_upper_region_hypothesis"
     },
     {
       "feature_id": "s19_corner_apartments",
@@ -304,9 +330,9 @@
     {
       "feature_id": "s50_middle_shops",
       "source_sheet": "1950_1048",
-      "area_m2": 467.0428786817938,
-      "envelope_short_m": 19.934013499645516,
-      "envelope_long_m": 23.881058134604245,
+      "area_m2": 415.0907345912419,
+      "envelope_short_m": 19.934013511694502,
+      "envelope_long_m": 23.881058135069907,
       "position_allowance_m": 5.0,
       "target_status": "comparison_only"
     },
@@ -331,7 +357,7 @@
     {
       "feature_id": "s50_hotel_golden_envelope",
       "source_sheet": "1950_1048",
-      "area_m2": 1017.6174609493464,
+      "area_m2": 922.4338594190776,
       "envelope_short_m": 24.093371324473992,
       "envelope_long_m": 42.52524928515777,
       "position_allowance_m": 5.0,

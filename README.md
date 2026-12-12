@@ -17,12 +17,13 @@ The canonical Stage 0 remains unchanged. Publication and continued source-led
 expansion were authorized on 12 December; see the
 [progress and expansion plan](docs/autonomous_expansion_plan.md).
 
-![Highland Stage 0 overview: synthetic, unmeasured geometry](docs/images/highland_overview.png)
+![Expanded Highland review: provisional source-traced geometry and height stand-ins](examples/highland_sanborn_review/render.png)
 
-This image shows a development blockout, not a reconstruction of the actual 1939
-architecture. Roads, curbs, dimensions, heights and precise placements are
-explicitly provisional. The landmark stack is a location/scale stand-in, not a
-model of the First National Bank's architectural design.
+The current review contains ten provisional building/frontage components. Their
+source traces, date assumptions and uncertainty remain explicit. The bank's
+upper placement follows a printed corner-tower region; its metric heights remain
+synthetic. Curbs, grade and detailed architecture are unverified. Open gaps mark
+unresolved geometry, not established vacant land.
 
 ## Start here
 
@@ -33,6 +34,7 @@ model of the First National Bank's architectural design.
 | [First-block brief](docs/first_block_brief.md) | Scope and assumptions for the Highland test |
 | [Validation results](docs/validation.md) | What has actually run, and what remains unverified |
 | [Sanborn review validation](docs/validation_sanborn_2026-12-12.md) | Independent map checks, dated geometry and provisional scene results |
+| [Expansion validation](docs/validation_expansion_2026-12-12.md) | Three additional frontage components, tower placement, light wells and new diagnostics |
 | [Research register](research/README.md) | Sources, inspection notes and historical limitations |
 | [Unreal instructions](unreal/README.md) | Compile, create the map, drive and package on a machine with Unreal |
 | [Original specification](brainstorm.md) | Project rationale and platform discussion |
@@ -117,20 +119,25 @@ controller compatibility, collision quality or frame rate.
 
 ## Research progress
 
-The active catalog preserves the original 31 source IDs and adds nine Sanborn,
-control and widening references. H01 and H03 have been visually
+The active catalog preserves the original 31 source IDs and adds seventeen
+Sanborn, control, widening, plan, inventory and photograph references. H01 and H03 have been visually
 inspected. This corrected an earlier interpretation: **H03 is a theatre-sign
 close-up, not a matching whole-street nighttime view of H01.** The evidence notes
 separate what the photographs show from claims in catalog descriptions.
 
 Native sheets **1048** (south frontage) and **1019** (north frontage) have now
 been traced and georeferenced for the 1919 and corrected-through-1950 states.
-The [Sanborn review](research/sanborn_highland/README.md) includes 35 source-state
-outlines and seven provisional January 1939 building candidates. Southern
+The [Sanborn review](research/sanborn_highland/README.md) includes 37 source-state
+outlines/regions and ten provisional January 1939 building/frontage components. Southern
 placements agree with withheld City controls at 1.3–1.4 m RMS; revised northern
 1019 has approximately 7.3 m RMS off-frontage discrepancy and remains explicitly
 provisional. Highland's nominal 100-foot reservation is supported before the
 target date, but exact curbs, metric heights and many plan details remain open.
+
+The [expansion evidence](research/sanborn_highland/expansion_2026-12-12.md)
+adds pre-target support for the 6765–6773 frontage and two Pickwick-associated
+components, preserves source light wells, and interprets the edition's roof-line
+height symbols without adopting them as verified January 1939 dimensions.
 
 ## Source and output organization
 
@@ -147,7 +154,8 @@ build/                        Local regenerated outputs, ignored by Git
 ```
 
 Original archived photographs and third-party report scans are excluded from
-the review package. Four public-domain LOC Sanborn scans are retained as
+the review package. Four public-domain LOC Sanborn review sheets and two
+edition-key images are retained as
 reproducible GIS inputs, with MapSnap/OpenStreetMap annotation attribution and
 source records. The generated scene uses simple geometry and materials, without
 archive imagery as textures. Source terms are recorded in the research guide.

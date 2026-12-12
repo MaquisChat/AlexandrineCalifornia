@@ -1,0 +1,19 @@
+[
+  {
+    "file": "archive_variants.json",
+    "url": "https://archive.org/advancedsearch.php?q=title%3A%28buildings+AND+management%29+OR+identifier%3Abuildingsbuild%2A&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=200&output=json",
+    "bytes": 31703,
+    "sha256": "bd7d81921a58cef5c256902ff0bc15950774138bc0d1dc21e7e4ecdf7186f8d3"
+  },
+  {
+    "file": "archive_issue_probe.json",
+    "url": "https://archive.org/advancedsearch.php?q=identifier%3Asim_buildings%2A+AND+year%3A1929&fl%5B%5D=identifier&fl%5B%5D=title&fl%5B%5D=date&rows=200&output=json",
+    "bytes": 263,
+    "sha256": "31330ae98b0265b0feda827f033409871058fe806a3ffa3fb005895970751273"
+  },
+  {
+    "file": "google_editions.html",
+    "url": "https://books.google.com/books?id=3U4fAQAAMAAJ&q=editions%3AUOM39015080129102",
+    "error": "HTTP Error 429: Too Many Requests"
+  }
+]

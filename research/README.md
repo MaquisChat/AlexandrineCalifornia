@@ -1,10 +1,11 @@
 # Research data and limitations
 
 - `sources.csv` is the active source catalog. It retains the 31 IDs from the
-  initial audit, adds nine Sanborn/control/widening references, and incorporates
+  initial audit, adds seventeen Sanborn/control/history references, and incorporates
   subsequent inspection corrections.
 - [`sanborn_highland/`](sanborn_highland/README.md) contains the 12 December
-  georeferencing review: four native scans and annotations, independent controls,
+  georeferencing review: four native review sheets, two edition-key images,
+  annotations, independent controls,
   traced outlines, target-date decisions and reproducible scene inputs.
 - `first_block/` contains direct observations, procurement targets and acquisition
   metadata. It contains no archival photograph pixels.
@@ -28,7 +29,7 @@ lighting evidence is supported by the inspected image.
 
 Public URLs and factual observations are recorded here. Retrieved archive photo
 previews and report scans remain outside the deliverable. The Sanborn review
-retains four LOC map scans; the LOC describes its online Sanborn collection as
+retains four LOC review sheets plus two edition-key images; the LOC describes its online Sanborn collection as
 public domain. MapSnap's georeferencing annotations carry their own ODbL notice.
 See the review's source manifest and credit section for the exact inputs.
 

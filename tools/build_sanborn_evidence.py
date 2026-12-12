@@ -124,6 +124,7 @@ def build(skip_rasters=False):
         traces += json.loads((DATA/f'{side}_footprints_pixels.json').read_text())['features']
     date_layers = {1919: [], 1950: []}
     trace_lookup = {}
+    trace_records = {item['id']: item for item in traces}
     dimension_rows = []
     for item in traces:
         sid = f"{item['year']}_{item['sheet']}"
@@ -135,11 +136,21 @@ def build(skip_rasters=False):
             'source_id': item['source_id'], 'source_sheet': sid,
             'source_date': '1919' if item['year'] == 1919 else '1950-11 revised state',
             'target_date': '1939-01', 'target_status': item['target_status_recommended'],
-            'xy_status': 'map_derived_provisional', 'height_status': 'not_measured',
+            'xy_status': item.get('xy_status', 'map_derived_provisional'),
+            'height_status': 'source_state_annotations_not_adopted' if item.get('source_height_annotations') else 'not_measured',
             'transform_id': s['adopted_transform_id'],
             'position_allowance_m': s['uncertainty_m'],
             'trace_tolerance_px': item['tracing_tolerance_px'],
             'area_m2': area, 'envelope_short_m': span[0], 'envelope_long_m': span[1],
+            'geometry_semantics': item.get('geometry_semantics',
+                'Source-date outer-shell trace; exact January 1939 continuity is not established by this map alone.'),
+            'geometry_role': item.get('scene_role', 'ground_envelope'),
+            'parent_trace_id': item.get('parent_trace_id', ''),
+            'source_refinement_id': item.get('source_refinement_id', ''),
+            'provisional_cutoff_segments_json': json.dumps(item.get('provisional_cutoff_segments', [])),
+            'boundary_note': item.get('boundary_note', ''),
+            'evidence_ids_json': json.dumps(item.get('evidence_ids', [])),
+            'source_height_annotations_json': json.dumps(item.get('source_height_annotations', [])),
             'notes': item['notes'], 'source_url': 'https://www.loc.gov/item/' +
                 ('sanborn00656_021/' if item['year'] == 1919 else 'sanborn00656_059/')}
         ft = feature(ring, props); date_layers[item['year']].append(ft)
@@ -202,11 +213,14 @@ def build(skip_rasters=False):
         'coordinate_system': base['coordinate_system'], 'bounds_m': [-70, -95, 245, 100],
         'remove_feature_ids': [i['id'] for i in base['primitives'] if i['kind'] in
             ['road','sidewalk','mass','landmark']], 'features': [],
-        'notes': 'Review candidate only. Seven building shells use provisional map XY with evidence of their identity before January 1939. The 1950 northern sheet has 7.3 m RMS error against independent map checks and a 10 m working review allowance, not a guaranteed bound. Diagnostics from three vertices on one modern bank parcel show closer local agreement but do not prove historical correspondence. Metric Z, tower setbacks, and carriageway/sidewalk division remain synthetic. The 1919/1950 maps are source states, not 1939 snapshots. Canonical Stage0 and Unreal bytes are unchanged.'}
+        'notes': 'Review candidate only. Ten building/frontage components use provisional map XY with independent evidence of their presence before January 1939. The new 6765-6773 front-region cutoff partly follows a pasted-map seam and is not a measured rear wall. The two Pickwick-group components retain their separate corrected-plan configurations as hypotheses. The 1950 northern sheet has 7.3 m RMS error against independent map checks and a 10 m working review allowance, not a guaranteed bound. Diagnostics from three vertices on one modern bank parcel show closer local agreement but do not prove historical correspondence. The bank upper placement uses a printed corner-tower region with inferred level assignment; its 24/22/6 m vertical segmentation remains synthetic. The former upper rectangles remain hidden comparison objects. Metric Z and carriageway/sidewalk division remain unmeasured for January 1939. The 1919/1950 maps are source states, not 1939 snapshots. Canonical Stage0 and Unreal bytes are unchanged.'}
     settings = {
-        'n50_bank_ground': ('First National Bank: provisional ground envelope',24.0,['H01','P01'],[.66,.46,.30]),
+        'n50_bank_ground': ('First National Bank: provisional ground envelope',24.0,['H01','P01','KEY50'],[.66,.46,.30]),
         'n50_toberman_west': ('Western commercial group: provisional',8.0,['H01','P01'],[.64,.52,.37]),
         'n50_toberman_east': ('Toberman commercial group: provisional',8.0,['H01','P01'],[.69,.58,.42]),
+        'n50_frontage_6765_6773_region': ('6765-6773 frontage: provisional rear cutoff',8.0,['P01','CITYINV_EXP'],[.64,.54,.40]),
+        'n50_mccadden_east_corner': ('6745-6747 corner: inferred Pickwick-group shell',6.0,['P01','CITYINV_EXP'],[.59,.47,.35]),
+        'n50_store_6743': ('6743 store: inferred Pickwick-group shell',6.0,['P01','CITYINV_EXP'],[.61,.51,.38]),
         's50_bank_southeast': ('Bank of America: low 1935 conversion',5.5,['P01','H01'],[.69,.62,.46]),
         's50_hollywood_theatre': ('Hollywood Theatre: rear extent unresolved',7.0,['P01','H03'],[.63,.42,.32]),
         's50_millers_envelope': ('6740 commercial shell: provisional',9.0,['P01'],[.58,.49,.36]),
@@ -222,16 +236,29 @@ def build(skip_rasters=False):
             'source_ids': sources, 'map_states': states or [], 'transform_id': transform,
             'uncertainty_m': allowance, 'notes': notes, 'color_rgb': color or [.5,.5,.5],
             'collision': not comparison, 'comparison_only': comparison}
+
+    def attach_trace_evidence(item, fid):
+        trace = trace_records[fid]
+        item['geometry_semantics'] = trace.get('geometry_semantics',
+            'Source-date outer-shell trace transferred as a provisional target-date hypothesis.')
+        item['source_trace_id'] = fid
+        item['parent_trace_id'] = trace.get('parent_trace_id', '')
+        item['provisional_cutoff_segments'] = trace.get('provisional_cutoff_segments', [])
+        item['boundary_note'] = trace.get('boundary_note', '')
+        item['evidence_ids'] = trace.get('evidence_ids', [])
+        if trace.get('source_height_annotations'):
+            item['source_height_annotations'] = trace['source_height_annotations']
+        return item
     candidate_geo = []
     for fid, (name, height, corroboration, color) in settings.items():
         ft = trace_lookup[fid]; props = ft['properties']; ring = ft['geometry']['coordinates'][0]
         local = np.array(ring)-anchor
         item = scene_feature(fid, name, local, 'landmark' if 'bank' in fid or 'christie' in fid else 'mass',
-            height, [props['source_id']]+corroboration, 'map_derived_provisional',
+            height, [props['source_id']]+corroboration, props['xy_status'],
             props['transform_id'], props['position_allowance_m'],
             props['notes']+' Height is an unmeasured review extrusion, not 1939 architectural evidence.',
             color=color, states=['1950-11'])
-        patch['features'].append(item)
+        patch['features'].append(attach_trace_evidence(item, fid))
         candidate_geo.append(feature(ring, dict(props, label=name,
             target_status='inferred_for_1939', review_height_m=height,
             height_status='invented_placeholder', corroborating_sources=';'.join(corroboration))))
@@ -240,29 +267,51 @@ def build(skip_rasters=False):
     # by inclusion: no geometry is silently truncated to the scene boundary.
     for ft in date_layers[1950]:
         props = ft['properties']
-        if props['feature_id'] in settings:
+        if props['feature_id'] in settings or props['geometry_role'] == 'upper_region_reference':
             continue
         local = np.array(ft['geometry']['coordinates'][0])-anchor
         if np.any(local[:,0]>244) or np.any(local[:,1]>99) or np.any(local[:,1]<-94):
             continue
-        patch['features'].append(scene_feature(props['feature_id'], props['label'],
-            local, 'mass', 3.0, [props['source_id']], 'map_derived_provisional',
+        item = scene_feature(props['feature_id'], props['label'],
+            local, 'mass', 3.0, [props['source_id']], props['xy_status'],
             props['transform_id'], props['position_allowance_m'],
             props['notes']+' Wire comparison extrusion only; no 1939 or height claim.',
-            comparison=True, states=['1950-11'], color=[.22,.49,.62]))
-    # Keep a recognizable bank silhouette with explicitly synthetic setbacks
-    # and inherited Stage0 vertical dimensions. Ground footprint alone is traced.
+            comparison=True, states=['1950-11'], color=[.22,.49,.62])
+        item['comparison_reason'] = 'Source-date configuration is not admitted as January 1939 building geometry.'
+        patch['features'].append(attach_trace_evidence(item, props['feature_id']))
+    # Preserve the former upper-box arrangement for reversible comparison.
+    # These are synthetic XY objects, never relabelled as map-derived geometry.
     bank = next(i for i in patch['features'] if i['id']=='n50_bank_ground')
     points = np.array(bank['footprint_local_m'])[:-1]
     lo, hi = points.min(0), points.max(0); mid=(lo+hi)/2
     for fid, fraction, z, height in [('bank_upper_provisional',.60,24,22),
                                       ('bank_crown_provisional',.40,46,6)]:
         half=(hi-lo)*fraction/2
-        patch['features'].append(scene_feature(fid, 'Synthetic bank tower setback',
+        item = scene_feature(fid, 'Previous review: synthetic bank upper box',
             rectangle(*(mid-half), *(mid+half)), 'landmark', height,
             ['H01'], 'invented_placeholder', 'provisional_layout', 10.0,
-            'Illustrative tower massing; fractional footprint setbacks are invented. The 24/22/6 m vertical stack is inherited from Stage0 and is not measured from Sanborn.',
-            base_z=z,color=[.70,.55,.38]))
+            'Superseded first-review massing. Fractional footprint setbacks are invented. The 24/22/6 m vertical stack is inherited from Stage0 and is not measured for January 1939. Hidden for comparison with the new printed-region placement hypothesis.',
+            comparison=True, base_z=z,color=[.70,.55,.38])
+        item['geometry_semantics'] = 'Synthetic rectangular upper-box footprint from the initial review; no historical map XY claim.'
+        item['comparison_reason'] = 'Previous synthetic review option, retained for rollback and placement comparison; not source-date geometry.'
+        patch['features'].append(item)
+    # Use the printed octagonal region for upper placement only. The two stacked
+    # segments share its exact XY: their 22/6 m split is a display segmentation,
+    # not evidence of a real crown setback, floor height, or roof elevation.
+    tower_id = 'n50_bank_tower_plan_region'
+    tower = trace_lookup[tower_id]
+    props = tower['properties']
+    tower_local = np.array(tower['geometry']['coordinates'][0])-anchor
+    for fid, z, height in [('bank_tower_region_hypothesis',24,22),
+                            ('bank_tower_continuation_hypothesis',46,6)]:
+        item = scene_feature(fid, 'Bank corner tower: source-region placement hypothesis',
+            tower_local, 'landmark', height, ['M50N','H01','P01','KEY50'], 'inferred',
+            props['transform_id'], props['position_allowance_m'],
+            props['notes']+' Upper-level assignment is inferred. Both upper segments use the same printed region; the 24/22/6 m stack preserves the previous 52 m synthetic comparison height. It does not adopt source roof-line annotations as January 1939 metric dimensions and does not imply a measured crown setback.',
+            base_z=z,color=[.70,.55,.38],states=['1950-11'])
+        item = attach_trace_evidence(item, tower_id)
+        item['geometry_semantics'] += ' Reused for synthetic upper placement; this Z segmentation is illustrative, not an authenticated level footprint.'
+        patch['features'].append(item)
     # Nominal reservations are documentary. Their division into driving surface
     # and sidewalk is a reversible development choice (20m carriageway).
     road_half=10.0
@@ -301,6 +350,11 @@ def build(skip_rasters=False):
             raster_records.append(make_raster(s,np.array(s['adopted_affine_native_pixel_to_utm'])))
             print('Rectified',s['sheet_id'],flush=True)
     manifest={'source_state_polygons':len(traces),'candidate_building_shells':len(settings),
+        'source_state_polygon_counts':{str(year):len(items) for year,items in date_layers.items()},
+        'source_region_reference_count':sum(t.get('scene_role')=='upper_region_reference' for t in traces),
+        'hidden_source_date_comparisons':sum(x['comparison_only'] and x['xy_status']!='invented_placeholder' for x in patch['features']),
+        'hidden_previous_review_options':sum(x['comparison_only'] and x['xy_status']=='invented_placeholder' for x in patch['features']),
+        'scene_patch_sha256':hashlib.sha256((ROOT/'data/highland_sanborn_review.json').read_bytes()).hexdigest(),
         'scene_visible_features':sum(not x['comparison_only'] for x in patch['features']),
         'scene_hidden_comparison_features':sum(x['comparison_only'] for x in patch['features']),
         'base_scene_sha256':patch['base_scene_sha256'],'coordinate_origin_utm':anchor.tolist(),

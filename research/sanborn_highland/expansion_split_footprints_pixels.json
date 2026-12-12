@@ -1,0 +1,403 @@
+{
+  "schema_version": 1,
+  "title": "Expansion source-pixel regions and light-well refinements",
+  "proposal_only": true,
+  "target_date": "1939-01",
+  "pixel_convention": "Native downloaded JPEG pixels, origin top-left, x right and y down; rings closed. Decimal coordinates occur only where a traced notch intersects an existing straight outer edge.",
+  "method": "Manual visual tracing and source-region interpretation from native JPEG crops. No machine-generated footprint inference, regularized octagons, georeferencing, road alignment snapping, or metric-height conversion in this file.",
+  "height_policy": "All source symbols remain literal annotations. No metre height or roof-elevation assignment is adopted.",
+  "source_files": {
+    "M50N": {
+      "relative_path": "raw/1950_1019.jpg",
+      "sha256": "1f1266ea77d9f47e1b726dce61023901b18039372cf8e28964c4c36e6783989b",
+      "native_size_px": [
+        5653,
+        8150
+      ],
+      "map_state": "1950-11",
+      "per_pasteover_date_known": false
+    },
+    "M50S": {
+      "relative_path": "raw/1950_1048.jpg",
+      "sha256": "3de919d823316d0924a619187649119257774fa0266638c25b9606f361393029",
+      "native_size_px": [
+        5642,
+        8149
+      ],
+      "map_state": "1950-11",
+      "per_pasteover_date_known": false
+    }
+  },
+  "integration_policy": "This file does not change any existing geometry. Consumers must honor geometry_semantics, provisional_boundary_segments and recommended_target_status rather than automatically treating every ring as a documented building footprint.",
+  "features": [
+    {
+      "id": "n50_frontage_6765_6773_region",
+      "parent_trace_id": "n50_intermediate_factory_stores",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          1292,
+          7236
+        ],
+        [
+          1728,
+          7244
+        ],
+        [
+          1728,
+          7253
+        ],
+        [
+          1775,
+          7256
+        ],
+        [
+          1774,
+          7499
+        ],
+        [
+          1290,
+          7487
+        ],
+        [
+          1292,
+          7236
+        ]
+      ],
+      "geometry_semantics": "Frontage review mask within the existing full-depth envelope. Its north edge follows a partly visible line and a pasted-paper seam; that edge is NOT authenticated as an exterior rear wall.",
+      "source_labels": [
+        "6773",
+        "6771-69",
+        "6767",
+        "6765",
+        "S.",
+        "REST.",
+        "ENTR."
+      ],
+      "recommended_xy_status": "inferred",
+      "recommended_target_status": "inferred_for_1939_as_frontage_region_only",
+      "tracing_tolerance_px": 8,
+      "provisional_boundary_segments": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          3
+        ]
+      ],
+      "boundary_note": "The first three ring segments are a source-region cutoff, partly coincident with a pasted-map seam. They must never be exported as a measured 1939 rear wall or used to infer the rear building depth.",
+      "notes": "NPS item 38 dates the 6765 office/retail building to 1928; the City inventory associates 6765-6773. This supports pre-target frontage presence, not the deep CORSET MFG rear. A visible review mass may use this mask only with the cutoff explicitly disclosed. Preserve the original full-depth trace as hidden source-date comparison.",
+      "height_adopted": false
+    },
+    {
+      "id": "n50_bank_tower_plan_region",
+      "parent_trace_id": "n50_bank_ground",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          921,
+          7235
+        ],
+        [
+          1028,
+          7237
+        ],
+        [
+          1101,
+          7307
+        ],
+        [
+          1099,
+          7405
+        ],
+        [
+          1025,
+          7480
+        ],
+        [
+          920,
+          7478
+        ],
+        [
+          842,
+          7407
+        ],
+        [
+          845,
+          7303
+        ],
+        [
+          921,
+          7235
+        ]
+      ],
+      "geometry_semantics": "Printed octagonal tower-plan region, including obscured corners interpreted within the tracing tolerance; not an authenticated upper-roof footprint at a specified elevation.",
+      "source_labels": [
+        "14B",
+        "183'",
+        "BANK"
+      ],
+      "recommended_xy_status": "inferred",
+      "recommended_target_status": "inferred_for_1939_as_upper_mass_placement_hypothesis",
+      "tracing_tolerance_px": 8,
+      "notes": "Printed octagonal region at the Hollywood/Highland corner, farther south than the initial synthetic upper rectangles. Interpreting it as an upper mass remains provisional. KEY50 confirms 14B means fourteen stories plus basement and the 183-prime annotation means ground-to-roof-line height in feet. The exact conversion is 55.7784 m in the later source state, not an adopted January 1939 height. Preserve the existing 52 m synthetic review option; do not infer finial height, precise roof level, uniform floor heights or a regularized octagon.",
+      "height_adopted": false,
+      "story_symbol_reference": {
+        "source_id": "KEY50",
+        "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json",
+        "interpretation": "Edition key: nB identifies stories plus basement; prime-marked heights are feet from ground to roof line. Target-date applicability and part/level scope are separate uncertainties.",
+        "verification": "Native edition-key image inspected by historical_dates; followup/edition_key/edition_key_manifest.json preserves the evidence."
+      },
+      "source_height_annotations": [
+        {
+          "source_label": "183'",
+          "source_value_ft": 183,
+          "converted_m": 55.7784,
+          "source_id": "M50N",
+          "interpretation_source_id": "KEY50",
+          "source_state": "1950-11",
+          "scope": "Printed corner-tower region marked 14B; edition key defines ground-to-roof-line height, not finial or flag top.",
+          "adopted_for_target_date": false,
+          "target_date_applicability": "January 1939 applicability and precise part/level scope remain provisional.",
+          "key_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json"
+        }
+      ]
+    },
+    {
+      "id": "s50_middle_shops_lightwells",
+      "parent_trace_id": "s50_middle_shops",
+      "year": 1950,
+      "sheet": 1048,
+      "source_id": "M50S",
+      "pixel_ring": [
+        [
+          1861,
+          789
+        ],
+        [
+          2245,
+          779
+        ],
+        [
+          2244.07018,
+          991
+        ],
+        [
+          2091,
+          991
+        ],
+        [
+          2091,
+          1060
+        ],
+        [
+          2243.76754,
+          1060
+        ],
+        [
+          2243,
+          1235
+        ],
+        [
+          1861,
+          1230
+        ],
+        [
+          1861,
+          1057
+        ],
+        [
+          1985,
+          1057
+        ],
+        [
+          1985,
+          988
+        ],
+        [
+          1861,
+          988
+        ],
+        [
+          1861,
+          789
+        ]
+      ],
+      "geometry_semantics": "Existing gross source envelope refined by two side-opening light-well notches. Thin enclosing frames and stair symbols are omitted at this tracing resolution.",
+      "source_labels": [
+        "6762",
+        "6760",
+        "6758 1/2",
+        "6758",
+        "6756",
+        "PLASTERED FR LT WELLS",
+        "S.",
+        "REST."
+      ],
+      "recommended_xy_status": "map_derived_provisional",
+      "recommended_target_status": "comparison_only_pending_address_scope",
+      "tracing_tolerance_px": 10,
+      "construction_note": "Outer corners are retained from the parent trace. New notch picks follow source well boundaries; where a notch meets an outer edge, its intersection is calculated on the existing parent edge to avoid introducing an inconsistent outer outline.",
+      "notes": "NPS item 62 gives 1914/1932 at representative address 6758 only. It does not directly date the complete 6762-6756 range or establish these well shapes for January 1939. This refinement is usable now for source-date comparison; any later visible target mass must disclose bracketing/date-transfer inference and preserve the voids.",
+      "height_adopted": false
+    },
+    {
+      "id": "s50_office_store_6738_6728_notched",
+      "parent_trace_id": "s50_hotel_golden_envelope",
+      "year": 1950,
+      "sheet": 1048,
+      "source_id": "M50S",
+      "pixel_ring": [
+        [
+          2756,
+          773
+        ],
+        [
+          3220,
+          781
+        ],
+        [
+          3216.32426,
+          1078
+        ],
+        [
+          3012,
+          1078
+        ],
+        [
+          3012,
+          1123
+        ],
+        [
+          3215.76733,
+          1123
+        ],
+        [
+          3213.11881,
+          1337
+        ],
+        [
+          3048,
+          1337
+        ],
+        [
+          3048,
+          1386
+        ],
+        [
+          3212.51238,
+          1386
+        ],
+        [
+          3210,
+          1589
+        ],
+        [
+          2750,
+          1585
+        ],
+        [
+          2751.48522,
+          1384
+        ],
+        [
+          2925,
+          1384
+        ],
+        [
+          2925,
+          1334
+        ],
+        [
+          2751.85468,
+          1334
+        ],
+        [
+          2753.42857,
+          1121
+        ],
+        [
+          2925,
+          1121
+        ],
+        [
+          2925,
+          1068
+        ],
+        [
+          2753.8202,
+          1068
+        ],
+        [
+          2756,
+          773
+        ]
+      ],
+      "geometry_semantics": "Existing gross envelope refined by four side-opening light-well notches. Exterior stair flights and thin frame/parapet thicknesses are excluded.",
+      "source_labels": [
+        "6738",
+        "6736",
+        "6734",
+        "6732",
+        "6730",
+        "6728",
+        "O",
+        "S."
+      ],
+      "recommended_xy_status": "map_derived_provisional",
+      "recommended_target_status": "comparison_only_pending_independent_chronology",
+      "tracing_tolerance_px": 10,
+      "construction_note": "Outer corners retained from the legacy parent trace; notch intersections use its existing straight outer edges. The legacy ID contains golden, but it is not a reliable historical name.",
+      "notes": "Historical_dates re-read the 1919 source as HOTEL GLIDDEN, 70 ROOMS. Use the neutral address-range name for this 1950 office/store geometry. Neither Golden nor Gladden should be introduced as a target-date tenant label. The 1919/1950 outer envelopes bracket the target, but exact continuity and January 1939 use remain unresolved pending independent evidence.",
+      "height_adopted": false
+    }
+  ],
+  "targeted_geometry_checks": [
+    {
+      "id": "n50_frontage_6765_6773_region",
+      "closed": true,
+      "valid": true,
+      "validity": "Valid Geometry",
+      "area_px2": 121665.0,
+      "parent_outside_area_px2": 19.1628,
+      "within_parent_tracing_tolerance": true
+    },
+    {
+      "id": "n50_bank_tower_plan_region",
+      "closed": true,
+      "valid": true,
+      "validity": "Valid Geometry",
+      "area_px2": 51650.0,
+      "parent_outside_area_px2": 37.845,
+      "within_parent_tracing_tolerance": true
+    },
+    {
+      "id": "s50_middle_shops_lightwells",
+      "closed": true,
+      "valid": true,
+      "validity": "Valid Geometry",
+      "area_px2": 152665.5988,
+      "parent_outside_area_px2": 0.0005,
+      "within_parent_tracing_tolerance": true
+    },
+    {
+      "id": "s50_office_store_6738_6728_notched",
+      "closed": true,
+      "valid": true,
+      "validity": "Valid Geometry",
+      "area_px2": 339260.5659,
+      "parent_outside_area_px2": 0.0013,
+      "within_parent_tracing_tolerance": true
+    }
+  ]
+}

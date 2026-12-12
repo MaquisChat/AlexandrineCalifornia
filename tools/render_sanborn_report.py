@@ -77,13 +77,37 @@ SOURCES = [
      "Order 00102125. Theatre-sign close-up; no whole-street dimensional inference."),
     ("NPS", "National Register | Hollywood Boulevard district, 1985",
      "https://npgallery.nps.gov/GetAsset/236d3254-47ee-4b31-9045-c2999cc465f2",
-     "NRIS 85000704. PDF pages 17-21 and 27 corroborate construction and alteration histories."),
+     "NRIS 85000704. PDF pages 17-21 and 27-28 corroborate construction and alteration histories."),
     ("LA-C", "City of Los Angeles | official street centerline service",
      "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
      "Official intersections. Selected source records and manual image picks are retained with the controls."),
     ("LA-P", "Los Angeles County | official assessor parcel service",
      "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
      "Modern parcel corroboration; not proof that 1919 boundaries survived widening unchanged."),
+    ("KEY50", "LOC | corrected Volume 10 key and correction record",
+     "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json",
+     "Native key halves retained. Roof-line height and street-width semantics; no 1939 height transfer."),
+    ("BANK29PLAN", "Bank ground-floor plan | 1929-attributed reproduction",
+     "https://commons.wikimedia.org/wiki/File:Hollywood_First_National_Building_ground_floor_plan.png",
+     "Recovered native crop supports broad shape/chamfer; no dimensions or graphic scale. Full issue unread."),
+    ("CITYINV_EXP", "City | designated resources in the Hollywood CPA",
+     "https://planning.lacity.gov/eir/Hollywood_CPU/Deir/files/Appendix%20L%20Designated%20Resources%20in%20the%20Hollywood%20CPA.pdf",
+     "Inspected Appendix L: PDF pages 29, 30 and 42. Modern address groups, not 1939 tenant proof."),
+    ("PICK1938_CAT", "LAPL | Pickwick Bookshop catalog history",
+     "https://tessa2.lapl.org/digital/collection/photos/id/125211/",
+     "Order 00071477. Photograph is 1972; retrospective catalog states a 1938 Hollywood opening."),
+    ("TH1938A", "LAPL | Hollywood Theatre marquee, 1938",
+     "https://tessa2.lapl.org/digital/collection/photos/id/87025",
+     "Order 00014704. Pylon, neon marquee and entrance reference; no rear-wall or metric evidence."),
+    ("TH1938B", "LAPL | Hollywood Theatre facade, 1938",
+     "https://tessa2.lapl.org/digital/collection/photos/id/108558",
+     "Order 00063858. Complementary facade view at 6764. Catalog remodel history differs from NPS."),
+    ("CITYENT_EXP", "City | entertainment-industry historic context",
+     "https://planning.lacity.gov/odocument/e212fb26-95d8-48e5-b7a9-a60958f33b09/7.3_Commercial_Properties_Associated_with_the_Entertainment_Industry_1908-1980.pdf",
+     "PDF page 17 locates Embassy Club at 6773; inspected passage does not date exact tenure."),
+    ("LOC_SYMBOLS", "LOC | Interpreting Sanborn Maps",
+     "https://guides.loc.gov/fire-insurance-maps/sanborn-interpreting",
+     "Story/basement notation and corrected-edition chronology; checked against the volume-specific key."),
 ]
 
 
@@ -146,7 +170,68 @@ def make_figures() -> dict[str, Path]:
     im.save(path)
     (FIG / "source_comparison_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n")
     result["four_panel"] = path
+    result["expansion"] = make_expansion_figure()
     return result
+
+
+def make_expansion_figure() -> Path:
+    """Illustrate exactly the three newly proposed northern source regions."""
+    traces = json.loads((RESEARCH / "north_footprints_pixels.json").read_text())
+    features = {f["id"]: f for f in traces["features"]}
+    split = json.loads((RESEARCH / "expansion_split_footprints_pixels.json").read_text())
+    features.update({f["id"]: f for f in split["features"]})
+    source = Image.open(RAW / "1950_1019.jpg").convert("RGB")
+    im = Image.new("RGB", (1800, 1020), PAPER)
+    d = ImageDraw.Draw(im)
+    d.text((28, 20), "Three new northern review components", font=pilfont(42, True), fill=INK)
+    d.text((30, 76), "Corrected sheet 1019 | 1950 source state | January 1939 transfer remains provisional",
+           font=pilfont(24), fill=MUTED)
+    panels = [
+        ((25, 120, 900, 800), (1230, 7160, 1825, 7545),
+         [("A", "n50_frontage_6765_6773_region", (1350, 7295))], "6765-6773 frontage region"),
+        ((950, 120, 825, 800), (2900, 6685, 3440, 7600),
+         [("B", "n50_mccadden_east_corner", (3035, 6970)),
+          ("C", "n50_store_6743", (3265, 6970))], "6745-6747 corner and 6743 retail shell"),
+    ]
+    manifest = {"source": "research/sanborn_highland/raw/1950_1019.jpg",
+                "native_size_px": list(source.size), "panels": [],
+                "warning": "Separate crop scales. A's orange edge is a review cutoff, not a verified rear wall."}
+    for (x, y, w, h), box, parts, heading in panels:
+        d.rounded_rectangle((x, y, x+w, y+h), 10, fill="white", outline=LINE, width=2)
+        d.text((x+18, y+15), heading, font=pilfont(27, True), fill=INK)
+        crop = source.crop(box)
+        cd = ImageDraw.Draw(crop)
+        for label, fid, badge in parts:
+            ring = [(px-box[0], py-box[1]) for px, py in features[fid]["pixel_ring"]]
+            cd.line(ring, fill="#087C9A", width=5, joint="curve")
+            if label == "A":
+                for start, end in zip(ring[:3], ring[1:4]):
+                    dx, dy = end[0]-start[0], end[1]-start[1]
+                    length = (dx*dx+dy*dy)**0.5
+                    steps = max(1, int(length/12))
+                    for j in range(0, steps, 2):
+                        lo, hi = j/steps, min((j+1)/steps, 1)
+                        cd.line([(start[0]+dx*lo, start[1]+dy*lo),
+                                 (start[0]+dx*hi, start[1]+dy*hi)], fill="#E39724", width=6)
+            bx, by = badge[0]-box[0], badge[1]-box[1]
+            cd.rounded_rectangle((bx-24, by-24, bx+24, by+24), 6, fill=INK)
+            cd.text((bx-12, by-19), label, font=pilfont(30, True), fill="white")
+        fit_h = 590 if len(parts) == 1 else 730
+        crop.thumbnail((w-36, fit_h), Image.Resampling.LANCZOS)
+        px, py = x+(w-crop.width)//2, y+58+(fit_h-crop.height)//2
+        im.paste(crop, (px, py))
+        if len(parts) == 1:
+            d.text((x+22, y+680), "Orange dashes: provisional rear cutoff", font=pilfont(25, True), fill=GOLD)
+            d.text((x+22, y+724), "Deep factory envelope is not admitted for 1939.", font=pilfont(23), fill=MUTED)
+        manifest["panels"].append({"crop_box_px": box, "feature_ids": [p[1] for p in parts]})
+    d.text((30, 950), "Blue traces follow source regions. Preserve separate shells, recesses and the disclosed cutoff.",
+           font=pilfont(25), fill=MUTED)
+    d.text((30, 988), "These panels use different scales; no metric dimensions are inferred from this illustration.",
+           font=pilfont(21), fill=MUTED)
+    path = FIG / "expansion_north_source_regions.png"
+    im.save(path)
+    (FIG / "expansion_source_manifest.json").write_text(json.dumps(manifest, indent=2)+"\n")
+    return path
 
 
 class Report:
@@ -261,6 +346,7 @@ def render_report(figures):
     add_comparison(report, figures)
     add_chronology(report)
     add_transform_page(report, validation)
+    add_expansion_page(report, figures)
     add_geometry_page(report, validation)
     add_scene_page(report, validation)
     add_limits_page(report)
@@ -330,7 +416,7 @@ def add_chronology(r):
         ["Feature", "January 1939 decision", "Evidence and limit"],
         ["Northeast First National", "Admit tower and provisional corrected plan; exclude low 1919 predecessor.", "H01 (1937); LOC50's 1928 and local Jan. 1938 labels. Heights and exact patch dates remain open."],
         ["Southeast Bank of America", "Use a low bank mass; exclude four-story earlier state.", "NPS records conversion in 1935; H01 corroborates bank. Outline transfer remains provisional."],
-        ["Hollywood Theatre", "Admit site/identity. Flag the corrected rear extension as undated.", "H03 and NPS support theatre. LOC50 6764 / NPS 6766 address references require reconciliation."],
+        ["Hollywood Theatre", "Admit site/identity. Flag the corrected rear extension as undated.", "1938 photographs support facade. City list groups 6764/6766; remodel accounts differ. [TH1938A/B, CITYINV_EXP]"],
         ["Christie Hotel", "Admit hotel; use Christie name. Reject later Drake label.", "H01 and 1937 LAPL sign support Christie. Map's 1924 notation versus NPS 1922 date unresolved."],
         ["Toberman / Montmartre group", "Use component-specific provisional plans; exclude later upper stories.", "H01 and NPS support the group. NPS records mid-1950s additions to 6751 Hollywood."],
     ]
@@ -362,7 +448,8 @@ def add_transform_page(r, validation):
     th=r.table(rows,[105,175,174,195,120],36,316,font=8.9,padding=4,max_h=160)
     north=next(s for s in validation["sheets"] if s["sheet_id"]=="1950_1019")
     d=north["adopted_parcel_diagnostics"]
-    r.para(f"<b>The 1950 north checks show material drift away from the frontage.</b> {d['count']} correlated vertices of one modern bank parcel give closer diagnostics ({d['rmse_m']:.3f} m RMS; {d['max_m']:.3f} m max). Historic correspondence is uncertain; these do not replace the distant checks. The original placement remains a provisional frontage hypothesis. [LA-P]",
+    fd=json.loads((RESEARCH/"followup/north_frontage/frontage_diagnostic_results.json").read_text())["summary"]
+    r.para(f"<b>North frontage diagnostics remain separate from the distant checks.</b> {d['count']} correlated vertices of one bank parcel give {d['rmse_m']:.2f} / {d['max_m']:.2f} m RMS/max. {fd['count']} added Toberman frontage comparisons give {fd['radial_rmse_m']:.2f} / {fd['radial_max_m']:.2f} m. Wall/property correspondence is provisional; County points share a reference lineage. The <b>10 m allowance is unchanged</b>. [LA-P]",
            36,326+th,769,9.5,max_h=45)
     r.para("Original south statistics use nine points; adopted south statistics use five withheld points. These are different samples. The 5 m / 10 m working allowances are neither confidence intervals nor guaranteed bounds. Fit residuals are retained in the JSON and are not validation accuracy. Reported MapSnap results use this projected interpretation, not an exact Allmaps-browser replay.",
            36,523,769,8.2,MUTED,leading=11.2,max_h=34)
@@ -399,15 +486,40 @@ def make_validation_chart(validation):
     return p
 
 
+def add_expansion_page(r, figures):
+    manifest=json.loads((RESEARCH/"evidence_build_manifest.json").read_text())
+    dims={d["feature_id"]:d for d in manifest["dimensions"]}
+    r.start("05 / Bounded expansion", "Three northern components add supported frontage",
+            "Pre-target building histories support provisional infill. The later map still supplies a configuration hypothesis.")
+    r.image(figures["expansion"],36,130,476,318,border=False)
+    r.text("NEW COMPONENTS / PROVISIONAL ENVELOPES",537,130,9.4,TEAL,True)
+    rows=[["Source region", "Envelope (m)"]]
+    for fid,label in [("n50_frontage_6765_6773_region","A  6765-6773 region"),
+                      ("n50_mccadden_east_corner","B  McCadden corner"),
+                      ("n50_store_6743","C  6743 retail shell")]:
+        d=dims[fid]
+        rows.append([label,f"{d['envelope_short_m']:.1f} x {d['envelope_long_m']:.1f}"])
+    th=r.table(rows,[164,104],537,155,font=9.0,padding=5,max_h=125)
+    r.para("<b>A:</b> NPS records the office/retail building in 1928; the City groups 6765-6773. The rear cutoff is an explicit modeling limit, not a documented wall. <b>B + C:</b> NPS describes two buildings with 1917/1925/1936 dates. Pickwick's 1938 opening is a retrospective catalog statement. [NPS, CITYINV_EXP, PICK1938_CAT]",
+           537,170+th,268,9.2,max_h=130)
+    r.text("BANK CORNER REGION",537,410,9.5,TEAL,True)
+    r.para("Upper masses now follow the printed corner-plan region. The key explains 70′ / 90′ / 183′ as later-source roof-line heights. They are <b>not adopted for January 1939</b>. The active 24 + 22 + 6 m stack remains synthetic; total 52 m. [KEY50, LOC50]",
+           537,430,268,9.2,max_h=94)
+    r.para("The shallow frontage region adds a reviewable street face while leaving the undated factory depth separate. Keep the two Pickwick-associated shells distinct; source dates do not resolve their exact 1939 tenant connection. Northern placement retains the 10 m working allowance.",
+           36,458,476,9.7,max_h=72)
+    r.para("South comparison refinements preserve two light wells at 6762-6756 and four notches at 6738-6728. Full-range temporal admission remains conditional. The earlier hotel name is Glidden; use a neutral address-range label for the unresolved target state.",
+           36,537,769,8.4,MUTED,leading=10.8,max_h=23)
+
+
 def add_geometry_page(r, validation):
     manifest=json.loads((RESEARCH/"evidence_build_manifest.json").read_text())
-    r.start("05 / Supported QGIS geometry", "Trace the source, retain the uncertainty",
+    r.start("06 / Supported QGIS geometry", "Trace the source, retain the uncertainty",
             "The QGIS project separates historical source states, the January 1939 candidates, modern controls and the scene placeholders.")
     r.image(OUT/"qgis_overview.png",36,127,476,385,border=False)
     r.text(f"{manifest['source_state_polygons']} SOURCE-STATE POLYGONS",537,130,10.5,TEAL,True)
     old=sum(d["source_sheet"].startswith("1919") for d in manifest["dimensions"])
     new=sum(d["source_sheet"].startswith("1950") for d in manifest["dimensions"])
-    r.para(f"{old} earlier outlines and {new} corrected outlines remain available for comparison. {manifest['candidate_building_shells']} building shells are admitted provisionally to the review scene. The inset is excluded.",
+    r.para(f"{old} earlier and {new} corrected polygons include one tower-plan region. {manifest['candidate_building_shells']} components are provisionally admitted. Three new envelopes are on page 5; the original seven are below.",
            537,153,268,10.4,max_h=60)
     names={"n50_bank_ground":"Northeast bank", "n50_toberman_west":"Toberman west",
            "n50_toberman_east":"Toberman east", "s50_bank_southeast":"Southeast bank",
@@ -427,10 +539,8 @@ def add_geometry_page(r, validation):
 def add_scene_page(r, validation):
     manifest=json.loads((RESEARCH/"evidence_build_manifest.json").read_text())
     scene=json.loads((ROOT/"data/highland_sanborn_review.json").read_text())
-    candidate_image=OUT/"overview.png"
-    if not candidate_image.is_file():
-        candidate_image=OUT/"render.png"
-    r.start("06 / Reviewable scene patch", "Compare the original massing with the candidate",
+    candidate_image=OUT/"render.png"
+    r.start("07 / Reviewable scene patch", "Compare the original massing with the candidate",
             "The source-backed change is in the horizontal plan. Every metric height and the detailed road surface remain explicit placeholders.")
     r.text("STAGE 0 / SYNTHETIC GEOMETRY",36,126,10,TEAL,True)
     r.text("SANBORN REVIEW / PROVISIONAL 1939",430,126,10,TEAL,True)
@@ -438,30 +548,32 @@ def add_scene_page(r, validation):
     r.image(candidate_image,430,151,375,224)
     r.para("The December 11 baseline validated the pipeline. Its 29 primitives and landmark boxes did not claim measured historical dimensions.",
            36,384,375,9.5,MUTED,max_h=42)
-    r.para("Seven source-traced candidate shells replace generic frontage boxes. Open gaps indicate omitted unresolved geometry; they do not assert vacant land in 1939.",
+    r.para(f"{manifest['candidate_building_shells']} source-derived building/frontage components replace generic boxes. The new shallow region has a disclosed cutoff. Open gaps omit unresolved geometry; they do not assert vacant land in 1939.",
            430,384,375,9.5,MUTED,max_h=42)
     r.image(OUT/"driver.png",36,441,185,108)
     r.text("REVIEW PATCH",241,439,9.5,TEAL,True)
     visible=[f for f in scene["features"] if not f.get("comparison_only",False)]
     surfaces=sum(f["kind"] in ["road","sidewalk"] for f in visible)
-    synthetic_buildings=sum(f["kind"] not in ["road","sidewalk"] and f["xy_status"]=="invented_placeholder" for f in visible)
-    r.para(f"{manifest['scene_visible_features']} new visible features: {manifest['candidate_building_shells']} candidate shells, {synthetic_buildings} synthetic bank upper/crown masses and {surfaces} surface placeholders. Thirteen additional corrected-state shapes remain hidden comparison geometry; five Stage 0 ground/boundary objects are retained.",
+    synthetic_buildings=len(visible)-surfaces-manifest['candidate_building_shells']
+    hidden_source=manifest["hidden_source_date_comparisons"]
+    hidden_old=manifest["hidden_previous_review_options"]
+    r.para(f"{manifest['scene_visible_features']} visible patch features: {manifest['candidate_building_shells']} candidate components, {synthetic_buildings} bank upper masses with inferred XY and synthetic Z, and {surfaces} surface placeholders. Hidden comparisons: {hidden_source} later-source shells plus {hidden_old} earlier synthetic bank options. Five Stage 0 ground/boundary objects are retained.",
            241,459,564,9.4,max_h=44)
     r.para("The chosen 20 m carriageway plus 5.24 m sidewalk on each side totals the supported 30.48 m reservation. That split is unmeasured. Curved curb returns, side streets, grade and period detailing are not established. The patch retains source/date/status fields and a base-scene hash; Unreal execution remains untested.",
            241,508,564,9.0,MUTED,max_h=43)
 
 
 def add_limits_page(r):
-    r.start("07 / Limits and next evidence", "Keep precision proportional to evidence",
+    r.start("08 / Limits and next evidence", "Keep precision proportional to evidence",
             "A small spatial check residual cannot establish a building's date. A construction date cannot certify its dimensions.")
     rows = [
         ["Question", "What this pass supports", "Evidence still needed"],
         ["Street corridor", "Printed 100 ft widths; Highland widening completed before target.", "1937 as-built widening plans or curb surveys for pavement, sidewalks and corner returns."],
         ["Footprint dimensions", "Manual source traces transformed to a projected reference; source and status retained.", "Building permits, original measured plans and additional unchanged corners to check local distortion."],
-        ["Bank tower", "Pre-target identity and massing hierarchy; native plan annotations preserved.", "Read the 1929 published plan at full resolution; reconcile with widening and later alterations."],
+        ["Bank tower", "1929-attributed crop recovered; broad shape/chamfer support, no scale. Key resolves later height labels.", "Complete 1929 issue or dimensioned elevation; establish target-date roof levels and widening relationship."],
         ["Theatre rear", "Both source states show the theatre, with a changed rear extent.", "Permit history or a dated roof view to place the extension before or after January 1939."],
-        ["Vertical geometry", "Review massing only; provisional values remain explicit in the scene.", "Verified heights, stories and roof-level measurements; Sanborn codes cannot be copied blindly."],
-        ["Appearance and operation", "Historical source links guide future facade/sign work.", "Period imagery, grade/curb evidence and a separate Unreal build, drive and performance test."],
+        ["Vertical geometry", "Later-source 70′/90′/183′ labels are attributed separately; active bank total remains synthetic 52 m.", "Verify January 1939 applicability and exact roof-line scope; no uniform floor-height conversion."],
+        ["Appearance and operation", "1938 theatre photos support pylon, marquee and entrance relationships.", "Calibrated facade dimensions, grade/curb evidence and a separate Unreal build, drive and performance test."],
     ]
     r.table(rows,[142,295,332],36,130,font=10,padding=9,max_h=325)
     r.rect(36, 472, 769, 62, INK, radius=5)
@@ -470,18 +582,30 @@ def add_limits_page(r):
 
 
 def add_sources_page(r):
-    r.start("08 / Audit trail", "Sources and reproducibility",
-            "Source IDs used in the captions resolve here. Full provenance and individual feature decisions are retained in the repository.")
-    for i, (sid, title, url, note) in enumerate(SOURCES):
-        col = i // 6
-        row = i % 6
-        x, y, w = 36+col*394, 128+row*65, 375
-        r.para(f"<b>{sid}</b>  {escape(title)}", x, y, w, 8.8, max_h=25)
-        r.para(f'<link href="{escape(url)}" color="{TEAL}">{escape(url)}</link>',
-               x, y+23, w, 7.5, leading=9.3, max_h=20)
-        r.para(escape(note), x, y+43, w, 7.8, MUTED, leading=10, max_h=21)
-    r.para("Reproduce: <b>/usr/bin/python3 tools/render_sanborn_report.py</b>. Native crop boxes are in illustrations/source_comparison_manifest.json. Metric results are read from research/sanborn_highland/transform_validation.json; historical decisions are in temporal_decisions.csv and temporal_reconciliation.md. LOC Sanborn images are public domain; MapSnap annotations carry a separate ODbL notice. Linked institutional photo pixels are not redistributed here.",
-           36, 524, 769, 7.5, MUTED, leading=10, max_h=30)
+    chunks=[SOURCES[:12], SOURCES[12:]]
+    for page_index, sources in enumerate(chunks):
+        r.start(f"{r.page_no+1:02d} / Audit trail {page_index+1} of 2", "Sources and reproducibility",
+                "Caption IDs resolve to these clickable sources. Full URLs, provenance and feature decisions are retained in the repository.")
+        per_col=6 if len(sources)>8 else 4
+        step=65 if per_col==6 else 78
+        for i, (sid, title, url, note) in enumerate(sources):
+            col = i // per_col
+            row = i % per_col
+            x, y, w = 36+col*394, 128+row*step, 375
+            r.para(f"<b>{sid}</b>  {escape(title)}", x, y, w, 8.8, max_h=25)
+            displayed=url if len(url)<146 else "Direct source / metadata (exact URL linked and retained in the catalog)"
+            r.para(f'<link href="{escape(url)}" color="{TEAL}">{escape(displayed)}</link>',
+                   x, y+23, w, 7.5, leading=9.3, max_h=20)
+            r.para(escape(note), x, y+43, w, 7.8, MUTED, leading=10, max_h=21)
+        if page_index==0:
+            r.para("Reproduce: <b>/usr/bin/python3 tools/render_sanborn_report.py</b>. Native crop boxes are in illustrations/source_comparison_manifest.json. Metric results are read from research/sanborn_highland/transform_validation.json. LOC Sanborn images are public domain; MapSnap annotations carry a separate ODbL notice. Linked institutional photo pixels are not redistributed here.",
+                   36,524,769,7.5,MUTED,leading=10,max_h=30)
+        else:
+            r.rect(36,454,769,79,PALE,radius=5)
+            r.para("<b>Expansion evidence package:</b> expansion_2026-12-12.md and candidate_decisions_expansion.csv separate dated facts from reconstruction assumptions. followup/edition_key/ retains both native key halves, metadata, crop coordinates and hashes. north_frontage_followup.md explains the unscaled bank-plan comparison and modern property diagnostics. The added frontage residuals are loaded from frontage_diagnostic_results.json; the original transform validation is unchanged.",
+                   49,466,743,9.1,max_h=60)
+            r.para("No source count, low residual or publication date converts the provisional January 1939 geometry into a measured historical survey.",
+                   36,543,769,8.1,MUTED,leading=10,max_h=12)
 
 
 def main():

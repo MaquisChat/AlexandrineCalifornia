@@ -1,5 +1,11 @@
 # Sanborn review validation — 12 December 2026
 
+This records the initial review checkpoint, published as
+[`a2b7bc3`](https://github.com/MaquisChat/AlexandrineCalifornia/commit/a2b7bc3341a25152ab2fd3e8d83b3de179f0b84b).
+The same-day [expansion validation](validation_expansion_2026-12-12.md) records
+the current enlarged model and updated output counts. Initial counts below are
+retained as a historical execution record; linked generated files follow current main.
+
 ## Outcome and scope
 
 The first-block brief and [11 December validation](validation.md) were read

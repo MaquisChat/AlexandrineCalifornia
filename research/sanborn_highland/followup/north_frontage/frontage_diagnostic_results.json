@@ -1,0 +1,175 @@
+{
+  "schema_version": "1.0",
+  "analysis_date": "2026-12-12",
+  "analysis_purpose": "Evaluate new pending Toberman frontage correspondences against the unchanged adopted 1950 northern transform, as diagnostics only.",
+  "sheet_id": "1950_1019",
+  "transform_id": "1950_1019_mapsnap_projected",
+  "adopted_method": "mapsnap_original_projected_approximation",
+  "analysis_crs": "EPSG:32611",
+  "axis_units": "metres",
+  "reference_coordinate_crs": "EPSG:4326",
+  "pixel_frame": "Native downloaded JPEG, upper-left origin; x right, y down. Stored adopted matrix already incorporates the annotation-resource extent convention. No extra rescaling is applied here.",
+  "matrix_application": "[native_x, native_y, 1] @ adopted_affine_native_pixel_to_utm",
+  "adopted_matrix": [
+    [
+      0.05228730732863063,
+      -0.000318798193905002
+    ],
+    [
+      -0.00031387136827731865,
+      -0.05203201249992162
+    ],
+    [
+      376488.7769251621,
+      3774627.5364427683
+    ]
+  ],
+  "error_vector_convention": "Predicted adopted location minus independent County reference. Positive east and north components mean the transformed image point falls east/north of the reference.",
+  "refitted": false,
+  "existing_controls_changed": false,
+  "working_review_allowance_m": 10.0,
+  "working_review_allowance_changed": false,
+  "summary": {
+    "count": 3,
+    "radial_rmse_m": 3.4982328754010568,
+    "radial_max_m": 4.190536958945502,
+    "radial_median_m": 3.3360343117477966,
+    "mean_error_east_m": -0.27027543273288757,
+    "mean_error_north_m": -3.421232902289679,
+    "mean_error_vector_magnitude_m": 3.4318920993015514
+  },
+  "comparison_context": {
+    "previous_bank_parcel_diagnostics": {
+      "count": 3,
+      "rmse_m": 2.3490610157300895,
+      "max_m": 2.9417814441387895,
+      "median_m": 2.056973849605634
+    },
+    "previous_northern_street_checks": {
+      "count": 4,
+      "rmse_m": 7.3352729992769,
+      "max_m": 8.756786931073714,
+      "median_m": 7.168158152455129
+    },
+    "interpretation": "This new three-point diagnostic set extends the spatial comparison along Hollywood frontage. It neither replaces existing checks nor validates historical correspondence. The two diagnostic sets are reported separately rather than pooled into an apparently larger independent sample."
+  },
+  "limitations": [
+    "Three points share one County parcel dataset and two adjoining frontage components; they are correlated rather than independent surveys.",
+    "Native pixels are exact pre-existing Sanborn trace vertices. Their pairing with current parcel vertices remains a provisional wall/property correspondence.",
+    "The three points lie along one frontage; agreement here does not establish north-south scale farther from Hollywood or remove the Yucca/Franklin discrepancies.",
+    "The County reference is modern, not a surveyed January 1939 observation. Residuals do not certify historic footprint dates, widths, heights or curbs.",
+    "The unchanged 10 m working allowance is neither a guaranteed bound nor a statistical confidence interval.",
+    "No fitting, translation correction, scale correction, point rejection or selection on residual size was performed."
+  ],
+  "inputs": [
+    {
+      "path": "research/sanborn_highland/transform_validation.json",
+      "sha256": "1f06ef65a34b20afc20d5a9df07c6103f38bb56a1d08e62e059881917e2a3dcc",
+      "size_bytes": 41081
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/pending_frontage_controls.geojson",
+      "sha256": "d668eb3bd4248846a8ddcd83cf7232e109d61c7b5cfa0056c0b96d001aae9749",
+      "size_bytes": 4423
+    },
+    {
+      "path": "research/sanborn_highland/followup/north_frontage/north_frontage_county_parcels.geojson",
+      "sha256": "4a98076006e6787891095491368d457ba2f85ea379ed0aab8d6e04388c767c1c",
+      "size_bytes": 2545
+    }
+  ],
+  "diagnostics": [
+    {
+      "control_id": "NF_TOB_W",
+      "label": "West frontage corner of provisional west Toberman shell",
+      "native_pixel_xy": [
+        1780,
+        7500
+      ],
+      "native_trace_source": "n50_toberman_west",
+      "reference_ain": [
+        "5547011001",
+        "5547011016"
+      ],
+      "reference_lonlat": [
+        -118.33801761652796,
+        34.10169138192362
+      ],
+      "reference_utm_m": [
+        376580.20980841806,
+        3774239.4695484005
+      ],
+      "predicted_adopted_utm_m": [
+        376579.494296945,
+        3774236.7288882337
+      ],
+      "error_east_m": -0.7155114730703644,
+      "error_north_m": -2.7406601668335497,
+      "radial_error_m": 2.8325209298720857,
+      "role": "diagnostic_only_not_fit",
+      "historical_correspondence_status": "provisional; candidate wall/property coincidence not independently dated",
+      "trace_tolerance_px": 8
+    },
+    {
+      "control_id": "NF_TOB_M",
+      "label": "Shared frontage corner between provisional west/east Toberman shells",
+      "native_pixel_xy": [
+        2231,
+        7511
+      ],
+      "native_trace_source": "n50_toberman_west",
+      "reference_ain": [
+        "5547011016",
+        "5547011015"
+      ],
+      "reference_lonlat": [
+        -118.33777047320729,
+        34.10169297982482
+      ],
+      "reference_utm_m": [
+        376603.01037245453,
+        3774239.348215356
+      ],
+      "predicted_adopted_utm_m": [
+        376603.0724199652,
+        3774236.0127581106
+      ],
+      "error_east_m": 0.06204751064069569,
+      "error_north_m": -3.3354572453536093,
+      "radial_error_m": 3.3360343117477966,
+      "role": "diagnostic_only_not_fit",
+      "historical_correspondence_status": "provisional; candidate wall/property coincidence not independently dated",
+      "trace_tolerance_px": 8
+    },
+    {
+      "control_id": "NF_TOB_E",
+      "label": "East frontage corner at north McCadden side",
+      "native_pixel_xy": [
+        2678,
+        7527
+      ],
+      "native_trace_source": "n50_toberman_east",
+      "reference_ain": [
+        "5547011015"
+      ],
+      "reference_lonlat": [
+        -118.33751480778886,
+        34.10169465598249
+      ],
+      "reference_utm_m": [
+        376626.59718673496,
+        3774239.225324413
+      ],
+      "predicted_adopted_utm_m": [
+        376626.4398243992,
+        3774235.037743118
+      ],
+      "error_east_m": -0.15736233576899394,
+      "error_north_m": -4.187581294681877,
+      "radial_error_m": 4.190536958945502,
+      "role": "diagnostic_only_not_fit",
+      "historical_correspondence_status": "provisional; candidate wall/property coincidence not independently dated",
+      "trace_tolerance_px": 8
+    }
+  ]
+}

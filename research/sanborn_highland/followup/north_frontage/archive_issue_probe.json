@@ -1,0 +1,1 @@
+{"responseHeader":{"status":0,"QTime":36,"params":{"query":"identifier:sim_buildings* AND year:1929","qin":"identifier:sim_buildings* AND year:1929","fields":"identifier,title,date","wt":"json","rows":200,"start":0}},"response":{"numFound":0,"start":0,"docs":[]}}

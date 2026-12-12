@@ -3,15 +3,17 @@
 Research and build date: **12 December 2026**. Historical target: **January 1939**.
 This advances the 11 December synthetic prototype with traced map geometry,
 independent control checks, a dated decision register, and a separate review
-scene. It is a provisional reconstruction hypothesis, not a surveyed 1939 plan.
+scene. The subsequent expansion contains 37 source outlines/regions and ten
+building/frontage candidates. It is a provisional reconstruction hypothesis,
+not a surveyed 1939 plan.
 
 ## Open the results
 
-- [Illustrated comparison](../../examples/highland_sanborn_review/highland_sanborn_comparison.pdf): eight pages covering the four scans, chronology, control errors, dimensions, GIS and scene previews.
-- [QGIS project](../../examples/highland_sanborn_review/highland_sanborn.qgz): keep the adjacent GeoPackage and complete `rasters/` directory together. All eleven layers work offline and use relative paths.
+- [Illustrated comparison](../../examples/highland_sanborn_review/highland_sanborn_comparison.pdf): source scans, chronology, control errors, expanded geometry, dimensions, GIS and scene previews.
+- [QGIS project](../../examples/highland_sanborn_review/highland_sanborn.qgz): keep the adjacent GeoPackage and complete `rasters/` directory together. All thirteen layers work offline and use relative paths.
 - [Editable Blender review](../../examples/highland_sanborn_review/highland_sanborn_review.blend): visible candidates and a hidden later-state comparison collection.
 - [Scene patch](../../data/highland_sanborn_review.json): per-feature provenance and provisional status; bound to the original Stage 0 checksum.
-- [Validation](../../docs/validation_sanborn_2026-12-12.md): what was executed, what the errors mean, and what remains unresolved.
+- [Initial validation](../../docs/validation_sanborn_2026-12-12.md) and [expansion validation](../../docs/validation_expansion_2026-12-12.md): what was executed, what the errors mean, and what remains unresolved.
 
 The original `data/highland_stage0.json` and its Unreal copy remain unchanged.
 The user approved publication and continued expansion on 12 December 2026.
@@ -86,6 +88,13 @@ correspondence. They are neither fitting points nor validation of the entire
 frontage. The data come from the official
 [County parcel service](https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0).
 
+A subsequent [frontage follow-up](north_frontage_followup.md) adds three separate
+Toberman property-corner diagnostics. They give **3.50 m RMS / 4.19 m maximum**,
+with the image predictions south of the modern property fronts. They remain a
+separate optional GIS group, share one modern reference lineage, and are not
+pooled with the earlier bank checks. No transform, original control role or
+working allowance was changed.
+
 Some checks lie just beyond MapSnap's clipping mask on the same main map. They
 check the transformation's extension, not necessarily a point inside the
 rendered raster. The source mask is applied to every review raster. The north
@@ -120,6 +129,19 @@ the later Drake label, and keeps the theatre's deeper rear extent unresolved.
 The northeast bank tower's existence is supported by the 1937 H01 photograph;
 the exact shell, setbacks and metric height are different questions.
 
+The [expansion report](expansion_2026-12-12.md) provides pre-target support for
+the 6765–6773 office/retail frontage and two Pickwick-associated components at
+6743–6747/McCadden. The shallow frontage region includes an explicitly artificial
+rear cutoff, partly following a paste seam. The two wider southern shop ranges
+remain conditional even though representative addresses have useful dates.
+The earlier hotel label is corrected to **HOTEL GLIDDEN**; legacy `golden` IDs
+remain only as stable identifiers.
+
+The recovered 1929-attributed bank plan is unscaled shape corroboration. The
+corrected volume's own key explains `6B`, `8B`, `14B` and the printed 70′, 90′,
+183′ roof-line heights. These source-state annotations and conversions are
+retained separately from model Z. They do not establish January 1939 elevations.
+
 `footprint_dimensions.csv` reports areas and minimum-area enclosing rectangle
 dimensions calculated from the traced polygons. These are geometric diagnostics,
 not measured facade lengths. Extra decimal places preserve calculation results;
@@ -128,23 +150,27 @@ dimensions and carries the position allowance alongside them.
 
 ## What is included in the GIS and scene
 
-The GeoPackage has 15 earlier-state outlines, 20 later-state outlines, seven
-provisional January 1939 candidates, three reservation guides, 29 control records,
-58 original/adopted residual vectors, and the 29 original synthetic boxes for
-comparison. The four RGBA GeoTIFFs are rectified at 0.2 m pixel spacing. That
+The GeoPackage has 15 earlier-state outlines, 22 later-state outlines/regions, ten
+provisional January 1939 candidates, three reservation guides, 29 original control
+records, 58 original/adopted residual vectors, and the 29 original synthetic boxes.
+Two additional optional layers hold three new frontage diagnostics and three
+residual lines. The four RGBA GeoTIFFs are rectified at 0.2 m pixel spacing. That
 sampling interval is not an accuracy claim. Courtyard/envelope simplifications
 are stated in the individual trace notes; this is not a complete parcel survey.
 
-Seven building shells are visible in the review scene: First National Bank,
-two commercial groups to its east, the southeast bank, Hollywood Theatre,
-6740 commercial premises, and Christie Hotel. Two synthetic bank tower setbacks
-and eleven road/sidewalk surfaces produce **20 visible patch features**. Thirteen
-additional 1950 shells are hidden, noncolliding comparison objects and are
-excluded from OBJ export. The original ground and four development boundaries
-are retained. The original scale car is presentation geometry.
+Ten building/frontage components are visible: the initial seven plus the
+6765–6773 front region and two Pickwick-associated shells. Two bank upper segments
+and eleven road/sidewalk surfaces produce **23 visible patch features**. Thirteen
+objects remain hidden, noncolliding comparisons: eleven source-date shells and
+the two superseded synthetic bank boxes. They are excluded from OBJ export.
+The original ground and four development boundaries are retained. The scale car
+is presentation geometry. The two southern comparison shells retain their
+source light-well notches, without a new January 1939 admission.
 
-All metric heights remain stand-ins. The bank's 24/22/6 m stack is inherited from
-Stage 0; its two upper footprints are invented fractional setbacks. The 20 m
+All active metric heights remain stand-ins. The bank's 24/22/6 m stack is inherited
+from Stage 0. Its two upper segments now share the traced corner-plan region;
+that level assignment is inferred and does not imply a measured crown setback.
+The former fractional rectangles remain hidden for comparison. The 20 m
 carriageway and 5.24 m sidewalks are reversible development parameters inside
 the nominal reservation. Three abutting road slabs remove coplanar intersection
 overlap. No adjustment snaps a historical outline to an invented curb: remaining
@@ -179,7 +205,8 @@ the Unreal canonical scene; engine compilation and driving remain untested.
 **Map images:** Library of Congress, Geography and Map Division, Sanborn Maps
 Collection. The LOC [data documentation](https://data.labs.loc.gov/sanborn/README.html)
 states that its online Sanborn collection is public domain. The four retained
-scans and analytical crops are credited accordingly; they are not scene textures.
+review sheets, two edition-key images and analytical crops are credited
+accordingly; they are not scene textures.
 
 **Georeferencing annotations:** MapSnap and OpenStreetMap contributors. The
 retained annotation database carries the

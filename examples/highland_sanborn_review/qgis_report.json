@@ -8,10 +8,10 @@
   "project_relative_paths": true,
   "vector_layers": {
     "candidate_1939": {
-      "feature_count": 7,
+      "feature_count": 10,
       "valid_geometries": true,
       "crs": "EPSG:32611",
-      "input_sha256": "c5a14d64001121ff00f23c0665cdbb61b0cfca10168c031bef359bef924b6c49",
+      "input_sha256": "910f4e4003c7690f4c47e1b0757b956bc59787e09d549ae450c48fbe69410f7e",
       "input_fields": [
         {
           "name": "feature_id",
@@ -102,6 +102,54 @@
           "qvariant_type": 6,
           "subtype": 0,
           "provider_type": "Real"
+        },
+        {
+          "name": "geometry_semantics",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "geometry_role",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "parent_trace_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_refinement_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "provisional_cutoff_segments_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "boundary_note",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "evidence_ids_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_height_annotations_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
         },
         {
           "name": "notes",
@@ -226,6 +274,54 @@
           "provider_type": "Real"
         },
         {
+          "name": "geometry_semantics",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "geometry_role",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "parent_trace_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_refinement_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "provisional_cutoff_segments_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "boundary_note",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "evidence_ids_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_height_annotations_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
           "name": "notes",
           "qvariant_type": 10,
           "subtype": 0,
@@ -253,7 +349,8 @@
       "source_field_types_preserved": true,
       "attribute_values_preserved": true,
       "geometry_bytes_preserved": true,
-      "geometry_type": "Polygon"
+      "geometry_type": "Polygon",
+      "default_visibility": true
     },
     "street_reservations": {
       "feature_count": 3,
@@ -381,13 +478,14 @@
       "source_field_types_preserved": true,
       "attribute_values_preserved": true,
       "geometry_bytes_preserved": true,
-      "geometry_type": "Polygon"
+      "geometry_type": "Polygon",
+      "default_visibility": true
     },
     "footprints_1919": {
       "feature_count": 15,
       "valid_geometries": true,
       "crs": "EPSG:32611",
-      "input_sha256": "0618aff6f197251fa3d6a90deda6b3da3e60f972c3ddbcdcd03214f3f4d169b7",
+      "input_sha256": "67f13d859c50dd14b2449b4cf4baf3b97379246c30ad3d77ac9b50df666be6dc",
       "input_fields": [
         {
           "name": "feature_id",
@@ -478,6 +576,54 @@
           "qvariant_type": 6,
           "subtype": 0,
           "provider_type": "Real"
+        },
+        {
+          "name": "geometry_semantics",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "geometry_role",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "parent_trace_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_refinement_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "provisional_cutoff_segments_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "boundary_note",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "evidence_ids_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_height_annotations_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
         },
         {
           "name": "notes",
@@ -590,6 +736,54 @@
           "provider_type": "Real"
         },
         {
+          "name": "geometry_semantics",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "geometry_role",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "parent_trace_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_refinement_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "provisional_cutoff_segments_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "boundary_note",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "evidence_ids_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_height_annotations_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
           "name": "notes",
           "qvariant_type": 10,
           "subtype": 0,
@@ -605,13 +799,14 @@
       "source_field_types_preserved": true,
       "attribute_values_preserved": true,
       "geometry_bytes_preserved": true,
-      "geometry_type": "Polygon"
+      "geometry_type": "Polygon",
+      "default_visibility": false
     },
     "footprints_1950": {
-      "feature_count": 20,
+      "feature_count": 22,
       "valid_geometries": true,
       "crs": "EPSG:32611",
-      "input_sha256": "3e6fcc7ce3ed2f2e6521a02c0e6755e284ebb1f91bddf153198825f7a98bc1b1",
+      "input_sha256": "42d22615152ef727499cedcb8ee5cfa790f986f0d11fa3dbee7db2e20a1aa137",
       "input_fields": [
         {
           "name": "feature_id",
@@ -702,6 +897,54 @@
           "qvariant_type": 6,
           "subtype": 0,
           "provider_type": "Real"
+        },
+        {
+          "name": "geometry_semantics",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "geometry_role",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "parent_trace_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_refinement_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "provisional_cutoff_segments_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "boundary_note",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "evidence_ids_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_height_annotations_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
         },
         {
           "name": "notes",
@@ -814,6 +1057,54 @@
           "provider_type": "Real"
         },
         {
+          "name": "geometry_semantics",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "geometry_role",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "parent_trace_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_refinement_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "provisional_cutoff_segments_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "boundary_note",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "evidence_ids_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_height_annotations_json",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
           "name": "notes",
           "qvariant_type": 10,
           "subtype": 0,
@@ -829,7 +1120,8 @@
       "source_field_types_preserved": true,
       "attribute_values_preserved": true,
       "geometry_bytes_preserved": true,
-      "geometry_type": "Polygon"
+      "geometry_type": "Polygon",
+      "default_visibility": false
     },
     "controls": {
       "feature_count": 29,
@@ -993,7 +1285,8 @@
       "source_field_types_preserved": true,
       "attribute_values_preserved": true,
       "geometry_bytes_preserved": true,
-      "geometry_type": "Point"
+      "geometry_type": "Point",
+      "default_visibility": false
     },
     "residuals": {
       "feature_count": 58,
@@ -1181,7 +1474,8 @@
       "source_field_types_preserved": true,
       "attribute_values_preserved": true,
       "geometry_bytes_preserved": true,
-      "geometry_type": "LineString"
+      "geometry_type": "LineString",
+      "default_visibility": false
     },
     "stage0_comparison": {
       "feature_count": 29,
@@ -1261,7 +1555,940 @@
       "source_field_types_preserved": true,
       "attribute_values_preserved": true,
       "geometry_bytes_preserved": true,
-      "geometry_type": "Polygon"
+      "geometry_type": "Polygon",
+      "default_visibility": false
+    }
+  },
+  "followup_vector_layers": {
+    "frontage_diagnostics": {
+      "feature_count": 3,
+      "valid_geometries": true,
+      "crs": "EPSG:32611",
+      "input_sha256": "bcfc58bbf0850f2094bdec91894c8ea5d7b2e71a8d7b694341a2c27b7a5edc29",
+      "input_fields": [
+        {
+          "name": "id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "control_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "label",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_group",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_group_note",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_sheet",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "map_source_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_source_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "map_source_url",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_source_url",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_query_url",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_ain",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_epoch",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "target_date",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "native_pixel_x",
+          "qvariant_type": 2,
+          "subtype": 0,
+          "provider_type": "Integer"
+        },
+        {
+          "name": "native_pixel_y",
+          "qvariant_type": 2,
+          "subtype": 0,
+          "provider_type": "Integer"
+        },
+        {
+          "name": "native_trace_source",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "pixel_convention",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "trace_tolerance_px",
+          "qvariant_type": 2,
+          "subtype": 0,
+          "provider_type": "Integer"
+        },
+        {
+          "name": "role",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "correspondence_status",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "historical_caveat",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "transform_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "refitted",
+          "qvariant_type": 1,
+          "subtype": 0,
+          "provider_type": "Boolean"
+        },
+        {
+          "name": "error_east_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "error_north_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "radial_error_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "error_convention",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "position_allowance_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "allowance_kind",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "allowance_changed",
+          "qvariant_type": 1,
+          "subtype": 0,
+          "provider_type": "Boolean"
+        },
+        {
+          "name": "scope_note",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "diagnostic_input_file",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "diagnostic_input_sha256",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "geometry_role",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        }
+      ],
+      "output_fields": [
+        {
+          "name": "fid",
+          "qvariant_type": 4,
+          "subtype": 0,
+          "provider_type": "Integer64"
+        },
+        {
+          "name": "id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "control_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "label",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_group",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_group_note",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_sheet",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "map_source_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_source_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "map_source_url",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_source_url",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_query_url",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_ain",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_epoch",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "target_date",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "native_pixel_x",
+          "qvariant_type": 2,
+          "subtype": 0,
+          "provider_type": "Integer"
+        },
+        {
+          "name": "native_pixel_y",
+          "qvariant_type": 2,
+          "subtype": 0,
+          "provider_type": "Integer"
+        },
+        {
+          "name": "native_trace_source",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "pixel_convention",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "trace_tolerance_px",
+          "qvariant_type": 2,
+          "subtype": 0,
+          "provider_type": "Integer"
+        },
+        {
+          "name": "role",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "correspondence_status",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "historical_caveat",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "transform_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "refitted",
+          "qvariant_type": 1,
+          "subtype": 0,
+          "provider_type": "Boolean"
+        },
+        {
+          "name": "error_east_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "error_north_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "radial_error_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "error_convention",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "position_allowance_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "allowance_kind",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "allowance_changed",
+          "qvariant_type": 1,
+          "subtype": 0,
+          "provider_type": "Boolean"
+        },
+        {
+          "name": "scope_note",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "diagnostic_input_file",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "diagnostic_input_sha256",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "geometry_role",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        }
+      ],
+      "source_field_types_preserved": true,
+      "attribute_values_preserved": true,
+      "geometry_bytes_preserved": true,
+      "geometry_type": "Point",
+      "default_visibility": false
+    },
+    "frontage_residuals": {
+      "feature_count": 3,
+      "valid_geometries": true,
+      "crs": "EPSG:32611",
+      "input_sha256": "81f41afdd62896314f9df9384806751d5233128180c604c3b1f04004050527b9",
+      "input_fields": [
+        {
+          "name": "id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "control_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "label",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_group",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_group_note",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_sheet",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "map_source_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_source_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "map_source_url",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_source_url",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_query_url",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_ain",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_epoch",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "target_date",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "native_pixel_x",
+          "qvariant_type": 2,
+          "subtype": 0,
+          "provider_type": "Integer"
+        },
+        {
+          "name": "native_pixel_y",
+          "qvariant_type": 2,
+          "subtype": 0,
+          "provider_type": "Integer"
+        },
+        {
+          "name": "native_trace_source",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "pixel_convention",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "trace_tolerance_px",
+          "qvariant_type": 2,
+          "subtype": 0,
+          "provider_type": "Integer"
+        },
+        {
+          "name": "role",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "correspondence_status",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "historical_caveat",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "transform_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "refitted",
+          "qvariant_type": 1,
+          "subtype": 0,
+          "provider_type": "Boolean"
+        },
+        {
+          "name": "error_east_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "error_north_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "radial_error_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "error_convention",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "position_allowance_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "allowance_kind",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "allowance_changed",
+          "qvariant_type": 1,
+          "subtype": 0,
+          "provider_type": "Boolean"
+        },
+        {
+          "name": "scope_note",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "diagnostic_input_file",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "diagnostic_input_sha256",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "geometry_role",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "line_direction",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "vector_east_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "vector_north_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "vector_scale_factor",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        }
+      ],
+      "output_fields": [
+        {
+          "name": "fid",
+          "qvariant_type": 4,
+          "subtype": 0,
+          "provider_type": "Integer64"
+        },
+        {
+          "name": "id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "control_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "label",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_group",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_group_note",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "source_sheet",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "map_source_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_source_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "map_source_url",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_source_url",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_query_url",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_ain",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "reference_epoch",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "target_date",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "native_pixel_x",
+          "qvariant_type": 2,
+          "subtype": 0,
+          "provider_type": "Integer"
+        },
+        {
+          "name": "native_pixel_y",
+          "qvariant_type": 2,
+          "subtype": 0,
+          "provider_type": "Integer"
+        },
+        {
+          "name": "native_trace_source",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "pixel_convention",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "trace_tolerance_px",
+          "qvariant_type": 2,
+          "subtype": 0,
+          "provider_type": "Integer"
+        },
+        {
+          "name": "role",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "correspondence_status",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "historical_caveat",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "transform_id",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "refitted",
+          "qvariant_type": 1,
+          "subtype": 0,
+          "provider_type": "Boolean"
+        },
+        {
+          "name": "error_east_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "error_north_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "radial_error_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "error_convention",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "position_allowance_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "allowance_kind",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "allowance_changed",
+          "qvariant_type": 1,
+          "subtype": 0,
+          "provider_type": "Boolean"
+        },
+        {
+          "name": "scope_note",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "diagnostic_input_file",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "diagnostic_input_sha256",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "geometry_role",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "line_direction",
+          "qvariant_type": 10,
+          "subtype": 0,
+          "provider_type": "String"
+        },
+        {
+          "name": "vector_east_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "vector_north_m",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        },
+        {
+          "name": "vector_scale_factor",
+          "qvariant_type": 6,
+          "subtype": 0,
+          "provider_type": "Real"
+        }
+      ],
+      "source_field_types_preserved": true,
+      "attribute_values_preserved": true,
+      "geometry_bytes_preserved": true,
+      "geometry_type": "LineString",
+      "default_visibility": false
     }
   },
   "rasters": {
@@ -1298,7 +2525,7 @@
       "valid": true
     }
   },
-  "limitations": "Registration to modern controls does not prove historical stability. Candidate January 1939 continuity and metric heights remain provisional. Street reservations are not curb lines. Positional allowances are working review allowances, not confidence intervals or guaranteed bounds. Candidate-outline disagreements with nominal street-reservation guides remain visible rather than being snapped to an assumed curb.",
+  "limitations": "Registration to modern controls does not prove historical stability. Candidate January 1939 continuity and metric heights remain provisional. The 6765-6773 front region has a partly pasted-seam cutoff, not a measured rear wall; geometry_semantics and provisional_cutoff_segments_json preserve this distinction. Street reservations are not curb lines. Positional allowances are working review allowances, not confidence intervals or guaranteed bounds. Candidate-outline disagreements with nominal street-reservation guides remain visible rather than being snapped to an assumed curb. The optional Toberman parcel diagnostics are a separate provisional modern-property correspondence group, not fitting controls or independent evidence of historical wall identity.",
   "original_stage0_origin_utm_m": [
     376517.51049308735,
     3774224.055582638
@@ -1356,7 +2583,7 @@
         "valid": true,
         "resolved_under_relocation_directory": true,
         "crs": "EPSG:32611",
-        "feature_count": 7
+        "feature_count": 10
       },
       {
         "layer_id": "controls",
@@ -1377,7 +2604,21 @@
         "valid": true,
         "resolved_under_relocation_directory": true,
         "crs": "EPSG:32611",
-        "feature_count": 20
+        "feature_count": 22
+      },
+      {
+        "layer_id": "frontage_diagnostics",
+        "valid": true,
+        "resolved_under_relocation_directory": true,
+        "crs": "EPSG:32611",
+        "feature_count": 3
+      },
+      {
+        "layer_id": "frontage_residuals",
+        "valid": true,
+        "resolved_under_relocation_directory": true,
+        "crs": "EPSG:32611",
+        "feature_count": 3
       },
       {
         "layer_id": "residuals",
@@ -1401,5 +2642,7 @@
         "feature_count": 3
       }
     ]
-  }
+  },
+  "vector_layer_count": 9,
+  "project_layer_count": 13
 }

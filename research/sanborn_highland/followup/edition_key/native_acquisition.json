@@ -1,0 +1,30 @@
+[
+  {
+    "filename": "1950_p0a.info.json",
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000a/info.json",
+    "status": 200,
+    "bytes": 1425,
+    "content_type": "application/json"
+  },
+  {
+    "filename": "1950_p0a_native.jpg",
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000a/full/full/0/default.jpg",
+    "status": 200,
+    "bytes": 4369478,
+    "content_type": "image/jpeg"
+  },
+  {
+    "filename": "1950_p0b.info.json",
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/info.json",
+    "status": 200,
+    "bytes": 1425,
+    "content_type": "application/json"
+  },
+  {
+    "filename": "1950_p0b_native.jpg",
+    "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-0000b/full/full/0/default.jpg",
+    "status": 200,
+    "bytes": 4203321,
+    "content_type": "image/jpeg"
+  }
+]
