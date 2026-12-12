@@ -1,0 +1,1868 @@
+{
+  "type": "FeatureCollection",
+  "name": "residuals",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32611"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1019",
+        "control_id": "LA_INT_51472",
+        "role": "check",
+        "pixel_uncertainty": 8,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. Highland is still labeled 70 ft; 1937 symmetric widening makes its centerline a more defensible continuity hypothesis than either 1919 frontage.",
+        "original_residual_m": 2.8738704620843665,
+        "adopted_residual_m": 2.8733834122121933,
+        "pixel_x": 540,
+        "pixel_y": 4349,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 2.8738704620843665
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376515.1641408672,
+            3774405.6233803337
+          ],
+          [
+            376517.98305306234,
+            3774405.0640365495
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1019",
+        "control_id": "LA_INT_51472",
+        "role": "check",
+        "pixel_uncertainty": 8,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. Highland is still labeled 70 ft; 1937 symmetric widening makes its centerline a more defensible continuity hypothesis than either 1919 frontage.",
+        "original_residual_m": 2.8738704620843665,
+        "adopted_residual_m": 2.8733834122121933,
+        "pixel_x": 540,
+        "pixel_y": 4349,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 2.8733834122121933
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376515.1643612936,
+            3774405.621987216
+          ],
+          [
+            376517.98305306234,
+            3774405.0640365495
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1019",
+        "control_id": "LA_INT_22504",
+        "role": "check",
+        "pixel_uncertainty": 8,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. McCadden terminates at Yucca; its street axis is projected to the represented Yucca midpoint.",
+        "original_residual_m": 0.44862890229020225,
+        "adopted_residual_m": 0.4482586217780187,
+        "pixel_x": 2819,
+        "pixel_y": 4345,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 0.44862890229020225
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376635.34398091777,
+            3774404.7056559506
+          ],
+          [
+            376635.7071024915,
+            3774404.4421970076
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1019",
+        "control_id": "LA_INT_22504",
+        "role": "check",
+        "pixel_uncertainty": 8,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. McCadden terminates at Yucca; its street axis is projected to the represented Yucca midpoint.",
+        "original_residual_m": 0.44862890229020225,
+        "adopted_residual_m": 0.4482586217780187,
+        "pixel_x": 2819,
+        "pixel_y": 4345,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 0.4482586217780187
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376635.34399807564,
+            3774404.7050486295
+          ],
+          [
+            376635.7071024915,
+            3774404.4421970076
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1019",
+        "control_id": "LA_INT_22260",
+        "role": "check",
+        "pixel_uncertainty": 8,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. Right-hand continuation of Yucca is not shown; use left-arm frontage midpoints.",
+        "original_residual_m": 1.9588932420660936,
+        "adopted_residual_m": 1.9587381777883002,
+        "pixel_x": 5107,
+        "pixel_y": 4341,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 1.9588932420660936
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376755.99837453995,
+            3774403.7850144254
+          ],
+          [
+            376754.0395287166,
+            3774403.771384528
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1019",
+        "control_id": "LA_INT_22260",
+        "role": "check",
+        "pixel_uncertainty": 8,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. Right-hand continuation of Yucca is not shown; use left-arm frontage midpoints.",
+        "original_residual_m": 1.9588932420660936,
+        "adopted_residual_m": 1.9587381777883002,
+        "pixel_x": 5107,
+        "pixel_y": 4341,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 1.9587381777883002
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376755.9982284657,
+            3774403.7836540863
+          ],
+          [
+            376754.0395287166,
+            3774403.771384528
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1019",
+        "control_id": "LA_INT_22254",
+        "role": "check",
+        "pixel_uncertainty": 8,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Historical Franklin Pl is named Franklin Ave in the current City centerline data at this node. Match the lower east-west street, not the separate Franklin Ave at the top of sheet. Its 40 ft printed width is approximately consistent with the local drawn gap.",
+        "original_residual_m": 1.973214268849653,
+        "adopted_residual_m": 1.97468732832958,
+        "pixel_x": 5100,
+        "pixel_y": 2344,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 1.973214268849653
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376756.6207842979,
+            3774509.3337302455
+          ],
+          [
+            376755.005322817,
+            3774510.466805157
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1019",
+        "control_id": "LA_INT_22254",
+        "role": "check",
+        "pixel_uncertainty": 8,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Historical Franklin Pl is named Franklin Ave in the current City centerline data at this node. Match the lower east-west street, not the separate Franklin Ave at the top of sheet. Its 40 ft printed width is approximately consistent with the local drawn gap.",
+        "original_residual_m": 1.973214268849653,
+        "adopted_residual_m": 1.97468732832958,
+        "pixel_x": 5100,
+        "pixel_y": 2344,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 1.97468732832958
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376756.62195521,
+            3774509.3328343676
+          ],
+          [
+            376755.005322817,
+            3774510.466805157
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22506",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 25,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 3.8116329029400666,
+        "adopted_residual_m": 0.37908327533654596,
+        "pixel_x": 529,
+        "pixel_y": 505,
+        "fit_role": "fit",
+        "placement": "original",
+        "residual_m": 3.8116329029400666
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376512.91120150796,
+            3774223.0166048165
+          ],
+          [
+            376516.3900529909,
+            3774224.5742112324
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22506",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 25,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 3.8116329029400666,
+        "adopted_residual_m": 0.37908327533654596,
+        "pixel_x": 529,
+        "pixel_y": 505,
+        "fit_role": "fit",
+        "placement": "adopted",
+        "residual_m": 0.37908327533654596
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376516.621614001,
+            3774224.2740718843
+          ],
+          [
+            376516.3900529909,
+            3774224.5742112324
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22503",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 1.2165167974016937,
+        "adopted_residual_m": 0.3730573626968279,
+        "pixel_x": 5115,
+        "pixel_y": 498,
+        "fit_role": "fit",
+        "placement": "original",
+        "residual_m": 1.2165167974016937
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376753.47678734624,
+            3774222.787662958
+          ],
+          [
+            376752.3860761039,
+            3774223.326422741
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22503",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 1.2165167974016937,
+        "adopted_residual_m": 0.3730573626968279,
+        "pixel_x": 5115,
+        "pixel_y": 498,
+        "fit_role": "fit",
+        "placement": "adopted",
+        "residual_m": 0.3730573626968279
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376752.1581959931,
+            3774223.621791072
+          ],
+          [
+            376752.3860761039,
+            3774223.326422741
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22524",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 25,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 3.2929836895070355,
+        "adopted_residual_m": 0.3775492857098968,
+        "pixel_x": 533,
+        "pixel_y": 4391,
+        "fit_role": "fit",
+        "placement": "original",
+        "residual_m": 3.2929836895070355
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376512.6011486623,
+            3774018.732234671
+          ],
+          [
+            376515.4629843161,
+            3774020.361233833
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22524",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 25,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 3.2929836895070355,
+        "adopted_residual_m": 0.3775492857098968,
+        "pixel_x": 533,
+        "pixel_y": 4391,
+        "fit_role": "fit",
+        "placement": "adopted",
+        "residual_m": 0.3775492857098968
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376515.23236032954,
+            3774020.6601586393
+          ],
+          [
+            376515.4629843161,
+            3774020.361233833
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22528",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 3.2229890181390575,
+        "adopted_residual_m": 0.3715233805057433,
+        "pixel_x": 5138,
+        "pixel_y": 4447,
+        "fit_role": "fit",
+        "placement": "original",
+        "residual_m": 3.2229890181390575
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376754.1602960686,
+            3774015.1891462156
+          ],
+          [
+            376751.4919725714,
+            3774016.9968264764
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22528",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 3.2229890181390575,
+        "adopted_residual_m": 0.3715233805057433,
+        "pixel_x": 5138,
+        "pixel_y": 4447,
+        "fit_role": "fit",
+        "placement": "adopted",
+        "residual_m": 0.3715233805057433
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376751.71891565755,
+            3774016.7026726766
+          ],
+          [
+            376751.4919725714,
+            3774016.9968264764
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22508",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 0.8269542458108691,
+        "adopted_residual_m": 0.6992125870096405,
+        "pixel_x": 3611,
+        "pixel_y": 498,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 0.8269542458108691
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376674.5825182157,
+            3774222.9827498323
+          ],
+          [
+            376674.24898370926,
+            3774223.739458533
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22508",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 0.8269542458108691,
+        "adopted_residual_m": 0.6992125870096405,
+        "pixel_x": 3611,
+        "pixel_y": 498,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 0.6992125870096405
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376674.91382203763,
+            3774223.955995456
+          ],
+          [
+            376674.24898370926,
+            3774223.739458533
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22588",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 5.377356053551308,
+        "adopted_residual_m": 2.5012015575908633,
+        "pixel_x": 525,
+        "pixel_y": 2670,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 5.377356053551308
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376512.4117121848,
+            3774109.2053869097
+          ],
+          [
+            376515.8829581374,
+            3774113.3122603754
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22588",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 5.377356053551308,
+        "adopted_residual_m": 2.5012015575908633,
+        "pixel_x": 525,
+        "pixel_y": 2670,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 2.5012015575908633
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376515.52772967704,
+            3774110.8364126473
+          ],
+          [
+            376515.8829581374,
+            3774113.3122603754
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22509",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 3.1689468829131036,
+        "adopted_residual_m": 1.7954837060471631,
+        "pixel_x": 3609,
+        "pixel_y": 2686,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 3.1689468829131036
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376674.18683837494,
+            3774107.9622524916
+          ],
+          [
+            376673.7473667411,
+            3774111.100578324
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22509",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 3.1689468829131036,
+        "adopted_residual_m": 1.7954837060471631,
+        "pixel_x": 3609,
+        "pixel_y": 2686,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 1.7954837060471631
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376673.91321782744,
+            3774109.312770964
+          ],
+          [
+            376673.7473667411,
+            3774111.100578324
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22525",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 1.2401974023970876,
+        "adopted_residual_m": 0.5780378000333912,
+        "pixel_x": 3608,
+        "pixel_y": 4416,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 1.2401974023970876
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376673.90451470856,
+            3774017.017197894
+          ],
+          [
+            376673.33376191685,
+            3774018.1182568604
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22525",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 1.2401974023970876,
+        "adopted_residual_m": 0.5780378000333912,
+        "pixel_x": 3608,
+        "pixel_y": 4416,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 0.5780378000333912
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376673.15192154533,
+            3774018.6669478277
+          ],
+          [
+            376673.33376191685,
+            3774018.1182568604
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22526",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 1.4080926670163365,
+        "adopted_residual_m": 0.4300246015700718,
+        "pixel_x": 2518,
+        "pixel_y": 4409,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 1.4080926670163365
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376616.7268199004,
+            3774017.5269399574
+          ],
+          [
+            376616.9318042158,
+            3774018.920032341
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1919_1048",
+        "control_id": "LA_INT_22526",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 1.4080926670163365,
+        "adopted_residual_m": 0.4300246015700718,
+        "pixel_x": 2518,
+        "pixel_y": 4409,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 0.4300246015700718
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376617.17316672154,
+            3774019.2759330277
+          ],
+          [
+            376616.9318042158,
+            3774018.920032341
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1019",
+        "control_id": "LA_INT_51472",
+        "role": "check",
+        "pixel_uncertainty": 14,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. The east corners are chamfered; extend the straight frontages across the chamfers. Highland patch edges and post-widening representation add uncertainty. Do not identify either chamfer endpoint as the street-axis intersection.",
+        "original_residual_m": 5.801455135638781,
+        "adopted_residual_m": 5.802731377722449,
+        "pixel_x": 627,
+        "pixel_y": 4375,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 5.801455135638781
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376520.18765031826,
+            3774399.697787149
+          ],
+          [
+            376517.98305306234,
+            3774405.0640365495
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1019",
+        "control_id": "LA_INT_51472",
+        "role": "check",
+        "pixel_uncertainty": 14,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. The east corners are chamfered; extend the straight frontages across the chamfers. Highland patch edges and post-widening representation add uncertainty. Do not identify either chamfer endpoint as the street-axis intersection.",
+        "original_residual_m": 5.801455135638781,
+        "adopted_residual_m": 5.802731377722449,
+        "pixel_x": 627,
+        "pixel_y": 4375,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 5.802731377722449
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376520.18787962093,
+            3774399.6965016136
+          ],
+          [
+            376517.98305306234,
+            3774405.0640365495
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1019",
+        "control_id": "LA_INT_22504",
+        "role": "check",
+        "pixel_uncertainty": 8,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. McCadden is a T-junction; continue its frontage midpoint north to the represented Yucca midpoint.",
+        "original_residual_m": 6.141185907868044,
+        "adopted_residual_m": 6.141774086854688,
+        "pixel_x": 2844,
+        "pixel_y": 4388,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 6.141185907868044
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376636.1047432147,
+            3774398.3138982053
+          ],
+          [
+            376635.7071024915,
+            3774404.4421970076
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1019",
+        "control_id": "LA_INT_22504",
+        "role": "check",
+        "pixel_uncertainty": 8,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. McCadden is a T-junction; continue its frontage midpoint north to the represented Yucca midpoint.",
+        "original_residual_m": 6.141185907868044,
+        "adopted_residual_m": 6.141774086854688,
+        "pixel_x": 2844,
+        "pixel_y": 4388,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 6.141774086854688
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376636.10475964076,
+            3774398.3133098553
+          ],
+          [
+            376635.7071024915,
+            3774404.4421970076
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1019",
+        "control_id": "LA_INT_22260",
+        "role": "check",
+        "pixel_uncertainty": 12,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. Patch distortion and upper-left corner chamfer require extending adjoining straight frontages. Midpoint averages upper/lower street axes.",
+        "original_residual_m": 8.193398540477485,
+        "adopted_residual_m": 8.19454221805557,
+        "pixel_x": 5173,
+        "pixel_y": 4408,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 8.193398540477485
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376757.8758050235,
+            3774396.531580405
+          ],
+          [
+            376754.0395287166,
+            3774403.771384528
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1019",
+        "control_id": "LA_INT_22260",
+        "role": "check",
+        "pixel_uncertainty": 12,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. Patch distortion and upper-left corner chamfer require extending adjoining straight frontages. Midpoint averages upper/lower street axes.",
+        "original_residual_m": 8.193398540477485,
+        "adopted_residual_m": 8.19454221805557,
+        "pixel_x": 5173,
+        "pixel_y": 4408,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 8.19454221805557
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376757.87562098174,
+            3774396.5301886117
+          ],
+          [
+            376754.0395287166,
+            3774403.771384528
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1019",
+        "control_id": "LA_INT_22254",
+        "role": "check",
+        "pixel_uncertainty": 10,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Historical Franklin Pl corresponds to the modern City Franklin Ave node. Its 40 ft printed width is approximately consistent with the displayed gap; exclude the dashed water pipes from the midpoint calculation.",
+        "original_residual_m": 8.75543329030646,
+        "adopted_residual_m": 8.756786931073714,
+        "pixel_x": 5174,
+        "pixel_y": 2372,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 8.75543329030646
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376758.56576659624,
+            3774502.468001984
+          ],
+          [
+            376755.005322817,
+            3774510.466805157
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1019",
+        "control_id": "LA_INT_22254",
+        "role": "check",
+        "pixel_uncertainty": 10,
+        "method": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+        "source_id": "LA_CITY",
+        "historical_caveat": "Historical Franklin Pl corresponds to the modern City Franklin Ave node. Its 40 ft printed width is approximately consistent with the displayed gap; exclude the dashed water pipes from the midpoint calculation.",
+        "original_residual_m": 8.75543329030646,
+        "adopted_residual_m": 8.756786931073714,
+        "pixel_x": 5174,
+        "pixel_y": 2372,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 8.756786931073714
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376758.5669503949,
+            3774502.4670472634
+          ],
+          [
+            376755.005322817,
+            3774510.466805157
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1019",
+        "control_id": "LA_PARCEL_5547011002_V0",
+        "role": "diagnostic_only_not_fit",
+        "pixel_uncertainty": 8,
+        "method": "Modern County parcel vertex; not a surveyed historic building corner",
+        "source_id": "LA_PARCEL",
+        "historical_caveat": "Visible meeting of the bank south frontage and east property/party-wall line. Correspondence with current parcel SE is provisional, but no chamfer ambiguity occurs here.",
+        "original_residual_m": 1.9166232463704636,
+        "adopted_residual_m": 1.9154747411093462,
+        "pixel_x": 1276,
+        "pixel_y": 7483,
+        "fit_role": "diagnostic_only_not_fit",
+        "placement": "original",
+        "residual_m": 1.9166232463704636
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376553.14532534196,
+            3774237.7733596135
+          ],
+          [
+            376553.6975040514,
+            3774239.6087187994
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1019",
+        "control_id": "LA_PARCEL_5547011002_V0",
+        "role": "diagnostic_only_not_fit",
+        "pixel_uncertainty": 8,
+        "method": "Modern County parcel vertex; not a surveyed historic building corner",
+        "source_id": "LA_PARCEL",
+        "historical_caveat": "Visible meeting of the bank south frontage and east property/party-wall line. Correspondence with current parcel SE is provisional, but no chamfer ambiguity occurs here.",
+        "original_residual_m": 1.9166232463704636,
+        "adopted_residual_m": 1.9154747411093462,
+        "pixel_x": 1276,
+        "pixel_y": 7483,
+        "fit_role": "diagnostic_only_not_fit",
+        "placement": "adopted",
+        "residual_m": 1.9154747411093462
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376553.14682986465,
+            3774237.774106736
+          ],
+          [
+            376553.6975040514,
+            3774239.6087187994
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1019",
+        "control_id": "LA_PARCEL_5547011002_V6",
+        "role": "diagnostic_only_not_fit",
+        "pixel_uncertainty": 12,
+        "method": "Modern County parcel vertex; not a surveyed historic building corner",
+        "source_id": "LA_PARCEL",
+        "historical_caveat": "Virtual intersection of extrapolated straight west frontage (x about842 near7400) and south frontage (from927,7478 through1276,7483). This is NOT the actual chamfer vertex; the built chamfer begins about842,7408 and meets the frontage near927,7478.",
+        "original_residual_m": 2.058684220660516,
+        "adopted_residual_m": 2.056973849605634,
+        "pixel_x": 840,
+        "pixel_y": 7477,
+        "fit_role": "diagnostic_only_not_fit",
+        "placement": "original",
+        "residual_m": 2.058684220660516
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376530.34951024875,
+            3774238.2247646335
+          ],
+          [
+            376531.75632286235,
+            3774239.7277812636
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1019",
+        "control_id": "LA_PARCEL_5547011002_V6",
+        "role": "diagnostic_only_not_fit",
+        "pixel_uncertainty": 12,
+        "method": "Modern County parcel vertex; not a surveyed historic building corner",
+        "source_id": "LA_PARCEL",
+        "historical_caveat": "Virtual intersection of extrapolated straight west frontage (x about842 near7400) and south frontage (from927,7478 through1276,7483). This is NOT the actual chamfer vertex; the built chamfer begins about842,7408 and meets the frontage near927,7478.",
+        "original_residual_m": 2.058684220660516,
+        "adopted_residual_m": 2.056973849605634,
+        "pixel_x": 840,
+        "pixel_y": 7477,
+        "fit_role": "diagnostic_only_not_fit",
+        "placement": "adopted",
+        "residual_m": 2.056973849605634
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376530.35144709755,
+            3774238.2252948233
+          ],
+          [
+            376531.75632286235,
+            3774239.7277812636
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1019",
+        "control_id": "LA_PARCEL_5547011002_V5",
+        "role": "diagnostic_only_not_fit",
+        "pixel_uncertainty": 15,
+        "method": "Modern County parcel vertex; not a surveyed historic building corner",
+        "source_id": "LA_PARCEL",
+        "historical_caveat": "Visible rear-left corner of yellow bank footprint. Matching it to the modern parcel main rear-NW corner is a provisional correspondence requiring historical parcel confirmation; use as a diagnostic only.",
+        "original_residual_m": 2.9420964434960126,
+        "adopted_residual_m": 2.9417814441387895,
+        "pixel_x": 856,
+        "pixel_y": 6822,
+        "fit_role": "diagnostic_only_not_fit",
+        "placement": "original",
+        "residual_m": 2.9420964434960126
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376531.3920642637,
+            3774272.3012075485
+          ],
+          [
+            376532.06768080185,
+            3774275.164679877
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1019",
+        "control_id": "LA_PARCEL_5547011002_V5",
+        "role": "diagnostic_only_not_fit",
+        "pixel_uncertainty": 15,
+        "method": "Modern County parcel vertex; not a surveyed historic building corner",
+        "source_id": "LA_PARCEL",
+        "historical_caveat": "Visible rear-left corner of yellow bank footprint. Matching it to the modern parcel main rear-NW corner is a provisional correspondence requiring historical parcel confirmation; use as a diagnostic only.",
+        "original_residual_m": 2.9420964434960126,
+        "adopted_residual_m": 2.9417814441387895,
+        "pixel_x": 856,
+        "pixel_y": 6822,
+        "fit_role": "diagnostic_only_not_fit",
+        "placement": "adopted",
+        "residual_m": 2.9417814441387895
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376531.39362976106,
+            3774272.3011622396
+          ],
+          [
+            376532.06768080185,
+            3774275.164679877
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22506",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 25,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 1.477404860872704,
+        "adopted_residual_m": 0.6547296356570053,
+        "pixel_x": 566,
+        "pixel_y": 515,
+        "fit_role": "fit",
+        "placement": "original",
+        "residual_m": 1.477404860872704
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376515.40176166536,
+            3774223.4760284703
+          ],
+          [
+            376516.3900529909,
+            3774224.5742112324
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22506",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 25,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 1.477404860872704,
+        "adopted_residual_m": 0.6547296356570053,
+        "pixel_x": 566,
+        "pixel_y": 515,
+        "fit_role": "fit",
+        "placement": "adopted",
+        "residual_m": 0.6547296356570053
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376516.9550935739,
+            3774224.2434544708
+          ],
+          [
+            376516.3900529909,
+            3774224.5742112324
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22503",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 0.9298279576493269,
+        "adopted_residual_m": 0.6440242251884907,
+        "pixel_x": 5090,
+        "pixel_y": 490,
+        "fit_role": "fit",
+        "placement": "original",
+        "residual_m": 0.9298279576493269
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376753.30910394515,
+            3774223.4386708373
+          ],
+          [
+            376752.3860761039,
+            3774223.326422741
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22503",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 0.9298279576493269,
+        "adopted_residual_m": 0.6440242251884907,
+        "pixel_x": 5090,
+        "pixel_y": 490,
+        "fit_role": "fit",
+        "placement": "adopted",
+        "residual_m": 0.6440242251884907
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376751.83027443825,
+            3774223.6517713405
+          ],
+          [
+            376752.3860761039,
+            3774223.326422741
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22524",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 25,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 2.739609886751025,
+        "adopted_residual_m": 0.6484887477951055,
+        "pixel_x": 550,
+        "pixel_y": 4402,
+        "fit_role": "fit",
+        "placement": "original",
+        "residual_m": 2.739609886751025
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376513.38329487713,
+            3774018.5778790815
+          ],
+          [
+            376515.4629843161,
+            3774020.361233833
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22524",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 25,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 2.739609886751025,
+        "adopted_residual_m": 0.6484887477951055,
+        "pixel_x": 550,
+        "pixel_y": 4402,
+        "fit_role": "fit",
+        "placement": "adopted",
+        "residual_m": 0.6484887477951055
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376514.9033296987,
+            3774020.688837809
+          ],
+          [
+            376515.4629843161,
+            3774020.361233833
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22528",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 2.8277183461684006,
+        "adopted_residual_m": 0.6377833407229151,
+        "pixel_x": 5118,
+        "pixel_y": 4442,
+        "fit_role": "fit",
+        "placement": "original",
+        "residual_m": 2.8277183461684006
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376753.5900542841,
+            3774015.1010300284
+          ],
+          [
+            376751.4919725714,
+            3774016.9968264764
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22528",
+        "role": "fit",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 2.8277183461684006,
+        "adopted_residual_m": 0.6377833407229151,
+        "pixel_x": 5118,
+        "pixel_y": 4442,
+        "fit_role": "fit",
+        "placement": "adopted",
+        "residual_m": 0.6377833407229151
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376752.0423882707,
+            3774016.6746306545
+          ],
+          [
+            376751.4919725714,
+            3774016.9968264764
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22508",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 0.3217689630086904,
+        "adopted_residual_m": 0.5736630888374298,
+        "pixel_x": 3592,
+        "pixel_y": 490,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 0.3217689630086904
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376674.5350619389,
+            3774223.886749103
+          ],
+          [
+            376674.24898370926,
+            3774223.739458533
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22508",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 0.3217689630086904,
+        "adopted_residual_m": 0.5736630888374298,
+        "pixel_x": 3592,
+        "pixel_y": 490,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 0.5736630888374298
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376674.06032396766,
+            3774224.2812120207
+          ],
+          [
+            376674.24898370926,
+            3774223.739458533
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22588",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 4.355135245874005,
+        "adopted_residual_m": 2.388294533558847,
+        "pixel_x": 549,
+        "pixel_y": 2678,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 4.355135245874005
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376513.8527647616,
+            3774109.4592722016
+          ],
+          [
+            376515.8829581374,
+            3774113.3122603754
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22588",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 4.355135245874005,
+        "adopted_residual_m": 2.388294533558847,
+        "pixel_x": 549,
+        "pixel_y": 2678,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 2.388294533558847
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376515.3930125016,
+            3774110.9747608453
+          ],
+          [
+            376515.8829581374,
+            3774113.3122603754
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22509",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 2.5527759473900873,
+        "adopted_residual_m": 1.4999996810702454,
+        "pixel_x": 3589,
+        "pixel_y": 2678,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 2.5527759473900873
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376673.7166570222,
+            3774108.547987101
+          ],
+          [
+            376673.7473667411,
+            3774111.100578324
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22509",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 2.5527759473900873,
+        "adopted_residual_m": 1.4999996810702454,
+        "pixel_x": 3589,
+        "pixel_y": 2678,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 1.4999996810702454
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376673.21721105353,
+            3774109.697391241
+          ],
+          [
+            376673.7473667411,
+            3774111.100578324
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22525",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 1.2037236711543273,
+        "adopted_residual_m": 0.6591870998975233,
+        "pixel_x": 3595,
+        "pixel_y": 4416,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 1.2037236711543273
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376673.5074383312,
+            3774016.9271283285
+          ],
+          [
+            376673.33376191685,
+            3774018.1182568604
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22525",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 1.2037236711543273,
+        "adopted_residual_m": 0.6591870998975233,
+        "pixel_x": 3595,
+        "pixel_y": 4416,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 0.6591870998975233
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376672.9827093916,
+            3774018.6761903306
+          ],
+          [
+            376673.33376191685,
+            3774018.1182568604
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22526",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 1.7242615708364026,
+        "adopted_residual_m": 0.28684620105923325,
+        "pixel_x": 2520,
+        "pixel_y": 4417,
+        "fit_role": "check",
+        "placement": "original",
+        "residual_m": 1.7242615708364026
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376616.9757788728,
+            3774017.1963316146
+          ],
+          [
+            376616.9318042158,
+            3774018.920032341
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "sheet_id": "1950_1048",
+        "control_id": "LA_INT_22526",
+        "role": "check",
+        "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+        "pixel_uncertainty": 12,
+        "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted.",
+        "source_id": "LA_CITY",
+        "original_residual_m": 1.7242615708364026,
+        "adopted_residual_m": 0.28684620105923325,
+        "pixel_x": 2520,
+        "pixel_y": 4417,
+        "fit_role": "check",
+        "placement": "adopted",
+        "residual_m": 0.28684620105923325
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            376617.1728513434,
+            3774019.075521972
+          ],
+          [
+            376616.9318042158,
+            3774018.920032341
+          ]
+        ]
+      }
+    }
+  ]
+}

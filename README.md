@@ -3,9 +3,19 @@
 A historical Hollywood driving project. The working setting is circa January
 1939, with a proposed route along Hollywood Boulevard from Highland toward Vine.
 
-**Current stage: original geometry prototype and research foundation.** The
-Blender and QGIS generators have been run and checked. The Unreal starter is
-source code that still requires native compilation and gameplay testing.
+**Current stage: synthetic scene foundation plus a separate Sanborn
+geometry review.** The 12 December review compares sheets 1019 and 1048 from
+1919 and the corrected 1950 volume, with independent control checks and explicit
+January 1939 attribution limits. The Unreal starter still requires native
+compilation and gameplay testing.
+
+**New review:** [illustrated comparison](examples/highland_sanborn_review/highland_sanborn_comparison.pdf)
+· [GIS and source guide](research/sanborn_highland/README.md)
+· [validation](docs/validation_sanborn_2026-12-12.md)
+· [review scene contract](docs/sanborn_scene_patch.md).
+The canonical Stage 0 remains unchanged. Publication and continued source-led
+expansion were authorized on 12 December; see the
+[progress and expansion plan](docs/autonomous_expansion_plan.md).
 
 ![Highland Stage 0 overview: synthetic, unmeasured geometry](docs/images/highland_overview.png)
 
@@ -22,6 +32,7 @@ model of the First National Bank's architectural design.
 | [Task backlog](docs/task_backlog.csv) | 32 tasks with dependencies, owners, completion criteria and progress |
 | [First-block brief](docs/first_block_brief.md) | Scope and assumptions for the Highland test |
 | [Validation results](docs/validation.md) | What has actually run, and what remains unverified |
+| [Sanborn review validation](docs/validation_sanborn_2026-12-12.md) | Independent map checks, dated geometry and provisional scene results |
 | [Research register](research/README.md) | Sources, inspection notes and historical limitations |
 | [Unreal instructions](unreal/README.md) | Compile, create the map, drive and package on a machine with Unreal |
 | [Original specification](brainstorm.md) | Project rationale and platform discussion |
@@ -106,15 +117,20 @@ controller compatibility, collision quality or frame rate.
 
 ## Research progress
 
-The active catalog preserves 31 source IDs. H01 and H03 have now been visually
+The active catalog preserves the original 31 source IDs and adds nine Sanborn,
+control and widening references. H01 and H03 have been visually
 inspected. This corrected an earlier interpretation: **H03 is a theatre-sign
 close-up, not a matching whole-street nighttime view of H01.** The evidence notes
 separate what the photographs show from claims in catalog descriptions.
 
-Map reproductions establish sheet **1048** as the south frontage and point to
-**1019** for the north frontage. Their dates/revisions need reconciliation before
-dimensions can replace the invented prototype values. No historical map has yet
-been georeferenced and no exact 1939 curb geometry has been established.
+Native sheets **1048** (south frontage) and **1019** (north frontage) have now
+been traced and georeferenced for the 1919 and corrected-through-1950 states.
+The [Sanborn review](research/sanborn_highland/README.md) includes 35 source-state
+outlines and seven provisional January 1939 building candidates. Southern
+placements agree with withheld City controls at 1.3–1.4 m RMS; revised northern
+1019 has approximately 7.3 m RMS off-frontage discrepancy and remains explicitly
+provisional. Highland's nominal 100-foot reservation is supported before the
+target date, but exact curbs, metric heights and many plan details remain open.
 
 ## Source and output organization
 
@@ -126,10 +142,12 @@ research/                     Source catalog and inspection findings
 unreal/                       Native engine source and editor setup
 docs/                         Plan details, validation and original previews
 examples/highland_stage0/      Small generated reference snapshots
+examples/highland_sanborn_review/  Offline GIS, provisional scene and comparison report
 build/                        Local regenerated outputs, ignored by Git
 ```
 
-Original archived photographs and report scans are excluded from version control.
-Their access/reuse status is tracked in the research records. The generated
-prototype uses original geometry and materials; future production assets still
-require their own source and rights checks.
+Original archived photographs and third-party report scans are excluded from
+the review package. Four public-domain LOC Sanborn scans are retained as
+reproducible GIS inputs, with MapSnap/OpenStreetMap annotation attribution and
+source records. The generated scene uses simple geometry and materials, without
+archive imagery as textures. Source terms are recorded in the research guide.

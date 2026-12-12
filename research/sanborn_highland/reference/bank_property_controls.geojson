@@ -1,0 +1,295 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "OBJECTID": 1328083,
+        "AIN": "5547011002",
+        "SitusAddress": "6777 HOLLYWOOD BLVD",
+        "YearBuilt1": "1928",
+        "Assr_Map": "5547-011",
+        "SpatialChangeDate": null,
+        "control_id": "LA_PARCEL_5547011002_V0",
+        "corner": "front_SE_property_corner",
+        "reference_epoch": "modern service retrieved 2026-12-12",
+        "reference_kind": "property corner, NOT surveyed building corner",
+        "historical_status": "provisional; require historical lot-wall coincidence",
+        "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326",
+        "role": "diagnostic_only_not_fit",
+        "independence": "Separate County parcel dataset; no MapSnap or City centerline coordinates used",
+        "warning": "Historical wall/property line correspondence provisional; do not treat as certified footprint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33830499240051,
+          34.10168950600936
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "OBJECTID": 1328083,
+        "AIN": "5547011002",
+        "SitusAddress": "6777 HOLLYWOOD BLVD",
+        "YearBuilt1": "1928",
+        "Assr_Map": "5547-011",
+        "SpatialChangeDate": null,
+        "control_id": "LA_PARCEL_5547011002_V1",
+        "corner": "rear_NE_property_corner",
+        "reference_epoch": "modern service retrieved 2026-12-12",
+        "reference_kind": "property corner, NOT surveyed building corner",
+        "historical_status": "provisional; require historical lot-wall coincidence",
+        "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326",
+        "role": "diagnostic_only_not_fit",
+        "independence": "Separate County parcel dataset; no MapSnap or City centerline coordinates used",
+        "warning": "Rear parcel shape need not coincide with 1950 building; visual verification required"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33830703739176,
+          34.10209698369699
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "OBJECTID": 1328083,
+        "AIN": "5547011002",
+        "SitusAddress": "6777 HOLLYWOOD BLVD",
+        "YearBuilt1": "1928",
+        "Assr_Map": "5547-011",
+        "SpatialChangeDate": null,
+        "control_id": "LA_PARCEL_5547011002_V2",
+        "corner": "rear_notch_NW",
+        "reference_epoch": "modern service retrieved 2026-12-12",
+        "reference_kind": "property corner, NOT surveyed building corner",
+        "historical_status": "provisional; require historical lot-wall coincidence",
+        "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326",
+        "role": "diagnostic_only_not_fit",
+        "independence": "Separate County parcel dataset; no MapSnap or City centerline coordinates used",
+        "warning": "Rear parcel shape need not coincide with 1950 building; visual verification required"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33835992143464,
+          34.102096643271146
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "OBJECTID": 1328083,
+        "AIN": "5547011002",
+        "SitusAddress": "6777 HOLLYWOOD BLVD",
+        "YearBuilt1": "1928",
+        "Assr_Map": "5547-011",
+        "SpatialChangeDate": null,
+        "control_id": "LA_PARCEL_5547011002_V3",
+        "corner": "notch_SW",
+        "reference_epoch": "modern service retrieved 2026-12-12",
+        "reference_kind": "property corner, NOT surveyed building corner",
+        "historical_status": "provisional; require historical lot-wall coincidence",
+        "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326",
+        "role": "diagnostic_only_not_fit",
+        "independence": "Separate County parcel dataset; no MapSnap or City centerline coordinates used",
+        "warning": "Rear parcel shape need not coincide with 1950 building; visual verification required"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33835949955504,
+          34.102008712229726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "OBJECTID": 1328083,
+        "AIN": "5547011002",
+        "SitusAddress": "6777 HOLLYWOOD BLVD",
+        "YearBuilt1": "1928",
+        "Assr_Map": "5547-011",
+        "SpatialChangeDate": null,
+        "control_id": "LA_PARCEL_5547011002_V5",
+        "corner": "rear_NW_main_property_corner",
+        "reference_epoch": "modern service retrieved 2026-12-12",
+        "reference_kind": "property corner, NOT surveyed building corner",
+        "historical_status": "provisional; require historical lot-wall coincidence",
+        "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326",
+        "role": "diagnostic_only_not_fit",
+        "independence": "Separate County parcel dataset; no MapSnap or City centerline coordinates used",
+        "warning": "Rear parcel shape need not coincide with 1950 building; visual verification required"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3385444779495,
+          34.102007534620775
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "OBJECTID": 1328083,
+        "AIN": "5547011002",
+        "SitusAddress": "6777 HOLLYWOOD BLVD",
+        "YearBuilt1": "1928",
+        "Assr_Map": "5547-011",
+        "SpatialChangeDate": null,
+        "control_id": "LA_PARCEL_5547011002_V6",
+        "corner": "front_SW_virtual_property_corner",
+        "reference_epoch": "modern service retrieved 2026-12-12",
+        "reference_kind": "property corner, NOT surveyed building corner",
+        "historical_status": "provisional; require historical lot-wall coincidence",
+        "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326",
+        "role": "diagnostic_only_not_fit",
+        "independence": "Separate County parcel dataset; no MapSnap or City centerline coordinates used",
+        "warning": "1950 building SW is chamfered: only extrapolated street-frontage intersection can match this property corner; reject actual chamfer vertex match"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33854282084107,
+          34.101687988070545
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "OBJECTID": 1328091,
+        "AIN": "5547012001",
+        "SitusAddress": "6778 HOLLYWOOD BLVD",
+        "YearBuilt1": "1936",
+        "Assr_Map": "5547-012",
+        "SpatialChangeDate": null,
+        "control_id": "LA_PARCEL_5547012001_V0",
+        "corner": "rear_SE_property_corner",
+        "reference_epoch": "modern service retrieved 2026-12-12",
+        "reference_kind": "property corner, NOT surveyed building corner",
+        "historical_status": "provisional; require historical lot-wall coincidence",
+        "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326",
+        "role": "diagnostic_only_not_fit",
+        "independence": "Separate County parcel dataset; no MapSnap or City centerline coordinates used",
+        "warning": "Historical wall/property line correspondence provisional; do not treat as certified footprint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33835081934942,
+          34.10115337585251
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "OBJECTID": 1328091,
+        "AIN": "5547012001",
+        "SitusAddress": "6778 HOLLYWOOD BLVD",
+        "YearBuilt1": "1936",
+        "Assr_Map": "5547-012",
+        "SpatialChangeDate": null,
+        "control_id": "LA_PARCEL_5547012001_V1",
+        "corner": "front_NE_property_corner",
+        "reference_epoch": "modern service retrieved 2026-12-12",
+        "reference_kind": "property corner, NOT surveyed building corner",
+        "historical_status": "provisional; require historical lot-wall coincidence",
+        "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326",
+        "role": "diagnostic_only_not_fit",
+        "independence": "Separate County parcel dataset; no MapSnap or City centerline coordinates used",
+        "warning": "Historical wall/property line correspondence provisional; do not treat as certified footprint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33835356027615,
+          34.101414416957056
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "OBJECTID": 1328091,
+        "AIN": "5547012001",
+        "SitusAddress": "6778 HOLLYWOOD BLVD",
+        "YearBuilt1": "1936",
+        "Assr_Map": "5547-012",
+        "SpatialChangeDate": null,
+        "control_id": "LA_PARCEL_5547012001_V2",
+        "corner": "front_NW_property_corner",
+        "reference_epoch": "modern service retrieved 2026-12-12",
+        "reference_kind": "property corner, NOT surveyed building corner",
+        "historical_status": "provisional; require historical lot-wall coincidence",
+        "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326",
+        "role": "diagnostic_only_not_fit",
+        "independence": "Separate County parcel dataset; no MapSnap or City centerline coordinates used",
+        "warning": "Historical wall/property line correspondence provisional; do not treat as certified footprint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3385406843311,
+          34.101413205863246
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "OBJECTID": 1328091,
+        "AIN": "5547012001",
+        "SitusAddress": "6778 HOLLYWOOD BLVD",
+        "YearBuilt1": "1936",
+        "Assr_Map": "5547-012",
+        "SpatialChangeDate": null,
+        "control_id": "LA_PARCEL_5547012001_V3",
+        "corner": "rear_SW_property_corner",
+        "reference_epoch": "modern service retrieved 2026-12-12",
+        "reference_kind": "property corner, NOT surveyed building corner",
+        "historical_status": "provisional; require historical lot-wall coincidence",
+        "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326",
+        "role": "diagnostic_only_not_fit",
+        "independence": "Separate County parcel dataset; no MapSnap or City centerline coordinates used",
+        "warning": "Historical wall/property line correspondence provisional; do not treat as certified footprint"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33853800888421,
+          34.10115216457788
+        ]
+      }
+    }
+  ]
+}

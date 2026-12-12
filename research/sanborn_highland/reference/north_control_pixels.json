@@ -1,0 +1,848 @@
+{
+  "schema_version": "1.0",
+  "prepared_date": "2026-12-12",
+  "method": "These image picks were chosen by visual inspection of source pixels before examining any MapSnap predicted pixel or residual. MapSnap GCPs/transforms were not used to select them.",
+  "independence_scope": "Modern City centerline and County parcel coordinates are independent of MapSnap; historical feature continuity is an explicit hypothesis, not an independently surveyed 1939 fact.",
+  "crs": {
+    "reference": "EPSG:4326",
+    "source_native_city_and_county": "EPSG:3857"
+  },
+  "records": [
+    {
+      "sheet": "1919_1019",
+      "image_path": "/workspace/scratch/171365812a0d/AlexandrineCalifornia/research/sanborn_highland/raw/1919_1019.jpg",
+      "image_size_px": [
+        5709,
+        8149
+      ],
+      "image_sha256": "d6a0cf199d7ccf2f0f36b88916c7b9415793daa742f0ff517d14e5e137a1c72f",
+      "pixel_convention": "Native downloaded JPEG; origin upper left, x right, y down. No annotation-dimension scaling applied here.",
+      "independent_checks": [
+        {
+          "control_id": "LA_INT_51472",
+          "label": "YH: Highland / Yucca",
+          "pixel_xy": [
+            540,
+            4349
+          ],
+          "picking_uncertainty_px": 8,
+          "uncertainty_scope": "Manual boundary reading only; excludes cartographic compression, feature-correspondence uncertainty and modern reference error.",
+          "geographic_control_lonlat": [
+            -118.33871558363252,
+            34.10317708243037
+          ],
+          "source_feature_objectids": "110531,131926,134653",
+          "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "role": "independent_original_mapsnap_check",
+          "observed_feature": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+          "raw_boundary_samples": {
+            "Highland_west_edge": [
+              [
+                330,
+                4100
+              ],
+              [
+                331,
+                4580
+              ]
+            ],
+            "Highland_east_edge": [
+              [
+                750,
+                4100
+              ],
+              [
+                751,
+                4260
+              ],
+              [
+                751,
+                4438
+              ],
+              [
+                752,
+                4580
+              ]
+            ],
+            "Yucca_north_edge": [
+              [
+                751,
+                4260
+              ],
+              [
+                1000,
+                4260
+              ]
+            ],
+            "Yucca_south_edge": [
+              [
+                751,
+                4438
+              ],
+              [
+                1000,
+                4439
+              ]
+            ]
+          },
+          "notes": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. Highland is still labeled 70 ft; 1937 symmetric widening makes its centerline a more defensible continuity hypothesis than either 1919 frontage."
+        },
+        {
+          "control_id": "LA_INT_22504",
+          "label": "YM: McCadden / Yucca",
+          "pixel_xy": [
+            2819,
+            4345
+          ],
+          "picking_uncertainty_px": 8,
+          "uncertainty_scope": "Manual boundary reading only; excludes cartographic compression, feature-correspondence uncertainty and modern reference error.",
+          "geographic_control_lonlat": [
+            -118.33743950970344,
+            34.10318537689313
+          ],
+          "source_feature_objectids": "110531,129449,132144",
+          "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "role": "independent_original_mapsnap_check",
+          "observed_feature": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+          "raw_boundary_samples": {
+            "McCadden_west_edge": [
+              [
+                2672,
+                4431
+              ],
+              [
+                2673,
+                4580
+              ]
+            ],
+            "McCadden_east_edge": [
+              [
+                2966,
+                4431
+              ],
+              [
+                2966,
+                4580
+              ]
+            ],
+            "Yucca_north_edge": [
+              [
+                2600,
+                4258
+              ],
+              [
+                3100,
+                4257
+              ]
+            ],
+            "Yucca_south_edge": [
+              [
+                2600,
+                4431
+              ],
+              [
+                3100,
+                4431
+              ]
+            ]
+          },
+          "notes": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. McCadden terminates at Yucca; its street axis is projected to the represented Yucca midpoint."
+        },
+        {
+          "control_id": "LA_INT_22260",
+          "label": "YL: Las Palmas / Yucca",
+          "pixel_xy": [
+            5107,
+            4341
+          ],
+          "picking_uncertainty_px": 8,
+          "uncertainty_scope": "Manual boundary reading only; excludes cartographic compression, feature-correspondence uncertainty and modern reference error.",
+          "geographic_control_lonlat": [
+            -118.33615683405533,
+            34.10319328828195
+          ],
+          "source_feature_objectids": "91758,94697,97786,132144",
+          "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "role": "independent_original_mapsnap_check",
+          "observed_feature": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+          "raw_boundary_samples": {
+            "LasPalmas_west_edge": [
+              [
+                4929,
+                4200
+              ],
+              [
+                4930,
+                4433
+              ],
+              [
+                4930,
+                4570
+              ]
+            ],
+            "LasPalmas_east_edge": [
+              [
+                5285,
+                4200
+              ],
+              [
+                5284,
+                4570
+              ]
+            ],
+            "Yucca_north_edge": [
+              [
+                4800,
+                4250
+              ],
+              [
+                4929,
+                4249
+              ]
+            ],
+            "Yucca_south_edge": [
+              [
+                4800,
+                4433
+              ],
+              [
+                4930,
+                4433
+              ]
+            ]
+          },
+          "notes": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. Right-hand continuation of Yucca is not shown; use left-arm frontage midpoints."
+        },
+        {
+          "control_id": "LA_INT_22254",
+          "label": "FL: Franklin Pl / Las Palmas",
+          "pixel_xy": [
+            5100,
+            2344
+          ],
+          "picking_uncertainty_px": 8,
+          "uncertainty_scope": "Manual boundary reading only; excludes cartographic compression, feature-correspondence uncertainty and modern reference error.",
+          "geographic_control_lonlat": [
+            -118.33616149002346,
+            34.10415540092751
+          ],
+          "source_feature_objectids": "94697,144764,151878",
+          "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "role": "independent_original_mapsnap_check",
+          "observed_feature": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+          "raw_boundary_samples": {
+            "LasPalmas_west_edge": [
+              [
+                4918,
+                2223
+              ],
+              [
+                4923,
+                2463
+              ]
+            ],
+            "LasPalmas_east_edge": [
+              [
+                5280,
+                2340
+              ],
+              [
+                5283,
+                2600
+              ]
+            ],
+            "FranklinPl_north_edge": [
+              [
+                4800,
+                2223
+              ],
+              [
+                4918,
+                2223
+              ]
+            ],
+            "FranklinPl_south_edge": [
+              [
+                4800,
+                2463
+              ],
+              [
+                4923,
+                2463
+              ]
+            ]
+          },
+          "notes": "Historical Franklin Pl is named Franklin Ave in the current City centerline data at this node. Match the lower east-west street, not the separate Franklin Ave at the top of sheet. Its 40 ft printed width is approximately consistent with the local drawn gap."
+        }
+      ],
+      "excluded_candidates": [
+        {
+          "control_id": "LA_INT_22506",
+          "label": "HW*: Hollywood / Highland",
+          "pixel_xy": null,
+          "frontage_marker_xy": [
+            557,
+            7489
+          ],
+          "axis_x_px": 557,
+          "north_hollywood_frontage_y_px": 7489,
+          "geographic_control_lonlat": [
+            -118.3387072176223,
+            34.10154954375135
+          ],
+          "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "role": "excluded_no_observable_hollywood_centerline",
+          "raw_boundary_samples": {
+            "Highland_west_edge_x": 353,
+            "Highland_east_frontage_x": 760,
+            "Hollywood_north_frontage_y": 7489
+          },
+          "notes": "Highland axis x is the midpoint between visible side frontages, projected south. Hollywood has only its north frontage on this sheet. The plotted marker is on that frontage, NOT at the geographic control. No nominal half-width offset or water-pipe position is accepted as an observed street centerline."
+        },
+        {
+          "control_id": "LA_INT_22505",
+          "label": "HM*: Hollywood / McCadden N",
+          "pixel_xy": null,
+          "frontage_marker_xy": [
+            2832,
+            7478
+          ],
+          "axis_x_px": 2832,
+          "north_hollywood_frontage_y_px": 7478,
+          "geographic_control_lonlat": [
+            -118.33743150032437,
+            34.10155782870359
+          ],
+          "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "role": "excluded_no_observable_hollywood_centerline",
+          "raw_boundary_samples": {
+            "McCadden_west_frontage_corner": [
+              2696,
+              7482
+            ],
+            "McCadden_east_frontage_corner": [
+              2968,
+              7473
+            ]
+          },
+          "notes": "Use the north McCadden arm; its south arm is geographically staggered. Hollywood has only its north frontage on this sheet. The plotted marker is on that frontage, NOT at the geographic control. No nominal half-width offset or water-pipe position is accepted as an observed street centerline."
+        },
+        {
+          "control_id": "LA_INT_22503",
+          "label": "HL*: Hollywood / Las Palmas",
+          "pixel_xy": null,
+          "frontage_marker_xy": [
+            5107,
+            7478
+          ],
+          "axis_x_px": 5107,
+          "north_hollywood_frontage_y_px": 7478,
+          "geographic_control_lonlat": [
+            -118.33614917861247,
+            34.10156614564042
+          ],
+          "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "role": "excluded_no_observable_hollywood_centerline",
+          "raw_boundary_samples": {
+            "LasPalmas_west_frontage_x": 4926,
+            "LasPalmas_east_frontage_x": 5287,
+            "Hollywood_north_frontage_y": 7478
+          },
+          "notes": "Axis x estimated from opposing Las Palmas frontages. Hollywood has only its north frontage on this sheet. The plotted marker is on that frontage, NOT at the geographic control. No nominal half-width offset or water-pipe position is accepted as an observed street centerline."
+        }
+      ],
+      "parcel_diagnostics": [],
+      "graphic_scale": {
+        "unit": "feet",
+        "zero_tick_xy": [
+          1202,
+          7787
+        ],
+        "fifty_tick_xy": [
+          1500,
+          7783
+        ],
+        "hundred_tick_xy": [
+          1794,
+          7783
+        ],
+        "one_fifty_tick_xy": [
+          2089,
+          7780
+        ],
+        "horizontal_px_per_foot_0_to_150": 5.913333333333333,
+        "reading_uncertainty_px": 3
+      },
+      "other_rejected_candidates": [
+        {
+          "feature": "Franklin Pl / Highland",
+          "reason": "Curving/open junction and partially clipped western boundary do not permit an unambiguous axis intersection; do not manufacture a pick."
+        },
+        {
+          "feature": "Franklin Ave at top edge",
+          "reason": "Only the south frontage is visible; dashed utility pipes cannot supply missing north frontage."
+        }
+      ]
+    },
+    {
+      "sheet": "1950_1019",
+      "image_path": "/workspace/scratch/171365812a0d/AlexandrineCalifornia/research/sanborn_highland/raw/1950_1019.jpg",
+      "image_size_px": [
+        5653,
+        8150
+      ],
+      "image_sha256": "1f1266ea77d9f47e1b726dce61023901b18039372cf8e28964c4c36e6783989b",
+      "pixel_convention": "Native downloaded JPEG; origin upper left, x right, y down. No annotation-dimension scaling applied here.",
+      "independent_checks": [
+        {
+          "control_id": "LA_INT_51472",
+          "label": "YH: Highland / Yucca",
+          "pixel_xy": [
+            627,
+            4375
+          ],
+          "picking_uncertainty_px": 14,
+          "uncertainty_scope": "Manual boundary reading only; excludes cartographic compression, feature-correspondence uncertainty and modern reference error.",
+          "geographic_control_lonlat": [
+            -118.33871558363252,
+            34.10317708243037
+          ],
+          "source_feature_objectids": "110531,131926,134653",
+          "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "role": "independent_original_mapsnap_check",
+          "observed_feature": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+          "raw_boundary_samples": {
+            "Highland_west_edge": [
+              [
+                370,
+                4280
+              ],
+              [
+                374,
+                4480
+              ]
+            ],
+            "Highland_east_un_chamfered_edge": [
+              [
+                884,
+                4100
+              ],
+              [
+                884,
+                4211
+              ],
+              [
+                880,
+                4520
+              ]
+            ],
+            "Yucca_north_edge": [
+              [
+                954,
+                4288
+              ],
+              [
+                1050,
+                4288
+              ]
+            ],
+            "Yucca_south_edge": [
+              [
+                945,
+                4461
+              ],
+              [
+                1050,
+                4461
+              ]
+            ]
+          },
+          "notes": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. The east corners are chamfered; extend the straight frontages across the chamfers. Highland patch edges and post-widening representation add uncertainty. Do not identify either chamfer endpoint as the street-axis intersection."
+        },
+        {
+          "control_id": "LA_INT_22504",
+          "label": "YM: McCadden / Yucca",
+          "pixel_xy": [
+            2844,
+            4388
+          ],
+          "picking_uncertainty_px": 8,
+          "uncertainty_scope": "Manual boundary reading only; excludes cartographic compression, feature-correspondence uncertainty and modern reference error.",
+          "geographic_control_lonlat": [
+            -118.33743950970344,
+            34.10318537689313
+          ],
+          "source_feature_objectids": "110531,129449,132144",
+          "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "role": "independent_original_mapsnap_check",
+          "observed_feature": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+          "raw_boundary_samples": {
+            "McCadden_west_edge": [
+              [
+                2700,
+                4474
+              ],
+              [
+                2700,
+                4600
+              ]
+            ],
+            "McCadden_east_edge": [
+              [
+                2989,
+                4476
+              ],
+              [
+                2989,
+                4600
+              ]
+            ],
+            "Yucca_north_edge": [
+              [
+                2600,
+                4301
+              ],
+              [
+                3100,
+                4302
+              ]
+            ],
+            "Yucca_south_edge": [
+              [
+                2600,
+                4471
+              ],
+              [
+                3100,
+                4476
+              ]
+            ]
+          },
+          "notes": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. McCadden is a T-junction; continue its frontage midpoint north to the represented Yucca midpoint."
+        },
+        {
+          "control_id": "LA_INT_22260",
+          "label": "YL: Las Palmas / Yucca",
+          "pixel_xy": [
+            5173,
+            4408
+          ],
+          "picking_uncertainty_px": 12,
+          "uncertainty_scope": "Manual boundary reading only; excludes cartographic compression, feature-correspondence uncertainty and modern reference error.",
+          "geographic_control_lonlat": [
+            -118.33615683405533,
+            34.10319328828195
+          ],
+          "source_feature_objectids": "91758,94697,97786,132144",
+          "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "role": "independent_original_mapsnap_check",
+          "observed_feature": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+          "raw_boundary_samples": {
+            "LasPalmas_west_edge": [
+              [
+                5000,
+                4200
+              ],
+              [
+                4988,
+                4550
+              ]
+            ],
+            "LasPalmas_east_edge": [
+              [
+                5356,
+                4200
+              ],
+              [
+                5350,
+                4550
+              ]
+            ],
+            "Yucca_north_edge": [
+              [
+                4800,
+                4316
+              ],
+              [
+                4998,
+                4316
+              ],
+              [
+                5355,
+                4312
+              ]
+            ],
+            "Yucca_south_edge": [
+              [
+                4800,
+                4495
+              ],
+              [
+                4986,
+                4499
+              ],
+              [
+                5350,
+                4504
+              ]
+            ]
+          },
+          "notes": "Yucca is labeled 60 ft but its displayed gap is about 174-180 px, approximately 30 ft at this sheet graphic scale. The midpoint is a reproducible cartographic correspondence, not a measurement of the real right-of-way width. Patch distortion and upper-left corner chamfer require extending adjoining straight frontages. Midpoint averages upper/lower street axes."
+        },
+        {
+          "control_id": "LA_INT_22254",
+          "label": "FL: Franklin Pl / Las Palmas",
+          "pixel_xy": [
+            5174,
+            2372
+          ],
+          "picking_uncertainty_px": 10,
+          "uncertainty_scope": "Manual boundary reading only; excludes cartographic compression, feature-correspondence uncertainty and modern reference error.",
+          "geographic_control_lonlat": [
+            -118.33616149002346,
+            34.10415540092751
+          ],
+          "source_feature_objectids": "94697,144764,151878",
+          "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "role": "independent_original_mapsnap_check",
+          "observed_feature": "Intersection of represented street axes inferred from the opposing drawn right-of-way/frontage lines",
+          "raw_boundary_samples": {
+            "LasPalmas_west_edge": [
+              [
+                4992,
+                2250
+              ],
+              [
+                4995,
+                2495
+              ]
+            ],
+            "LasPalmas_east_edge": [
+              [
+                5356,
+                2300
+              ],
+              [
+                5358,
+                2500
+              ]
+            ],
+            "FranklinPl_north_edge": [
+              [
+                4800,
+                2252
+              ],
+              [
+                4992,
+                2250
+              ]
+            ],
+            "FranklinPl_south_edge": [
+              [
+                4800,
+                2495
+              ],
+              [
+                4995,
+                2495
+              ]
+            ]
+          },
+          "notes": "Historical Franklin Pl corresponds to the modern City Franklin Ave node. Its 40 ft printed width is approximately consistent with the displayed gap; exclude the dashed water pipes from the midpoint calculation."
+        }
+      ],
+      "excluded_candidates": [
+        {
+          "control_id": "LA_INT_22506",
+          "label": "HW*: Hollywood / Highland",
+          "pixel_xy": null,
+          "frontage_marker_xy": [
+            596,
+            7478
+          ],
+          "axis_x_px": 596,
+          "north_hollywood_frontage_y_px": 7478,
+          "geographic_control_lonlat": [
+            -118.3387072176223,
+            34.10154954375135
+          ],
+          "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "role": "excluded_no_observable_hollywood_centerline",
+          "raw_boundary_samples": {
+            "Highland_west_partial_edge": [
+              [
+                350,
+                7200
+              ],
+              [
+                350,
+                7265
+              ]
+            ],
+            "Highland_east_un_chamfered_edge": [
+              [
+                842,
+                7300
+              ],
+              [
+                842,
+                7400
+              ]
+            ],
+            "Hollywood_north_frontage": [
+              [
+                927,
+                7478
+              ],
+              [
+                1276,
+                7483
+              ]
+            ]
+          },
+          "notes": "Highland west frontage is partial/irregular near the sheet edge; x=596 is only a provisional straight-axis extension with at least 50 px ambiguity. Hollywood has only its north frontage on this sheet. The plotted marker is on that frontage, NOT at the geographic control. No nominal half-width offset or water-pipe position is accepted as an observed street centerline."
+        },
+        {
+          "control_id": "LA_INT_22505",
+          "label": "HM*: Hollywood / McCadden N",
+          "pixel_xy": null,
+          "frontage_marker_xy": [
+            2832,
+            7529
+          ],
+          "axis_x_px": 2832,
+          "north_hollywood_frontage_y_px": 7529,
+          "geographic_control_lonlat": [
+            -118.33743150032437,
+            34.10155782870359
+          ],
+          "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "role": "excluded_no_observable_hollywood_centerline",
+          "raw_boundary_samples": {
+            "McCadden_west_frontage_corner": [
+              2685,
+              7522
+            ],
+            "McCadden_east_frontage_corner": [
+              2979,
+              7534
+            ]
+          },
+          "notes": "Use the north McCadden arm; the south arm is staggered. Pasted updates warp the two frontages slightly. Hollywood has only its north frontage on this sheet. The plotted marker is on that frontage, NOT at the geographic control. No nominal half-width offset or water-pipe position is accepted as an observed street centerline."
+        },
+        {
+          "control_id": "LA_INT_22503",
+          "label": "HL*: Hollywood / Las Palmas",
+          "pixel_xy": null,
+          "frontage_marker_xy": [
+            5115,
+            7601
+          ],
+          "axis_x_px": 5115,
+          "north_hollywood_frontage_y_px": 7601,
+          "geographic_control_lonlat": [
+            -118.33614917861247,
+            34.10156614564042
+          ],
+          "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "role": "excluded_no_observable_hollywood_centerline",
+          "raw_boundary_samples": {
+            "LasPalmas_west_frontage_corner": [
+              4933,
+              7595
+            ],
+            "LasPalmas_east_frontage_corner": [
+              5296,
+              7607
+            ]
+          },
+          "notes": "The two street-front corners differ vertically due to page/paste distortion; x and frontage marker average them. Hollywood has only its north frontage on this sheet. The plotted marker is on that frontage, NOT at the geographic control. No nominal half-width offset or water-pipe position is accepted as an observed street centerline."
+        }
+      ],
+      "parcel_diagnostics": [
+        {
+          "control_id": "LA_PARCEL_5547011002_V0",
+          "label": "BSE: First National front SE",
+          "pixel_xy": [
+            1276,
+            7483
+          ],
+          "picking_uncertainty_px": 8,
+          "geographic_control_lonlat": [
+            -118.33830499240051,
+            34.10168950600936
+          ],
+          "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+          "role": "diagnostic_only_not_fit",
+          "reference_kind": "Modern County parcel vertex; not a surveyed historic building corner",
+          "notes": "Visible meeting of the bank south frontage and east property/party-wall line. Correspondence with current parcel SE is provisional, but no chamfer ambiguity occurs here."
+        },
+        {
+          "control_id": "LA_PARCEL_5547011002_V6",
+          "label": "BSW: First National virtual front SW",
+          "pixel_xy": [
+            840,
+            7477
+          ],
+          "picking_uncertainty_px": 12,
+          "geographic_control_lonlat": [
+            -118.33854282084107,
+            34.101687988070545
+          ],
+          "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+          "role": "diagnostic_only_not_fit",
+          "reference_kind": "Modern County parcel vertex; not a surveyed historic building corner",
+          "notes": "Virtual intersection of extrapolated straight west frontage (x about842 near7400) and south frontage (from927,7478 through1276,7483). This is NOT the actual chamfer vertex; the built chamfer begins about842,7408 and meets the frontage near927,7478."
+        },
+        {
+          "control_id": "LA_PARCEL_5547011002_V5",
+          "label": "BNW: First National rear NW candidate",
+          "pixel_xy": [
+            856,
+            6822
+          ],
+          "picking_uncertainty_px": 15,
+          "geographic_control_lonlat": [
+            -118.3385444779495,
+            34.102007534620775
+          ],
+          "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+          "role": "diagnostic_only_not_fit",
+          "reference_kind": "Modern County parcel vertex; not a surveyed historic building corner",
+          "notes": "Visible rear-left corner of yellow bank footprint. Matching it to the modern parcel main rear-NW corner is a provisional correspondence requiring historical parcel confirmation; use as a diagnostic only."
+        }
+      ],
+      "graphic_scale": {
+        "unit": "feet",
+        "zero_tick_xy": [
+          1198,
+          7810
+        ],
+        "fifty_tick_xy": [
+          1492,
+          7809
+        ],
+        "hundred_tick_xy": [
+          1779,
+          7816
+        ],
+        "one_fifty_tick_xy": [
+          2073,
+          7828
+        ],
+        "horizontal_px_per_foot_0_to_150": 5.833333333333333,
+        "reading_uncertainty_px": 3
+      },
+      "other_rejected_candidates": [
+        {
+          "feature": "Franklin Pl / Highland",
+          "reason": "Curving/open junction and partially clipped western boundary do not permit an unambiguous axis intersection; do not manufacture a pick."
+        },
+        {
+          "feature": "Franklin Ave at top edge",
+          "reason": "Only the south frontage is visible; dashed utility pipes cannot supply missing north frontage."
+        }
+      ]
+    }
+  ]
+}

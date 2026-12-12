@@ -1,0 +1,1085 @@
+{
+  "type": "FeatureCollection",
+  "name": "stage0_comparison",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32611"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "ground",
+        "kind": "ground",
+        "label": "Ground datum (synthetic)",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376447.51049308735,
+              3774129.055582638
+            ],
+            [
+              376697.51049308735,
+              3774129.055582638
+            ],
+            [
+              376697.51049308735,
+              3774319.055582638
+            ],
+            [
+              376447.51049308735,
+              3774319.055582638
+            ],
+            [
+              376447.51049308735,
+              3774129.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "road_highland",
+        "kind": "road",
+        "label": "Highland road experiment",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376505.51049308735,
+              3774134.055582638
+            ],
+            [
+              376529.51049308735,
+              3774134.055582638
+            ],
+            [
+              376529.51049308735,
+              3774314.055582638
+            ],
+            [
+              376505.51049308735,
+              3774314.055582638
+            ],
+            [
+              376505.51049308735,
+              3774134.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "road_hollywood_w",
+        "kind": "road",
+        "label": "Hollywood west approach",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376457.51049308735,
+              3774212.055582638
+            ],
+            [
+              376505.51049308735,
+              3774212.055582638
+            ],
+            [
+              376505.51049308735,
+              3774236.055582638
+            ],
+            [
+              376457.51049308735,
+              3774236.055582638
+            ],
+            [
+              376457.51049308735,
+              3774212.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "road_hollywood_e",
+        "kind": "road",
+        "label": "Hollywood east prototype",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376529.51049308735,
+              3774212.055582638
+            ],
+            [
+              376687.51049308735,
+              3774212.055582638
+            ],
+            [
+              376687.51049308735,
+              3774236.055582638
+            ],
+            [
+              376529.51049308735,
+              3774236.055582638
+            ],
+            [
+              376529.51049308735,
+              3774212.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "sidewalk_ne",
+        "kind": "sidewalk",
+        "label": "Sidewalk placeholder ne",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376529.51049308735,
+              3774236.055582638
+            ],
+            [
+              376687.51049308735,
+              3774236.055582638
+            ],
+            [
+              376687.51049308735,
+              3774246.055582638
+            ],
+            [
+              376529.51049308735,
+              3774246.055582638
+            ],
+            [
+              376529.51049308735,
+              3774236.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "sidewalk_se",
+        "kind": "sidewalk",
+        "label": "Sidewalk placeholder se",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376529.51049308735,
+              3774202.055582638
+            ],
+            [
+              376687.51049308735,
+              3774202.055582638
+            ],
+            [
+              376687.51049308735,
+              3774212.055582638
+            ],
+            [
+              376529.51049308735,
+              3774212.055582638
+            ],
+            [
+              376529.51049308735,
+              3774202.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "sidewalk_nw",
+        "kind": "sidewalk",
+        "label": "Sidewalk placeholder nw",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376457.51049308735,
+              3774236.055582638
+            ],
+            [
+              376505.51049308735,
+              3774236.055582638
+            ],
+            [
+              376505.51049308735,
+              3774246.055582638
+            ],
+            [
+              376457.51049308735,
+              3774246.055582638
+            ],
+            [
+              376457.51049308735,
+              3774236.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "sidewalk_sw",
+        "kind": "sidewalk",
+        "label": "Sidewalk placeholder sw",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376457.51049308735,
+              3774202.055582638
+            ],
+            [
+              376505.51049308735,
+              3774202.055582638
+            ],
+            [
+              376505.51049308735,
+              3774212.055582638
+            ],
+            [
+              376457.51049308735,
+              3774212.055582638
+            ],
+            [
+              376457.51049308735,
+              3774202.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "sidewalk_n_e",
+        "kind": "sidewalk",
+        "label": "Sidewalk placeholder n_e",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376529.51049308735,
+              3774246.055582638
+            ],
+            [
+              376539.51049308735,
+              3774246.055582638
+            ],
+            [
+              376539.51049308735,
+              3774314.055582638
+            ],
+            [
+              376529.51049308735,
+              3774314.055582638
+            ],
+            [
+              376529.51049308735,
+              3774246.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "sidewalk_n_w",
+        "kind": "sidewalk",
+        "label": "Sidewalk placeholder n_w",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376495.51049308735,
+              3774246.055582638
+            ],
+            [
+              376505.51049308735,
+              3774246.055582638
+            ],
+            [
+              376505.51049308735,
+              3774314.055582638
+            ],
+            [
+              376495.51049308735,
+              3774314.055582638
+            ],
+            [
+              376495.51049308735,
+              3774246.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "sidewalk_s_e",
+        "kind": "sidewalk",
+        "label": "Sidewalk placeholder s_e",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376529.51049308735,
+              3774134.055582638
+            ],
+            [
+              376539.51049308735,
+              3774134.055582638
+            ],
+            [
+              376539.51049308735,
+              3774202.055582638
+            ],
+            [
+              376529.51049308735,
+              3774202.055582638
+            ],
+            [
+              376529.51049308735,
+              3774134.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "sidewalk_s_w",
+        "kind": "sidewalk",
+        "label": "Sidewalk placeholder s_w",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376495.51049308735,
+              3774134.055582638
+            ],
+            [
+              376505.51049308735,
+              3774134.055582638
+            ],
+            [
+              376505.51049308735,
+              3774202.055582638
+            ],
+            [
+              376495.51049308735,
+              3774202.055582638
+            ],
+            [
+              376495.51049308735,
+              3774134.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "bank_base",
+        "kind": "landmark",
+        "label": "First National Bank location study — base",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376539.51049308735,
+              3774246.055582638
+            ],
+            [
+              376567.51049308735,
+              3774246.055582638
+            ],
+            [
+              376567.51049308735,
+              3774278.055582638
+            ],
+            [
+              376539.51049308735,
+              3774278.055582638
+            ],
+            [
+              376539.51049308735,
+              3774246.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "bank_tower",
+        "kind": "landmark",
+        "label": "First National Bank location study — tower",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376544.01049308735,
+              3774250.555582638
+            ],
+            [
+              376563.01049308735,
+              3774250.555582638
+            ],
+            [
+              376563.01049308735,
+              3774273.555582638
+            ],
+            [
+              376544.01049308735,
+              3774273.555582638
+            ],
+            [
+              376544.01049308735,
+              3774250.555582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "bank_crown",
+        "kind": "landmark",
+        "label": "First National Bank location study — crown",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376547.01049308735,
+              3774253.555582638
+            ],
+            [
+              376560.01049308735,
+              3774253.555582638
+            ],
+            [
+              376560.01049308735,
+              3774270.555582638
+            ],
+            [
+              376547.01049308735,
+              3774270.555582638
+            ],
+            [
+              376547.01049308735,
+              3774253.555582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "mass_n02",
+        "kind": "mass",
+        "label": "Unidentified north frontage n02",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376571.51049308735,
+              3774246.055582638
+            ],
+            [
+              376597.51049308735,
+              3774246.055582638
+            ],
+            [
+              376597.51049308735,
+              3774274.055582638
+            ],
+            [
+              376571.51049308735,
+              3774274.055582638
+            ],
+            [
+              376571.51049308735,
+              3774246.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "mass_n03",
+        "kind": "mass",
+        "label": "Unidentified north frontage n03",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376599.51049308735,
+              3774246.055582638
+            ],
+            [
+              376627.51049308735,
+              3774246.055582638
+            ],
+            [
+              376627.51049308735,
+              3774276.055582638
+            ],
+            [
+              376599.51049308735,
+              3774276.055582638
+            ],
+            [
+              376599.51049308735,
+              3774246.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "mass_n04",
+        "kind": "mass",
+        "label": "Unidentified north frontage n04",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376629.51049308735,
+              3774246.055582638
+            ],
+            [
+              376661.51049308735,
+              3774246.055582638
+            ],
+            [
+              376661.51049308735,
+              3774273.055582638
+            ],
+            [
+              376629.51049308735,
+              3774273.055582638
+            ],
+            [
+              376629.51049308735,
+              3774246.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "mass_n05",
+        "kind": "mass",
+        "label": "Unidentified north frontage n05",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376664.51049308735,
+              3774246.055582638
+            ],
+            [
+              376686.51049308735,
+              3774246.055582638
+            ],
+            [
+              376686.51049308735,
+              3774278.055582638
+            ],
+            [
+              376664.51049308735,
+              3774278.055582638
+            ],
+            [
+              376664.51049308735,
+              3774246.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "mass_s01",
+        "kind": "mass",
+        "label": "Unidentified south frontage s01",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376539.51049308735,
+              3774171.055582638
+            ],
+            [
+              376571.51049308735,
+              3774171.055582638
+            ],
+            [
+              376571.51049308735,
+              3774202.055582638
+            ],
+            [
+              376539.51049308735,
+              3774202.055582638
+            ],
+            [
+              376539.51049308735,
+              3774171.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "mass_s02",
+        "kind": "mass",
+        "label": "Unidentified south frontage s02",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376574.51049308735,
+              3774173.055582638
+            ],
+            [
+              376606.51049308735,
+              3774173.055582638
+            ],
+            [
+              376606.51049308735,
+              3774202.055582638
+            ],
+            [
+              376574.51049308735,
+              3774202.055582638
+            ],
+            [
+              376574.51049308735,
+              3774173.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "mass_s03",
+        "kind": "mass",
+        "label": "Unidentified south frontage s03",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376609.51049308735,
+              3774167.055582638
+            ],
+            [
+              376641.51049308735,
+              3774167.055582638
+            ],
+            [
+              376641.51049308735,
+              3774202.055582638
+            ],
+            [
+              376609.51049308735,
+              3774202.055582638
+            ],
+            [
+              376609.51049308735,
+              3774167.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "mass_s04",
+        "kind": "mass",
+        "label": "Unidentified south frontage s04",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376643.51049308735,
+              3774170.055582638
+            ],
+            [
+              376681.51049308735,
+              3774170.055582638
+            ],
+            [
+              376681.51049308735,
+              3774202.055582638
+            ],
+            [
+              376643.51049308735,
+              3774202.055582638
+            ],
+            [
+              376643.51049308735,
+              3774170.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "mass_nw",
+        "kind": "mass",
+        "label": "Unidentified northwest context",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376457.51049308735,
+              3774246.055582638
+            ],
+            [
+              376495.51049308735,
+              3774246.055582638
+            ],
+            [
+              376495.51049308735,
+              3774288.055582638
+            ],
+            [
+              376457.51049308735,
+              3774288.055582638
+            ],
+            [
+              376457.51049308735,
+              3774246.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "mass_sw",
+        "kind": "mass",
+        "label": "Unidentified southwest context",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376457.51049308735,
+              3774160.055582638
+            ],
+            [
+              376495.51049308735,
+              3774160.055582638
+            ],
+            [
+              376495.51049308735,
+              3774202.055582638
+            ],
+            [
+              376457.51049308735,
+              3774202.055582638
+            ],
+            [
+              376457.51049308735,
+              3774160.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "limit_west",
+        "kind": "boundary",
+        "label": "Development boundary west",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376452.01049308735,
+              3774129.055582638
+            ],
+            [
+              376453.01049308735,
+              3774129.055582638
+            ],
+            [
+              376453.01049308735,
+              3774319.055582638
+            ],
+            [
+              376452.01049308735,
+              3774319.055582638
+            ],
+            [
+              376452.01049308735,
+              3774129.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "limit_east",
+        "kind": "boundary",
+        "label": "Development boundary east",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376692.01049308735,
+              3774129.055582638
+            ],
+            [
+              376693.01049308735,
+              3774129.055582638
+            ],
+            [
+              376693.01049308735,
+              3774319.055582638
+            ],
+            [
+              376692.01049308735,
+              3774319.055582638
+            ],
+            [
+              376692.01049308735,
+              3774129.055582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "limit_north",
+        "kind": "boundary",
+        "label": "Development boundary north",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376452.51049308735,
+              3774317.555582638
+            ],
+            [
+              376692.51049308735,
+              3774317.555582638
+            ],
+            [
+              376692.51049308735,
+              3774318.555582638
+            ],
+            [
+              376452.51049308735,
+              3774318.555582638
+            ],
+            [
+              376452.51049308735,
+              3774317.555582638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "limit_south",
+        "kind": "boundary",
+        "label": "Development boundary south",
+        "geometry_status": "invented_placeholder",
+        "notes": "Dimensions and exact placement are arbitrary development values, pending dated plan evidence."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376452.51049308735,
+              3774129.555582638
+            ],
+            [
+              376692.51049308735,
+              3774129.555582638
+            ],
+            [
+              376692.51049308735,
+              3774130.555582638
+            ],
+            [
+              376452.51049308735,
+              3774130.555582638
+            ],
+            [
+              376452.51049308735,
+              3774129.555582638
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-1019__1/georef",
+  "type": "Annotation",
+  "@context": [
+    "http://iiif.io/api/extension/georef/1/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
+  "label": "Los Angeles, California | 1950 | sanborn00656_059 p1019 [1]",
+  "metadata": [
+    {
+      "label": "streets",
+      "value": "6"
+    },
+    {
+      "label": "intersections",
+      "value": "16"
+    },
+    {
+      "label": "split_canvas_x",
+      "value": "0.0"
+    },
+    {
+      "label": "split_canvas_y",
+      "value": "0.0"
+    },
+    {
+      "label": "split_canvas_w",
+      "value": "5656.0"
+    },
+    {
+      "label": "split_canvas_h",
+      "value": "8152.0"
+    }
+  ],
+  "created": "2026-09-23T20:08:33Z",
+  "modified": "2026-09-23T20:08:33Z",
+  "motivation": "georeferencing",
+  "target": {
+    "id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-1019__1/selector",
+    "type": "SpecificResource",
+    "source": {
+      "id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-1019/info.json",
+      "type": "ImageService2",
+      "height": 8152,
+      "width": 5656
+    },
+    "selector": {
+      "type": "SvgSelector",
+      "value": "<svg><polygon points=\"5084.5,7748.4 5054.9,1591.4 4691.4,0.0 1920.8,0.0 1954.0,1673.6 1383.9,1696.5 1380.9,2136.0 924.5,2514.0 611.7,3310.8 556.0,7752.0 5084.5,7748.4\" /></svg>"
+    }
+  },
+  "body": {
+    "id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-1019__1/gcps",
+    "type": "FeatureCollection",
+    "transformation": {
+      "type": "helmert"
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            2832.0,
+            7752.0
+          ],
+          "type": "gcp"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -118.3374286,
+            34.1015527
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            556.0,
+            7752.0
+          ],
+          "type": "gcp"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -118.3387179,
+            34.1015452
+          ]
+        }
+      }
+    ]
+  }
+}

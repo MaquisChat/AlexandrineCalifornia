@@ -1,0 +1,75 @@
+{
+  "figure": "source_comparison_four_panel.png",
+  "method": "Native-pixel crops; no rectification; each image fitted without distortion.",
+  "warning": "Panels are not a common metric scale. Corrected 1019 inset is excluded.",
+  "panels": [
+    {
+      "panel": "A",
+      "source": "research/sanborn_highland/raw/1919_1019.jpg",
+      "source_state": "1919",
+      "sheet": "1019",
+      "native_size_px": [
+        5709,
+        8149
+      ],
+      "crop_box_px": [
+        300,
+        6250,
+        3300,
+        8000
+      ],
+      "north_up": true
+    },
+    {
+      "panel": "B",
+      "source": "research/sanborn_highland/raw/1950_1019.jpg",
+      "source_state": "1950",
+      "sheet": "1019",
+      "native_size_px": [
+        5653,
+        8150
+      ],
+      "crop_box_px": [
+        300,
+        6250,
+        3300,
+        8000
+      ],
+      "north_up": true
+    },
+    {
+      "panel": "C",
+      "source": "research/sanborn_highland/raw/1919_1048.jpg",
+      "source_state": "1919",
+      "sheet": "1048",
+      "native_size_px": [
+        5685,
+        8150
+      ],
+      "crop_box_px": [
+        300,
+        270,
+        3700,
+        2050
+      ],
+      "north_up": true
+    },
+    {
+      "panel": "D",
+      "source": "research/sanborn_highland/raw/1950_1048.jpg",
+      "source_state": "1950",
+      "sheet": "1048",
+      "native_size_px": [
+        5642,
+        8149
+      ],
+      "crop_box_px": [
+        300,
+        270,
+        3700,
+        2050
+      ],
+      "north_up": true
+    }
+  ]
+}

@@ -1,0 +1,574 @@
+{
+  "pixel_convention": "Native JPEG, upperleftorigin,xright,ydown;closedrings",
+  "method": "Manual outer-outline tracing on nativepixels;10px nominalpicking tolerance;different registration/date uncertainties separatelyreported. Courtyards explicitly noted and excluded fromcandidate where unresolved.",
+  "source_files": {
+    "1919": {
+      "relative_path": "raw/1919_1048.jpg",
+      "sha256": "da58ed5a06133051ddc8848ffb237ec36f3d3f493f2afcefa64e2adf7a5bf492",
+      "native_size_px": [
+        5685,
+        8150
+      ]
+    },
+    "1950": {
+      "relative_path": "raw/1950_1048.jpg",
+      "sha256": "3de919d823316d0924a619187649119257774fa0266638c25b9606f361393029",
+      "native_size_px": [
+        5642,
+        8149
+      ]
+    }
+  },
+  "features": [
+    {
+      "id": "s19_corner_apartments",
+      "year": 1919,
+      "sheet": 1048,
+      "source_id": "M19S",
+      "pixel_ring": [
+        [
+          737,
+          791
+        ],
+        [
+          1162,
+          791
+        ],
+        [
+          1164,
+          1240
+        ],
+        [
+          736,
+          1233
+        ],
+        [
+          737,
+          791
+        ]
+      ],
+      "source_labels": [
+        "4B",
+        "TOBERMAN BLDG",
+        "6784-6780"
+      ],
+      "notes": "Earlier four-story corner; superseded by documented1935 conversion. Never use as1939 mass.",
+      "target_status_recommended": "comparison_only",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    },
+    {
+      "id": "s19_west_shops",
+      "year": 1919,
+      "sheet": 1048,
+      "source_id": "M19S",
+      "pixel_ring": [
+        [
+          1162,
+          791
+        ],
+        [
+          1587,
+          790
+        ],
+        [
+          1588,
+          1250
+        ],
+        [
+          1164,
+          1240
+        ],
+        [
+          1162,
+          791
+        ]
+      ],
+      "source_labels": [
+        "S.",
+        "6778-6768"
+      ],
+      "notes": "Outer retail envelope; no interior partitions modeled.",
+      "target_status_recommended": "comparison_only",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    },
+    {
+      "id": "s19_hollywood_theatre",
+      "year": 1919,
+      "sheet": 1048,
+      "source_id": "M19S",
+      "pixel_ring": [
+        [
+          1587,
+          790
+        ],
+        [
+          1867,
+          789
+        ],
+        [
+          1868,
+          1544
+        ],
+        [
+          1588,
+          1540
+        ],
+        [
+          1587,
+          790
+        ]
+      ],
+      "source_labels": [
+        "MOVING PICTURES",
+        "6766-6764-6762"
+      ],
+      "notes": "Earlier theatre envelope; revised rear differs. No assumption of identical rear wall in1939.",
+      "target_status_recommended": "comparison_only",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    },
+    {
+      "id": "s19_middle_shops",
+      "year": 1919,
+      "sheet": 1048,
+      "source_id": "M19S",
+      "pixel_ring": [
+        [
+          1867,
+          789
+        ],
+        [
+          2245,
+          791
+        ],
+        [
+          2245,
+          1240
+        ],
+        [
+          1868,
+          1240
+        ],
+        [
+          1867,
+          789
+        ]
+      ],
+      "source_labels": [
+        "S.",
+        "6760-6756"
+      ],
+      "notes": "Outer envelope only; internal light-well voids not represented as occupied floor.",
+      "target_status_recommended": "comparison_only",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    },
+    {
+      "id": "s19_stores_6754",
+      "year": 1919,
+      "sheet": 1048,
+      "source_id": "M19S",
+      "pixel_ring": [
+        [
+          2245,
+          791
+        ],
+        [
+          2597,
+          790
+        ],
+        [
+          2596,
+          1207
+        ],
+        [
+          2245,
+          1207
+        ],
+        [
+          2245,
+          791
+        ]
+      ],
+      "source_labels": [
+        "S.",
+        "6754-6750"
+      ],
+      "notes": "Source-state outline, datecontinuity unresolved.",
+      "target_status_recommended": "comparison_only",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    },
+    {
+      "id": "s19_golden_hotel_envelope",
+      "year": 1919,
+      "sheet": 1048,
+      "source_id": "M19S",
+      "pixel_ring": [
+        [
+          2744,
+          791
+        ],
+        [
+          3231,
+          790
+        ],
+        [
+          3231,
+          1598
+        ],
+        [
+          2742,
+          1598
+        ],
+        [
+          2744,
+          791
+        ]
+      ],
+      "source_labels": [
+        "HOTEL GLIDDEN",
+        "S."
+      ],
+      "notes": "Outer envelope only; courtyard/light-well voids not digitized. Comparison, not a solid1939 extrusion. Transcription corrected after enlarged native-source inspection: HOTEL GLIDDEN, 70 ROOMS. The legacy golden ID is retained for traceability and is not a tenant label.",
+      "target_status_recommended": "comparison_only",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    },
+    {
+      "id": "s19_christie_site_repair",
+      "year": 1919,
+      "sheet": 1048,
+      "source_id": "M19S",
+      "pixel_ring": [
+        [
+          3231,
+          790
+        ],
+        [
+          3477,
+          790
+        ],
+        [
+          3476,
+          1624
+        ],
+        [
+          3231,
+          1620
+        ],
+        [
+          3231,
+          790
+        ]
+      ],
+      "source_labels": [
+        "ELEC. MOTOR CO.",
+        "REPAIR SHOP",
+        "ROOMS"
+      ],
+      "notes": "Earlier Christie site; hotel construction postdates this state.",
+      "target_status_recommended": "comparison_only",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    },
+    {
+      "id": "s50_bank_southeast",
+      "year": 1950,
+      "sheet": 1048,
+      "source_id": "M50S",
+      "pixel_ring": [
+        [
+          832,
+          805
+        ],
+        [
+          1181,
+          798
+        ],
+        [
+          1179,
+          1277
+        ],
+        [
+          813,
+          1280
+        ],
+        [
+          832,
+          805
+        ]
+      ],
+      "source_labels": [
+        "BANK",
+        "6782/6780",
+        "1",
+        "18 feet annotation"
+      ],
+      "notes": "1935 low-bank identity corroborated byP01;1950shell transferred provisionally, full1939extent not established.",
+      "target_status_recommended": "inferred_for_1939",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    },
+    {
+      "id": "s50_west_shops",
+      "year": 1950,
+      "sheet": 1048,
+      "source_id": "M50S",
+      "pixel_ring": [
+        [
+          1181,
+          798
+        ],
+        [
+          1580,
+          790
+        ],
+        [
+          1569,
+          1248
+        ],
+        [
+          1179,
+          1243
+        ],
+        [
+          1181,
+          798
+        ]
+      ],
+      "source_labels": [
+        "REST.",
+        "S.",
+        "6776-6768"
+      ],
+      "notes": "Revised shops; no individual1939 tenancy/roofstate asserted.",
+      "target_status_recommended": "comparison_only",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    },
+    {
+      "id": "s50_hollywood_theatre",
+      "year": 1950,
+      "sheet": 1048,
+      "source_id": "M50S",
+      "pixel_ring": [
+        [
+          1580,
+          790
+        ],
+        [
+          1861,
+          789
+        ],
+        [
+          1861,
+          1676
+        ],
+        [
+          1569,
+          1670
+        ],
+        [
+          1580,
+          790
+        ]
+      ],
+      "source_labels": [
+        "MOVING PICTURES",
+        "6764",
+        "22 feet annotation"
+      ],
+      "notes": "Theatre identity pre1939 corroboratedP01,H03;sourceaddress6764 vsinventory6766. Rear extends beyond1919outline and timing is unresolved. EntireXY provisional.",
+      "target_status_recommended": "inferred_for_1939",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    },
+    {
+      "id": "s50_middle_shops",
+      "year": 1950,
+      "sheet": 1048,
+      "source_id": "M50S",
+      "pixel_ring": [
+        [
+          1861,
+          789
+        ],
+        [
+          2245,
+          779
+        ],
+        [
+          2243,
+          1235
+        ],
+        [
+          1861,
+          1230
+        ],
+        [
+          1861,
+          789
+        ]
+      ],
+      "source_labels": [
+        "S.",
+        "REST.",
+        "6762-6756"
+      ],
+      "notes": "Outer envelope; open light-well recesses omitted from grossoutline; no solidcandidate.",
+      "target_status_recommended": "comparison_only",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    },
+    {
+      "id": "s50_stores_6754",
+      "year": 1950,
+      "sheet": 1048,
+      "source_id": "M50S",
+      "pixel_ring": [
+        [
+          2245,
+          779
+        ],
+        [
+          2592,
+          773
+        ],
+        [
+          2589,
+          1210
+        ],
+        [
+          2243,
+          1205
+        ],
+        [
+          2245,
+          779
+        ]
+      ],
+      "source_labels": [
+        "S.",
+        "6754-6750"
+      ],
+      "notes": "Revised source-state retail envelope only.",
+      "target_status_recommended": "comparison_only",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    },
+    {
+      "id": "s50_millers_envelope",
+      "year": 1950,
+      "sheet": 1048,
+      "source_id": "M50S",
+      "pixel_ring": [
+        [
+          2592,
+          773
+        ],
+        [
+          2756,
+          773
+        ],
+        [
+          2750,
+          1585
+        ],
+        [
+          2590,
+          1580
+        ],
+        [
+          2592,
+          773
+        ]
+      ],
+      "source_labels": [
+        "2",
+        "6740"
+      ],
+      "notes": "1933remodel at6740 documentedP01;groundshell/datecontinuity provisional; rear relationship to hotel unresolved.",
+      "target_status_recommended": "inferred_for_1939",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    },
+    {
+      "id": "s50_hotel_golden_envelope",
+      "year": 1950,
+      "sheet": 1048,
+      "source_id": "M50S",
+      "pixel_ring": [
+        [
+          2756,
+          773
+        ],
+        [
+          3220,
+          781
+        ],
+        [
+          3210,
+          1589
+        ],
+        [
+          2750,
+          1585
+        ],
+        [
+          2756,
+          773
+        ]
+      ],
+      "source_labels": [
+        "O.",
+        "S.",
+        "6738-6728"
+      ],
+      "notes": "Grossouterenvelope with untracedlight-wells. Comparisononly; not included in1939solidscene.",
+      "target_status_recommended": "comparison_only",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    },
+    {
+      "id": "s50_christie_hotel",
+      "year": 1950,
+      "sheet": 1048,
+      "source_id": "M50S",
+      "pixel_ring": [
+        [
+          3220,
+          781
+        ],
+        [
+          3453,
+          781
+        ],
+        [
+          3468,
+          1608
+        ],
+        [
+          3210,
+          1606
+        ],
+        [
+          3220,
+          781
+        ]
+      ],
+      "source_labels": [
+        "HOLLYWOOD DRAKE HOTEL",
+        "9B",
+        "1924",
+        "6724"
+      ],
+      "notes": "Use targetnameChristie from1937H01/PHWIDEN;Drakeexcluded. Nine-story/basementmapnotation vsinventoryeightstories unresolved. Literal1924labelnot assumeddate. Footprint/date/metricheightprovisional.",
+      "target_status_recommended": "inferred_for_1939",
+      "tracing_tolerance_px": 10,
+      "height_adopted": false
+    }
+  ]
+}

@@ -1,0 +1,351 @@
+{
+  "source_state_polygons": 35,
+  "candidate_building_shells": 7,
+  "scene_visible_features": 20,
+  "scene_hidden_comparison_features": 13,
+  "base_scene_sha256": "3f0223cb4fd44730641f72b3aa261616ea9e9a13b66474b5b305151225a77555",
+  "coordinate_origin_utm": [
+    376517.51049308735,
+    3774224.055582638
+  ],
+  "rasters": [
+    {
+      "file": "examples/highland_sanborn_review/rasters/1919_1019.tif",
+      "resolution_m": 0.2,
+      "sha256": "c7075b0983da8f3c326ba65d93d45cbd39c74eac4ae6e66bb1b014c0993aa864"
+    },
+    {
+      "file": "examples/highland_sanborn_review/rasters/1919_1048.tif",
+      "resolution_m": 0.2,
+      "sha256": "8d08fa20476591c7a0c22eafa3faa2ce4a5417695c8ddbbe9fecfeff9b0faf27"
+    },
+    {
+      "file": "examples/highland_sanborn_review/rasters/1950_1019.tif",
+      "resolution_m": 0.2,
+      "sha256": "1ce908d8ae20093ca2f83d36f382405af1038a9302ed826e3e1974dfb0893324"
+    },
+    {
+      "file": "examples/highland_sanborn_review/rasters/1950_1048.tif",
+      "resolution_m": 0.2,
+      "sha256": "c837ca1b8f6daf3ebb7cfb703852f7eca18a3e88cc79347191dc8b06b5c41a41"
+    }
+  ],
+  "dimensions": [
+    {
+      "feature_id": "n19_corner_bank_stores",
+      "source_sheet": "1919_1019",
+      "area_m2": 419.1355197513476,
+      "envelope_short_m": 15.063746224157512,
+      "envelope_long_m": 27.91222322068643,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n19_store_6771",
+      "source_sheet": "1919_1019",
+      "area_m2": 29.807149802800268,
+      "envelope_short_m": 4.016940011642873,
+      "envelope_long_m": 7.699302310764324,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n19_office_6767",
+      "source_sheet": "1919_1019",
+      "area_m2": 22.030644478159957,
+      "envelope_short_m": 4.651491698343307,
+      "envelope_long_m": 4.905234346806537,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n19_offices_6763",
+      "source_sheet": "1919_1019",
+      "area_m2": 114.10000789049082,
+      "envelope_short_m": 9.196678448468447,
+      "envelope_long_m": 12.55091746558901,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n19_mccadden_west_stores",
+      "source_sheet": "1919_1019",
+      "area_m2": 70.53764167637564,
+      "envelope_short_m": 8.139760742895305,
+      "envelope_long_m": 8.8592841931968,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n19_mccadden_east_apartments",
+      "source_sheet": "1919_1019",
+      "area_m2": 513.6172721711919,
+      "envelope_short_m": 13.943193373386748,
+      "envelope_long_m": 40.222562896087766,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n19_store_6731",
+      "source_sheet": "1919_1019",
+      "area_m2": 103.19617676595226,
+      "envelope_short_m": 5.484434522804804,
+      "envelope_long_m": 18.921803585719317,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n19_printing_store_row",
+      "source_sheet": "1919_1019",
+      "area_m2": 201.3529551010579,
+      "envelope_short_m": 7.9621679548872635,
+      "envelope_long_m": 25.476344784721732,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n50_bank_ground",
+      "source_sheet": "1950_1019",
+      "area_m2": 761.927762793377,
+      "envelope_short_m": 22.75104431982618,
+      "envelope_long_m": 34.1613710122183,
+      "position_allowance_m": 10.0,
+      "target_status": "candidate_inferred_for_1939"
+    },
+    {
+      "feature_id": "n50_intermediate_factory_stores",
+      "source_sheet": "1950_1019",
+      "area_m2": 1513.0951021499932,
+      "envelope_short_m": 25.310880406934302,
+      "envelope_long_m": 60.36238937545568,
+      "position_allowance_m": 10.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n50_toberman_west",
+      "source_sheet": "1950_1019",
+      "area_m2": 860.6760734338313,
+      "envelope_short_m": 23.587440162198618,
+      "envelope_long_m": 36.905108934268355,
+      "position_allowance_m": 10.0,
+      "target_status": "candidate_inferred_for_1939"
+    },
+    {
+      "feature_id": "n50_toberman_east",
+      "source_sheet": "1950_1019",
+      "area_m2": 876.8371139438823,
+      "envelope_short_m": 23.951676289201714,
+      "envelope_long_m": 37.26265225652605,
+      "position_allowance_m": 10.0,
+      "target_status": "candidate_inferred_for_1939"
+    },
+    {
+      "feature_id": "n50_mccadden_east_corner",
+      "source_sheet": "1950_1019",
+      "area_m2": 459.6414856715128,
+      "envelope_short_m": 12.558131151949055,
+      "envelope_long_m": 39.94599813502282,
+      "position_allowance_m": 10.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n50_store_6743",
+      "source_sheet": "1950_1019",
+      "area_m2": 296.01503160223365,
+      "envelope_short_m": 7.584709441114683,
+      "envelope_long_m": 39.753717462997884,
+      "position_allowance_m": 10.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n50_stores_6739_35",
+      "source_sheet": "1950_1019",
+      "area_m2": 212.51224124571308,
+      "envelope_short_m": 11.714437115821056,
+      "envelope_long_m": 18.519859166815877,
+      "position_allowance_m": 10.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n50_stores_6733_31",
+      "source_sheet": "1950_1019",
+      "area_m2": 211.16820858232677,
+      "envelope_short_m": 8.57670853950549,
+      "envelope_long_m": 25.240340289194137,
+      "position_allowance_m": 10.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n50_store_6727",
+      "source_sheet": "1950_1019",
+      "area_m2": 78.27765933424234,
+      "envelope_short_m": 4.549170779238921,
+      "envelope_long_m": 17.330817183014005,
+      "position_allowance_m": 10.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n50_frontage_6725_21",
+      "source_sheet": "1950_1019",
+      "area_m2": 304.83830674830824,
+      "envelope_short_m": 12.917841929127462,
+      "envelope_long_m": 24.904798892326653,
+      "position_allowance_m": 10.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n50_frontage_6719_17",
+      "source_sheet": "1950_1019",
+      "area_m2": 241.02532281167805,
+      "envelope_short_m": 10.252474337932654,
+      "envelope_long_m": 23.728452779352665,
+      "position_allowance_m": 10.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "n50_frontage_6715_01",
+      "source_sheet": "1950_1019",
+      "area_m2": 990.3425767235458,
+      "envelope_short_m": 32.51392500460497,
+      "envelope_long_m": 36.148125239182264,
+      "position_allowance_m": 10.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "s19_corner_apartments",
+      "source_sheet": "1919_1048",
+      "area_m2": 511.3276055129245,
+      "envelope_short_m": 21.980696694052313,
+      "envelope_long_m": 23.526631539687514,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "s19_west_shops",
+      "source_sheet": "1919_1048",
+      "area_m2": 519.1978481477126,
+      "envelope_short_m": 21.82799409131985,
+      "envelope_long_m": 24.103030578698963,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "s19_hollywood_theatre",
+      "source_sheet": "1919_1048",
+      "area_m2": 567.0194284804165,
+      "envelope_short_m": 14.380769134266302,
+      "envelope_long_m": 39.560467866715044,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "s19_middle_shops",
+      "source_sheet": "1919_1048",
+      "area_m2": 457.156277352944,
+      "envelope_short_m": 19.413748798309825,
+      "envelope_long_m": 23.631448186468333,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "s19_stores_6754",
+      "source_sheet": "1919_1048",
+      "area_m2": 393.9817360844463,
+      "envelope_short_m": 18.078528643934987,
+      "envelope_long_m": 21.91340481908992,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "s19_golden_hotel_envelope",
+      "source_sheet": "1919_1048",
+      "area_m2": 1060.4697825573385,
+      "envelope_short_m": 25.11477416730486,
+      "envelope_long_m": 42.42575122602284,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "s19_christie_site_repair",
+      "source_sheet": "1919_1048",
+      "area_m2": 549.6844420079142,
+      "envelope_short_m": 12.634365493489895,
+      "envelope_long_m": 43.70027979789302,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "s50_bank_southeast",
+      "source_sheet": "1950_1048",
+      "area_m2": 463.5136764422059,
+      "envelope_short_m": 19.00113516044803,
+      "envelope_long_m": 25.281533082947135,
+      "position_allowance_m": 5.0,
+      "target_status": "inferred_for_1939"
+    },
+    {
+      "feature_id": "s50_west_shops",
+      "source_sheet": "1950_1048",
+      "area_m2": 484.26473306585103,
+      "envelope_short_m": 20.70707737415796,
+      "envelope_long_m": 23.99046838656068,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "s50_hollywood_theatre",
+      "source_sheet": "1950_1048",
+      "area_m2": 688.2664892598987,
+      "envelope_short_m": 15.159892850206234,
+      "envelope_long_m": 46.452831730712205,
+      "position_allowance_m": 5.0,
+      "target_status": "inferred_for_1939"
+    },
+    {
+      "feature_id": "s50_middle_shops",
+      "source_sheet": "1950_1048",
+      "area_m2": 467.0428786817938,
+      "envelope_short_m": 19.934013499645516,
+      "envelope_long_m": 23.881058134604245,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "s50_stores_6754",
+      "source_sheet": "1950_1048",
+      "area_m2": 406.52032299060374,
+      "envelope_short_m": 18.013053296832368,
+      "envelope_long_m": 22.886209887452424,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "s50_millers_envelope",
+      "source_sheet": "1950_1048",
+      "area_m2": 356.5880929864943,
+      "envelope_short_m": 8.514362583635375,
+      "envelope_long_m": 42.52551585296169,
+      "position_allowance_m": 5.0,
+      "target_status": "inferred_for_1939"
+    },
+    {
+      "feature_id": "s50_hotel_golden_envelope",
+      "source_sheet": "1950_1048",
+      "area_m2": 1017.6174609493464,
+      "envelope_short_m": 24.093371324473992,
+      "envelope_long_m": 42.52524928515777,
+      "position_allowance_m": 5.0,
+      "target_status": "comparison_only"
+    },
+    {
+      "feature_id": "s50_christie_hotel",
+      "source_sheet": "1950_1048",
+      "area_m2": 551.3508436242118,
+      "envelope_short_m": 13.395358150009997,
+      "envelope_long_m": 43.302370542194694,
+      "position_allowance_m": 5.0,
+      "target_status": "inferred_for_1939"
+    }
+  ],
+  "limits": "All source XY placements are provisional; Z and curb division are unmeasured. The main northern 1950 transform has 7.3 m RMS check error; its inset is excluded. Review allowances are not guaranteed bounds. Unreal was not executed."
+}

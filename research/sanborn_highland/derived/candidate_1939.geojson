@@ -1,0 +1,373 @@
+{
+  "type": "FeatureCollection",
+  "name": "candidate_1939",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32611"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "n50_bank_ground",
+        "label": "First National Bank: provisional ground envelope",
+        "source_id": "M50N",
+        "source_sheet": "1950_1019",
+        "source_date": "1950-11 revised state",
+        "target_date": "1939-01",
+        "target_status": "inferred_for_1939",
+        "xy_status": "map_derived_provisional",
+        "height_status": "invented_placeholder",
+        "transform_id": "1950_1019_mapsnap_projected",
+        "position_allowance_m": 10.0,
+        "trace_tolerance_px": 8,
+        "area_m2": 761.927762793377,
+        "envelope_short_m": 22.75104431982618,
+        "envelope_long_m": 34.1613710122183,
+        "notes": "Ground outer shell only, including southwest chamfer. Internal octagonal/tower divisions and stepped elevations are not adopted as separate upper geometry. JAN.1938 is a local construction/fire-equipment annotation, not a whole-sheet date.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_059/",
+        "review_height_m": 24.0,
+        "corroborating_sources": "H01;P01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376531.6030928617,
+              3774272.3519190596
+            ],
+            [
+              376553.8756025555,
+              3774271.903918954
+            ],
+            [
+              376553.14682986465,
+              3774237.774106736
+            ],
+            [
+              376534.53411781247,
+              3774238.1477589556
+            ],
+            [
+              376530.477992708,
+              3774241.866898102
+            ],
+            [
+              376531.6030928617,
+              3774272.3519190596
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "n50_toberman_west",
+        "label": "Western commercial group: provisional",
+        "source_id": "M50N",
+        "source_sheet": "1950_1019",
+        "source_date": "1950-11 revised state",
+        "target_date": "1939-01",
+        "target_status": "inferred_for_1939",
+        "xy_status": "map_derived_provisional",
+        "height_status": "invented_placeholder",
+        "transform_id": "1950_1019_mapsnap_projected",
+        "position_allowance_m": 10.0,
+        "trace_tolerance_px": 8,
+        "area_m2": 860.6760734338313,
+        "envelope_short_m": 23.587440162198618,
+        "envelope_long_m": 36.905108934268355,
+        "notes": "West component of continuous commercial frontage; source prints1912. Label is transcribed without resolving its discrepancy with the earlier sheet or treating all later partitions as original.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_059/",
+        "review_height_m": 8.0,
+        "corroborating_sources": "H01;P01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376580.18584815424,
+              3774273.35655585
+            ],
+            [
+              376603.4515028159,
+              3774272.850466566
+            ],
+            [
+              376603.0724199652,
+              3774236.0127581106
+            ],
+            [
+              376579.494296945,
+              3774236.7288882337
+            ],
+            [
+              376580.18584815424,
+              3774273.35655585
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "n50_toberman_east",
+        "label": "Toberman commercial group: provisional",
+        "source_id": "M50N",
+        "source_sheet": "1950_1019",
+        "source_date": "1950-11 revised state",
+        "target_date": "1939-01",
+        "target_status": "inferred_for_1939",
+        "xy_status": "map_derived_provisional",
+        "height_status": "invented_placeholder",
+        "transform_id": "1950_1019_mapsnap_projected",
+        "position_allowance_m": 10.0,
+        "trace_tolerance_px": 8,
+        "area_m2": 876.8371139438823,
+        "envelope_short_m": 23.951676289201714,
+        "envelope_long_m": 37.26265225652605,
+        "notes": "Eastern named Toberman outer shell. Four-story map annotation is not converted to a metric height. Modern later upper additions must not be carried into1939.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_059/",
+        "review_height_m": 8.0,
+        "corroborating_sources": "H01;P01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376603.4515028159,
+              3774272.850466566
+            ],
+            [
+              376627.39657860145,
+              3774272.2882008934
+            ],
+            [
+              376626.4398243992,
+              3774235.037743118
+            ],
+            [
+              376603.0724199652,
+              3774236.0127581106
+            ],
+            [
+              376603.4515028159,
+              3774272.850466566
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "s50_bank_southeast",
+        "label": "Bank of America: low 1935 conversion",
+        "source_id": "M50S",
+        "source_sheet": "1950_1048",
+        "source_date": "1950-11 revised state",
+        "target_date": "1939-01",
+        "target_status": "inferred_for_1939",
+        "xy_status": "map_derived_provisional",
+        "height_status": "invented_placeholder",
+        "transform_id": "1950_1048_independent_affine",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 10,
+        "area_m2": 463.5136764422059,
+        "envelope_short_m": 19.00113516044803,
+        "envelope_long_m": 25.281533082947135,
+        "notes": "1935 low-bank identity corroborated byP01;1950shell transferred provisionally, full1939extent not established.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_059/",
+        "review_height_m": 5.5,
+        "corroborating_sources": "P01;H01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376530.67360676464,
+              3774208.9444480725
+            ],
+            [
+              376548.7944391517,
+              3774209.164391149
+            ],
+            [
+              376548.54012846475,
+              3774184.0801063124
+            ],
+            [
+              376529.5379831557,
+              3774184.076785546
+            ],
+            [
+              376530.67360676464,
+              3774208.9444480725
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "s50_hollywood_theatre",
+        "label": "Hollywood Theatre: rear extent unresolved",
+        "source_id": "M50S",
+        "source_sheet": "1950_1048",
+        "source_date": "1950-11 revised state",
+        "target_date": "1939-01",
+        "target_status": "inferred_for_1939",
+        "xy_status": "map_derived_provisional",
+        "height_status": "invented_placeholder",
+        "transform_id": "1950_1048_independent_affine",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 10,
+        "area_m2": 688.2664892598987,
+        "envelope_short_m": 15.159892850206234,
+        "envelope_long_m": 46.452831730712205,
+        "notes": "Theatre identity pre1939 corroboratedP01,H03;sourceaddress6764 vsinventory6766. Rear extends beyond1919outline and timing is unresolved. EntireXY provisional.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_059/",
+        "review_height_m": 7.0,
+        "corroborating_sources": "P01;H03"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376569.51137843047,
+              3774209.415694638
+            ],
+            [
+              376584.10004777793,
+              3774209.3499917686
+            ],
+            [
+              376583.82139464025,
+              3774162.8979958133
+            ],
+            [
+              376568.66384995665,
+              3774163.334909213
+            ],
+            [
+              376569.51137843047,
+              3774209.415694638
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "s50_millers_envelope",
+        "label": "6740 commercial shell: provisional",
+        "source_id": "M50S",
+        "source_sheet": "1950_1048",
+        "source_date": "1950-11 revised state",
+        "target_date": "1939-01",
+        "target_status": "inferred_for_1939",
+        "xy_status": "map_derived_provisional",
+        "height_status": "invented_placeholder",
+        "transform_id": "1950_1048_independent_affine",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 10,
+        "area_m2": 356.5880929864943,
+        "envelope_short_m": 8.514362583635375,
+        "envelope_long_m": 42.52551585296169,
+        "notes": "1933remodel at6740 documentedP01;groundshell/datecontinuity provisional; rear relationship to hotel unresolved.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_059/",
+        "review_height_m": 9.0,
+        "corroborating_sources": "P01"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376622.05556406477,
+              3774209.880751301
+            ],
+            [
+              376630.5697642498,
+              3774209.8118405724
+            ],
+            [
+              376630.0031774099,
+              3774167.290099334
+            ],
+            [
+              376621.6982114058,
+              3774167.619178219
+            ],
+            [
+              376622.05556406477,
+              3774209.880751301
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "s50_christie_hotel",
+        "label": "Hotel Christie: provisional shell",
+        "source_id": "M50S",
+        "source_sheet": "1950_1048",
+        "source_date": "1950-11 revised state",
+        "target_date": "1939-01",
+        "target_status": "inferred_for_1939",
+        "xy_status": "map_derived_provisional",
+        "height_status": "invented_placeholder",
+        "transform_id": "1950_1048_independent_affine",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 10,
+        "area_m2": 551.3508436242118,
+        "envelope_short_m": 13.395358150009997,
+        "envelope_long_m": 43.302370542194694,
+        "notes": "Use targetnameChristie from1937H01/PHWIDEN;Drakeexcluded. Nine-story/basementmapnotation vsinventoryeightstories unresolved. Literal1924labelnot assumeddate. Footprint/date/metricheightprovisional.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_059/",
+        "review_height_m": 30.0,
+        "corroborating_sources": "P01;H01;PHWIDEN"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376654.656207652,
+              3774209.197915383
+            ],
+            [
+              376666.75260181737,
+              3774209.100011726
+            ],
+            [
+              376667.2715356427,
+              3774165.783899834
+            ],
+            [
+              376653.8778734124,
+              3774165.9970477377
+            ],
+            [
+              376654.656207652,
+              3774209.197915383
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "schema_version": "1.0",
+  "prepared_date": "2026-12-12",
+  "path_base": "repository_root",
+  "scope": "All files retained directly under research/sanborn_highland/raw, and seven reference data files (excluding documentation). Raw scans, full downloaded MapSnap AnnotationPages, extracted sheet annotations, source metadata, and modern reference derivations are distinguished. Analysis outputs, reports, rendered comparisons and code are not raw inputs and are not inventoried here.",
+  "retrieval_date_basis": "Acquisition records report the primary map downloads on 2026-12-12 UTC. City/County and manual reference work records the date 2026-12-12. No unsupported retrieval timestamps are invented.",
+  "pixel_convention": "Stored image observations use native downloaded JPEG coordinates: upper-left origin, x right, y down. Source files are not resized. Native-pixel traces and annotation-declared resource coordinates are separate frames.",
+  "extent_normalization_assumption": "Analysis maps the annotation-declared full resource extent to the current native JPEG full extent using independent width and height ratios. MapSnap declarations are 2-3 px larger. A historical resize lineage and exact browser-rendering equivalence have not been established.",
+  "projection_convention": "Original annotation GCPs are interpreted in Allmaps default internal EPSG:3857 with image-y reflection as required; residuals and adopted geometry use EPSG:32611 metres. Stored City and County source coordinates are EPSG:4326.",
+  "mask_note": "Source selector polygons are retained in extracted annotations and applied to review rasters. Some checks lie on the same principal map just outside a mask edge; see control_method_audit.md. The separate northern 1950 inset is excluded from the principal-panel transform.",
+  "missing_metadata": [
+    {
+      "expected_source_url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-1048/info.json",
+      "requested_for": "1950_1048",
+      "status": "HTTP 525 reported by acquisition operator; no info.json file retained. Direct JPEG request succeeded; size is measured from the retained JPEG."
+    }
+  ],
+  "unbundled_upstream_responses": [
+    {
+      "dataset": "Complete County target-area parcel response used for the bank subset",
+      "source_url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0/query?f=geojson&geometry=-118.3391%2C34.1004%2C-118.3358%2C34.1034&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outSR=4326&returnGeometry=true&outFields=OBJECTID%2CAIN%2CSitusAddress%2CYearBuilt1%2CAssr_Map%2CSpatialChangeDate",
+      "feature_count": 175,
+      "size_bytes": 128882,
+      "sha256": "342b52474d89f3fa7cef20d0a6070d90341cd613a8d929549541ec9e22201f61",
+      "retained_in_package": false,
+      "reason": "Only the two selected bank parcel features are required and retained. No incomplete broad exploratory response is packaged."
+    }
+  ],
+  "entries": [
+    {
+      "path": "research/sanborn_highland/raw/1919_1019.info.json",
+      "size_bytes": 1424,
+      "sha256": "8457169bffe48c17b0d49433d296cddd5f96ebfdcde8cfaa99102d8637f94688",
+      "kind": "downloaded_iiif_image_service_metadata",
+      "source_urls": [
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656191910:00656_10_1919-1019/info.json",
+          "relation": "exact_download_url"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "declared_size_px": [
+        5709,
+        8149
+      ],
+      "matches_native_jpeg_size": true
+    },
+    {
+      "path": "research/sanborn_highland/raw/1919_1019.jpg",
+      "size_bytes": 3155982,
+      "sha256": "d6a0cf199d7ccf2f0f36b88916c7b9415793daa742f0ff517d14e5e137a1c72f",
+      "kind": "downloaded_native_jpeg",
+      "source_urls": [
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656191910:00656_10_1919-1019/full/full/0/default.jpg",
+          "relation": "exact_download_url_confirmed_by_acquisition_operator"
+        },
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656191910:00656_10_1919-1019/info.json",
+          "relation": "image_service_info_url"
+        },
+        {
+          "url": "https://www.loc.gov/item/sanborn00656_021/",
+          "relation": "loc_catalog_record"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "native_size_px": [
+        5709,
+        8149
+      ],
+      "annotation_resource_size_px": [
+        5712,
+        8152
+      ],
+      "notes": "Direct full/full JPEG request; raw file is retained without georeferencing or resizing. Extent normalization is an analysis assumption, not an alteration of this file."
+    },
+    {
+      "path": "research/sanborn_highland/raw/1919_1019_annotation.json",
+      "size_bytes": 2962,
+      "sha256": "f37f4436c8733cbd21b80d9f7da786e6d768cf2db63f5df83b133a34e3af21b6",
+      "kind": "extracted_mapsnap_annotation",
+      "source_urls": [
+        {
+          "url": "https://data.mapsnap.org/runs/v1.3/iiif/loc/sanborn00656_021.main.iiif.json",
+          "relation": "downloaded_parent_annotation_page"
+        },
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656191910:00656_10_1919-1019/georef",
+          "relation": "annotation_identifier_not_claimed_as_download_endpoint"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "derived_from": [
+        "research/sanborn_highland/raw/mapsnap_021.json"
+      ],
+      "extraction": "items[18] selected by exact annotation id",
+      "data_equality_with_parent_verified": true,
+      "transformation": {
+        "type": "polynomial",
+        "options": {
+          "order": 1
+        }
+      },
+      "gcp_count": 4,
+      "native_jpeg": "research/sanborn_highland/raw/1919_1019.jpg",
+      "source_mask": {
+        "type": "SvgSelector",
+        "value": "<svg><polygon points=\"-0.0,7784.4 -0.0,2375.3 -0.0,2371.9 -0.0,1827.7 1160.2,0.0 4569.3,137.0 4613.6,136.3 5712.0,132.9 5712.0,7764.5 -0.0,7784.4\" /></svg>"
+      }
+    },
+    {
+      "path": "research/sanborn_highland/raw/1919_1048.info.json",
+      "size_bytes": 1424,
+      "sha256": "13d6a8317f8b6d4e0d352cdefb437f2830196d7e83197c64f8f7e6604254a1cd",
+      "kind": "downloaded_iiif_image_service_metadata",
+      "source_urls": [
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656191910:00656_10_1919-1048/info.json",
+          "relation": "exact_download_url"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "declared_size_px": [
+        5685,
+        8150
+      ],
+      "matches_native_jpeg_size": true
+    },
+    {
+      "path": "research/sanborn_highland/raw/1919_1048.jpg",
+      "size_bytes": 3255606,
+      "sha256": "da58ed5a06133051ddc8848ffb237ec36f3d3f493f2afcefa64e2adf7a5bf492",
+      "kind": "downloaded_native_jpeg",
+      "source_urls": [
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656191910:00656_10_1919-1048/full/full/0/default.jpg",
+          "relation": "exact_download_url_confirmed_by_acquisition_operator"
+        },
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656191910:00656_10_1919-1048/info.json",
+          "relation": "image_service_info_url"
+        },
+        {
+          "url": "https://www.loc.gov/item/sanborn00656_021/",
+          "relation": "loc_catalog_record"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "native_size_px": [
+        5685,
+        8150
+      ],
+      "annotation_resource_size_px": [
+        5688,
+        8152
+      ],
+      "notes": "Direct full/full JPEG request; raw file is retained without georeferencing or resizing. Extent normalization is an analysis assumption, not an alteration of this file."
+    },
+    {
+      "path": "research/sanborn_highland/raw/1919_1048_annotation.json",
+      "size_bytes": 2933,
+      "sha256": "c6664803a9bb2936f303ebcd8d352981bd9cd0ace35e3795a42ad0bab2643a4e",
+      "kind": "extracted_mapsnap_annotation",
+      "source_urls": [
+        {
+          "url": "https://data.mapsnap.org/runs/v1.3/iiif/loc/sanborn00656_021.main.iiif.json",
+          "relation": "downloaded_parent_annotation_page"
+        },
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656191910:00656_10_1919-1048/georef",
+          "relation": "annotation_identifier_not_claimed_as_download_endpoint"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "derived_from": [
+        "research/sanborn_highland/raw/mapsnap_021.json"
+      ],
+      "extraction": "items[47] selected by exact annotation id",
+      "data_equality_with_parent_verified": true,
+      "transformation": {
+        "type": "polynomial",
+        "options": {
+          "order": 1
+        }
+      },
+      "gcp_count": 4,
+      "native_jpeg": "research/sanborn_highland/raw/1919_1048.jpg",
+      "source_mask": {
+        "type": "SvgSelector",
+        "value": "<svg><polygon points=\"4720.1,8018.8 -0.0,8007.5 -0.0,478.7 5090.8,497.0 5076.9,4414.1 4736.3,4406.3 4720.1,8018.8\" /></svg>"
+      }
+    },
+    {
+      "path": "research/sanborn_highland/raw/1950_1019.info.json",
+      "size_bytes": 1424,
+      "sha256": "fffb35dea4e05a22dbcc800e2b1400d5e5ea3dcbc2aa263f9773fc7bdfd6b82f",
+      "kind": "downloaded_iiif_image_service_metadata",
+      "source_urls": [
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-1019/info.json",
+          "relation": "exact_download_url"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "declared_size_px": [
+        5653,
+        8150
+      ],
+      "matches_native_jpeg_size": true
+    },
+    {
+      "path": "research/sanborn_highland/raw/1950_1019.jpg",
+      "size_bytes": 4268509,
+      "sha256": "1f1266ea77d9f47e1b726dce61023901b18039372cf8e28964c4c36e6783989b",
+      "kind": "downloaded_native_jpeg",
+      "source_urls": [
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-1019/full/full/0/default.jpg",
+          "relation": "exact_download_url_confirmed_by_acquisition_operator"
+        },
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-1019/info.json",
+          "relation": "image_service_info_url"
+        },
+        {
+          "url": "https://www.loc.gov/item/sanborn00656_059/",
+          "relation": "loc_catalog_record"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "native_size_px": [
+        5653,
+        8150
+      ],
+      "annotation_resource_size_px": [
+        5656,
+        8152
+      ],
+      "notes": "Direct full/full JPEG request; raw file is retained without georeferencing or resizing. Extent normalization is an analysis assumption, not an alteration of this file."
+    },
+    {
+      "path": "research/sanborn_highland/raw/1950_1019_annotation.json",
+      "size_bytes": 2502,
+      "sha256": "74d95a161737c9b6af63dede2abbd4300a4a4f0f425d08c75909c64532c60825",
+      "kind": "extracted_mapsnap_annotation",
+      "source_urls": [
+        {
+          "url": "https://data.mapsnap.org/runs/v1.3/iiif/loc/sanborn00656_059.main.iiif.json",
+          "relation": "downloaded_parent_annotation_page"
+        },
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-1019__1/georef",
+          "relation": "annotation_identifier_not_claimed_as_download_endpoint"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "derived_from": [
+        "research/sanborn_highland/raw/mapsnap_059.json"
+      ],
+      "extraction": "items[14] selected by exact annotation id",
+      "data_equality_with_parent_verified": true,
+      "transformation": {
+        "type": "helmert"
+      },
+      "gcp_count": 2,
+      "native_jpeg": "research/sanborn_highland/raw/1950_1019.jpg",
+      "source_mask": {
+        "type": "SvgSelector",
+        "value": "<svg><polygon points=\"5084.5,7748.4 5054.9,1591.4 4691.4,0.0 1920.8,0.0 1954.0,1673.6 1383.9,1696.5 1380.9,2136.0 924.5,2514.0 611.7,3310.8 556.0,7752.0 5084.5,7748.4\" /></svg>"
+      }
+    },
+    {
+      "path": "research/sanborn_highland/raw/1950_1048.jpg",
+      "size_bytes": 4556219,
+      "sha256": "3de919d823316d0924a619187649119257774fa0266638c25b9606f361393029",
+      "kind": "downloaded_native_jpeg",
+      "source_urls": [
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-1048/full/full/0/default.jpg",
+          "relation": "exact_download_url_confirmed_by_acquisition_operator"
+        },
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-1048/info.json",
+          "relation": "image_service_info_url"
+        },
+        {
+          "url": "https://www.loc.gov/item/sanborn00656_059/",
+          "relation": "loc_catalog_record"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "native_size_px": [
+        5642,
+        8149
+      ],
+      "annotation_resource_size_px": [
+        5644,
+        8152
+      ],
+      "notes": "Direct full/full JPEG request; raw file is retained without georeferencing or resizing. Extent normalization is an analysis assumption, not an alteration of this file."
+    },
+    {
+      "path": "research/sanborn_highland/raw/1950_1048_annotation.json",
+      "size_bytes": 2904,
+      "sha256": "2b02411cce4231f0797b1563622df1a2afcac3b9c1b12b3d2af99f1944d15d32",
+      "kind": "extracted_mapsnap_annotation",
+      "source_urls": [
+        {
+          "url": "https://data.mapsnap.org/runs/v1.3/iiif/loc/sanborn00656_059.main.iiif.json",
+          "relation": "downloaded_parent_annotation_page"
+        },
+        {
+          "url": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656195010:00656_10_1950-1048/georef",
+          "relation": "annotation_identifier_not_claimed_as_download_endpoint"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "derived_from": [
+        "research/sanborn_highland/raw/mapsnap_059.json"
+      ],
+      "extraction": "items[43] selected by exact annotation id",
+      "data_equality_with_parent_verified": true,
+      "transformation": {
+        "type": "polynomial",
+        "options": {
+          "order": 1
+        }
+      },
+      "gcp_count": 4,
+      "native_jpeg": "research/sanborn_highland/raw/1950_1048.jpg",
+      "source_mask": {
+        "type": "SvgSelector",
+        "value": "<svg><polygon points=\"569.8,8011.7 566.1,503.2 5644.0,501.2 5644.0,8011.2 569.8,8011.7\" /></svg>"
+      }
+    },
+    {
+      "path": "research/sanborn_highland/raw/lapl_widening_36797_metadata.json",
+      "size_bytes": 5914,
+      "sha256": "334d0d910ec0e77efc54f33549ea407caaff7aecc2f184f2464bd51428846734",
+      "kind": "downloaded_lapl_catalog_metadata",
+      "source_urls": [
+        {
+          "url": "https://tessa2.lapl.org/digital/collection/photos/id/36797",
+          "relation": "catalog_record"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "direct_download_url": null,
+      "direct_download_url_status": "Exact metadata API request was not preserved in the records used for this manifest; the catalog source record is identified.",
+      "image_url_embedded_in_metadata": "https://tessa2.lapl.org//iiif/2/photos:36797/full/full/0/default.jpg",
+      "notes": "Catalog metadata only; the referenced photograph is not included by this entry."
+    },
+    {
+      "path": "research/sanborn_highland/raw/lapl_widening_36808_metadata.json",
+      "size_bytes": 5736,
+      "sha256": "49cf616deab0aa8f2254552359b8f43cf48d7af44789662144077e2329344ddf",
+      "kind": "downloaded_lapl_catalog_metadata",
+      "source_urls": [
+        {
+          "url": "https://tessa2.lapl.org/digital/collection/photos/id/36808",
+          "relation": "catalog_record"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "direct_download_url": null,
+      "direct_download_url_status": "Exact metadata API request was not preserved in the records used for this manifest; the catalog source record is identified.",
+      "image_url_embedded_in_metadata": "https://tessa2.lapl.org//iiif/2/photos:36808/full/full/0/default.jpg",
+      "notes": "Catalog metadata only; the referenced photograph is not included by this entry."
+    },
+    {
+      "path": "research/sanborn_highland/raw/mapsnap_021.json",
+      "size_bytes": 182811,
+      "sha256": "0257db2d640ff17dc01e0afa6386a761ce2490397e00137d38561eab276b66f2",
+      "kind": "downloaded_mapsnap_annotation_page",
+      "source_urls": [
+        {
+          "url": "https://data.mapsnap.org/runs/v1.3/iiif/loc/sanborn00656_021.main.iiif.json",
+          "relation": "exact_download_url"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "annotation_count": 98,
+      "label": "Los Angeles, California | 1919 | mapsnap generated fit (2026-09-21)",
+      "rights_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "notes": "Complete downloaded AnnotationPage; contains the published placed-map annotations, not a raster archive of every physical volume sheet."
+    },
+    {
+      "path": "research/sanborn_highland/raw/mapsnap_059.json",
+      "size_bytes": 160998,
+      "sha256": "fbbfd35863a1cc233fe0ee57da6324800b40a043c0ec6ca3683378cc04d06ce1",
+      "kind": "downloaded_mapsnap_annotation_page",
+      "source_urls": [
+        {
+          "url": "https://data.mapsnap.org/runs/v1.3/iiif/loc/sanborn00656_059.main.iiif.json",
+          "relation": "exact_download_url"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "annotation_count": 87,
+      "label": "Los Angeles, California | 1950 | mapsnap generated fit (2026-09-23)",
+      "rights_url": "https://opendatacommons.org/licenses/odbl/1-0/",
+      "notes": "Complete downloaded AnnotationPage; contains the published placed-map annotations, not a raster archive of every physical volume sheet."
+    },
+    {
+      "path": "research/sanborn_highland/raw/mapsnap_california_index.html",
+      "size_bytes": 1564840,
+      "sha256": "0643b217dc79e206c3cdc6a723de041421690f9b1eadc605ba10d683e6db420a",
+      "kind": "downloaded_mapsnap_index_html",
+      "source_urls": [
+        {
+          "url": "https://mapsnap.org/runs/v1.3/states/ca",
+          "relation": "exact_download_url"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12"
+    },
+    {
+      "path": "research/sanborn_highland/reference/bank_parcels.geojson",
+      "size_bytes": 2210,
+      "sha256": "c9d286877f8c582ac3f527768fc7a6d424793b1bc9366998af1ba062a7ddfb10",
+      "kind": "selected_county_parcel_features",
+      "source_urls": [
+        {
+          "url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0/query?f=geojson&geometry=-118.3391%2C34.1004%2C-118.3358%2C34.1034&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outSR=4326&returnGeometry=true&outFields=OBJECTID%2CAIN%2CSitusAddress%2CYearBuilt1%2CAssr_Map%2CSpatialChangeDate",
+          "relation": "exact_upstream_download_query"
+        },
+        {
+          "url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+          "relation": "official_layer"
+        }
+      ],
+      "prepared_date": "2026-12-12",
+      "feature_count": 2,
+      "source_native_crs": "EPSG:3857",
+      "stored_crs": "EPSG:4326",
+      "selection": {
+        "AIN": [
+          "5547011002",
+          "5547012001"
+        ],
+        "OBJECTID": [
+          1328083,
+          1328091
+        ]
+      },
+      "derivation": "Unmodified feature subset of complete 175-feature target-area query; equality against that response verified.",
+      "upstream_response_sha256": "342b52474d89f3fa7cef20d0a6070d90341cd613a8d929549541ec9e22201f61"
+    },
+    {
+      "path": "research/sanborn_highland/reference/bank_property_controls.geojson",
+      "size_bytes": 11994,
+      "sha256": "49a617ec509be2dd79a0ce9d78cb27ecf110f38a6681d0ef24a9ca43fb3e180b",
+      "kind": "derived_county_parcel_vertices",
+      "source_urls": [
+        {
+          "url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0/query?f=geojson&geometry=-118.3391%2C34.1004%2C-118.3358%2C34.1034&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outSR=4326&returnGeometry=true&outFields=OBJECTID%2CAIN%2CSitusAddress%2CYearBuilt1%2CAssr_Map%2CSpatialChangeDate",
+          "relation": "upstream_download_query"
+        },
+        {
+          "url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+          "relation": "official_layer"
+        }
+      ],
+      "prepared_date": "2026-12-12",
+      "feature_count": 10,
+      "derived_from": [
+        "research/sanborn_highland/reference/bank_parcels.geojson"
+      ],
+      "stored_crs": "EPSG:4326",
+      "derivation": "Selected polygon vertices with explicit modern-property-corner interpretation and diagnostic-only historical correspondence status. No MapSnap or City fitting used."
+    },
+    {
+      "path": "research/sanborn_highland/reference/candidate_controls.csv",
+      "size_bytes": 5874,
+      "sha256": "2a633bb30461fe5d85ffc8cd5cef5d2151ec7c26b5cecf2919f71983bbee9f64",
+      "kind": "derived_city_intersection_candidates_csv",
+      "source_urls": [
+        {
+          "url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9/query?f=geojson&geometry=-118.345%2C34.098%2C-118.330%2C34.108&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outSR=4326&returnGeometry=true&outFields=OBJECTID%2CSTNAME%2CSTSFX%2CINT_ID_FROM%2CINT_ID_TO%2CSV_STATUS%2CSTREET_DESIGNATION%2CREMARKS",
+          "relation": "upstream_download_query"
+        },
+        {
+          "url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "relation": "official_layer"
+        }
+      ],
+      "prepared_date": "2026-12-12",
+      "record_count": 56,
+      "derived_from": [
+        "research/sanborn_highland/reference/centerlines.geojson"
+      ],
+      "derivation": "Named intersection coordinates from returned endpoint vertices keyed by INT_ID_FROM/INT_ID_TO; contributing OBJECTID values retained. No MapSnap coordinates used.",
+      "stored_crs": "EPSG:4326"
+    },
+    {
+      "path": "research/sanborn_highland/reference/candidate_controls.geojson",
+      "size_bytes": 45458,
+      "sha256": "afcb10943aeee38874b5245cdcee7fcc44facdc68069b8201c72f19b8a7ffcc4",
+      "kind": "derived_city_intersection_candidates",
+      "source_urls": [
+        {
+          "url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9/query?f=geojson&geometry=-118.345%2C34.098%2C-118.330%2C34.108&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outSR=4326&returnGeometry=true&outFields=OBJECTID%2CSTNAME%2CSTSFX%2CINT_ID_FROM%2CINT_ID_TO%2CSV_STATUS%2CSTREET_DESIGNATION%2CREMARKS",
+          "relation": "upstream_download_query"
+        },
+        {
+          "url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "relation": "official_layer"
+        }
+      ],
+      "prepared_date": "2026-12-12",
+      "record_count": 56,
+      "derived_from": [
+        "research/sanborn_highland/reference/centerlines.geojson"
+      ],
+      "derivation": "Named intersection coordinates from returned endpoint vertices keyed by INT_ID_FROM/INT_ID_TO; contributing OBJECTID values retained. No MapSnap coordinates used.",
+      "stored_crs": "EPSG:4326"
+    },
+    {
+      "path": "research/sanborn_highland/reference/centerlines.geojson",
+      "size_bytes": 193989,
+      "sha256": "71dcc9a3a4f687a4c373d486b33076691b15eeb08feb505154034ce7351cf2c7",
+      "kind": "downloaded_city_centerline_features",
+      "source_urls": [
+        {
+          "url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9/query?f=geojson&geometry=-118.345%2C34.098%2C-118.330%2C34.108&geometryType=esriGeometryEnvelope&inSR=4326&spatialRel=esriSpatialRelIntersects&outSR=4326&returnGeometry=true&outFields=OBJECTID%2CSTNAME%2CSTSFX%2CINT_ID_FROM%2CINT_ID_TO%2CSV_STATUS%2CSTREET_DESIGNATION%2CREMARKS",
+          "relation": "exact_download_query"
+        },
+        {
+          "url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "relation": "official_layer"
+        }
+      ],
+      "retrieved_date_utc": "2026-12-12",
+      "feature_count": 195,
+      "source_native_crs": "EPSG:3857",
+      "stored_crs": "EPSG:4326",
+      "complete_response": true
+    },
+    {
+      "path": "research/sanborn_highland/reference/north_control_pixels.csv",
+      "size_bytes": 1279,
+      "sha256": "fcf84a45339f42e5d05c069baa154113c534d7816384c6efb282e944f0c1442c",
+      "kind": "manual_native_image_observation_pairs_csv",
+      "source_urls": [
+        {
+          "url": "https://data.mapsnap.org/runs/v1.3/iiif/loc/sanborn00656_021.main.iiif.json",
+          "relation": "mapsnap_parent_for_source_identity_only"
+        },
+        {
+          "url": "https://data.mapsnap.org/runs/v1.3/iiif/loc/sanborn00656_059.main.iiif.json",
+          "relation": "mapsnap_parent_for_source_identity_only"
+        },
+        {
+          "url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "relation": "independent_coordinate_reference"
+        },
+        {
+          "url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+          "relation": "independent_diagnostic_reference"
+        }
+      ],
+      "prepared_date": "2026-12-12",
+      "derived_from": [
+        "research/sanborn_highland/raw/1919_1019.jpg",
+        "research/sanborn_highland/raw/1950_1019.jpg",
+        "research/sanborn_highland/reference/candidate_controls.geojson",
+        "research/sanborn_highland/reference/bank_property_controls.geojson"
+      ],
+      "derivation": "Native JPEG visual observations selected independently of MapSnap predictions/GCPs. Four street-axis checks per edition and three 1950 diagnostic parcel pairs; JSON also retains three excluded Hollywood candidates per edition with null centerline pixel pairs.",
+      "numeric_pair_count": 11
+    },
+    {
+      "path": "research/sanborn_highland/reference/north_control_pixels.json",
+      "size_bytes": 30325,
+      "sha256": "28b0c0b9e9eb9d50d101616df0941f3752dcf1109e9d48b3746e2b043c7f801a",
+      "kind": "manual_native_image_observations",
+      "source_urls": [
+        {
+          "url": "https://data.mapsnap.org/runs/v1.3/iiif/loc/sanborn00656_021.main.iiif.json",
+          "relation": "mapsnap_parent_for_source_identity_only"
+        },
+        {
+          "url": "https://data.mapsnap.org/runs/v1.3/iiif/loc/sanborn00656_059.main.iiif.json",
+          "relation": "mapsnap_parent_for_source_identity_only"
+        },
+        {
+          "url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+          "relation": "independent_coordinate_reference"
+        },
+        {
+          "url": "https://public.gis.lacounty.gov/public/rest/services/LACounty_Cache/LACounty_Parcel/MapServer/0",
+          "relation": "independent_diagnostic_reference"
+        }
+      ],
+      "prepared_date": "2026-12-12",
+      "derived_from": [
+        "research/sanborn_highland/raw/1919_1019.jpg",
+        "research/sanborn_highland/raw/1950_1019.jpg",
+        "research/sanborn_highland/reference/candidate_controls.geojson",
+        "research/sanborn_highland/reference/bank_property_controls.geojson"
+      ],
+      "derivation": "Native JPEG visual observations selected independently of MapSnap predictions/GCPs. Four street-axis checks per edition and three 1950 diagnostic parcel pairs; JSON also retains three excluded Hollywood candidates per edition with null centerline pixel pairs.",
+      "numeric_pair_count": 11
+    }
+  ]
+}

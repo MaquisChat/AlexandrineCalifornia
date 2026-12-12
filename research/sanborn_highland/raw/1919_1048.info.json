@@ -1,0 +1,57 @@
+{
+    "@context": "http://iiif.io/api/image/2/context.json",
+    "@id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656191910:00656_10_1919-1048",
+    "protocol": "http://iiif.io/api/image",
+    "height": 8150,
+    "width": 5685,
+    "tiles": [
+        {
+            "width": 512,
+            "scaleFactors": [
+                1,
+                2,
+                4,
+                8,
+                16,
+                32
+            ]
+        }
+    ],
+    "profile": [
+        "http://iiif.io/api/image/2/level2.json",
+        {
+            "formats": [
+                "jpg",
+                "txt",
+                "jp2",
+                "tif",
+                "pdf",
+                "gif",
+                "png",
+                "webp"
+            ],
+            "qualities": [
+                "default",
+                "native",
+                "color",
+                "gray",
+                "bitonal"
+            ],
+            "supports": [
+                "baseUriRedirect",
+                "cors",
+                "jsonldMediaType",
+                "mirroring",
+                "regionByPct",
+                "regionByPx",
+                "rotationBy90s",
+                "sizeByWhListed",
+                "sizeByForcedWh",
+                "sizeByH",
+                "sizeByPct",
+                "sizeByW",
+                "sizeByWh"
+            ]
+        }
+    ]
+}

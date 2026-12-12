@@ -1,0 +1,135 @@
+{
+  "type": "FeatureCollection",
+  "name": "street_reservations",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32611"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "hollywood_reservation",
+        "label": "100 ft printed in both editions",
+        "source_id": "M19N;M19S;M50N;M50S",
+        "source_date": "1939-01 inference",
+        "width_m": 30.48,
+        "width_status": "nominal_documentary_reservation",
+        "placement_status": "modern_axis_alignment_inferred",
+        "position_allowance_m": 5.0,
+        "notes": "Nominal straight reservation guides, aligned to modern City axes. Not curb geometry; excludes surveyed corner returns and grade."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376451.31038377713,
+              3774209.678095798
+            ],
+            [
+              376696.3069592583,
+              3774208.38271843
+            ],
+            [
+              376696.46811477735,
+              3774238.862292392
+            ],
+            [
+              376451.4715392962,
+              3774240.15766976
+            ],
+            [
+              376451.31038377713,
+              3774209.678095798
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "highland_reservation_1939",
+        "label": "100 ft widened reservation supported by 1937 dedication",
+        "source_id": "M50N;M50S;HWIDEN;PHWIDEN",
+        "source_date": "1939-01 inference",
+        "width_m": 30.48,
+        "width_status": "nominal_documentary_reservation",
+        "placement_status": "modern_axis_alignment_inferred",
+        "position_allowance_m": 5.0,
+        "notes": "Nominal straight reservation guides, aligned to modern City axes. Not curb geometry; excludes surveyed corner returns and grade."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376500.67441309924,
+              3774134.6560469787
+            ],
+            [
+              376531.1539870611,
+              3774134.494891459
+            ],
+            [
+              376532.1162673916,
+              3774316.492347531
+            ],
+            [
+              376501.6366934297,
+              3774316.65350305
+            ],
+            [
+              376500.67441309924,
+              3774134.6560469787
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "highland_reservation_1919",
+        "label": "Earlier 70 ft reservation; comparison only; no 1939 claim",
+        "source_id": "M19N;M19S",
+        "source_date": "1919",
+        "width_m": 21.336,
+        "width_status": "nominal_documentary_reservation",
+        "placement_status": "modern_axis_alignment_inferred",
+        "position_allowance_m": 5.0,
+        "notes": "Nominal straight reservation guides, aligned to modern City axes. Not curb geometry; excludes surveyed corner returns and grade."
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376505.2463491935,
+              3774134.6318736505
+            ],
+            [
+              376526.58205096686,
+              3774134.5190647873
+            ],
+            [
+              376527.54433129734,
+              3774316.5165208587
+            ],
+            [
+              376506.208629524,
+              3774316.6293297224
+            ],
+            [
+              376505.2463491935,
+              3774134.6318736505
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

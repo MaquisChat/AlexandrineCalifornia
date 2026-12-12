@@ -1,0 +1,141 @@
+{
+  "contentType": "image/jpeg",
+  "filename": "36809.jpg",
+  "fields": [
+    {
+      "key": "order",
+      "label": "Order Number",
+      "controlledVocab": false,
+      "searchable": true,
+      "value": "00097462",
+      "controlledVocabList": null
+    },
+    {
+      "key": "title",
+      "label": "Title",
+      "controlledVocab": false,
+      "searchable": true,
+      "value": "Highland Avenue street widening dedication banner",
+      "controlledVocabList": null
+    },
+    {
+      "key": "creato",
+      "label": "Photographer",
+      "controlledVocab": true,
+      "searchable": true,
+      "value": "Schultheis, Herman.",
+      "controlledVocabList": null
+    },
+    {
+      "key": "collec",
+      "label": "Collection ID",
+      "controlledVocab": true,
+      "searchable": true,
+      "value": "Herman J Schultheis Collection; Los Angeles Photographers Collection;",
+      "controlledVocabList": null
+    },
+    {
+      "key": "locati",
+      "label": "Location/Accession",
+      "controlledVocab": false,
+      "searchable": true,
+      "value": "N-006-789 8x10",
+      "controlledVocabList": null
+    },
+    {
+      "key": "date",
+      "label": "Date",
+      "controlledVocab": false,
+      "searchable": true,
+      "value": "1937",
+      "controlledVocabList": null
+    },
+    {
+      "key": "descri",
+      "label": "Physical Description",
+      "controlledVocab": false,
+      "searchable": true,
+      "value": "1 photographic print :b&w ;15 x 11 cm.",
+      "controlledVocabList": null
+    },
+    {
+      "key": "notes",
+      "label": "Notes",
+      "controlledVocab": false,
+      "searchable": true,
+      "value": "Title\u00a0supplied by cataloger.; Herman J. Schultheis was born in Aachen, Germany in 1900, and immigrated to the United States in the mid-1920s after obtaining a Ph.D. in mechanical and electrical engineering.  He married Ethel Wisloh in 1936, and the pair moved to Los Angeles the following year.  He worked in the film industry from the late 1930s to the mid-1940s, most notably on the animated features Fantasia and Pinocchio. His detailed notebook, documenting the special effects for Fantasia, is the subject of a 14-minute short-subject included on the film's DVD.  In 1949, he started employment with Librascope as a patent engineer.  Schultheis was an avid amateur photographer who traveled the world with his cameras.  It was on one of these photographic exhibitions in 1955 that he disappeared in the jungles of Guatemala.  His remains were discovered 18 months later.  The digitized portion of this collection represents the images Schultheis took of Los Angeles and its surrounding communities after he relocated to the area in 1937.",
+      "controlledVocabList": null
+    },
+    {
+      "key": "histor",
+      "label": "Historical Data",
+      "controlledVocab": false,
+      "searchable": true,
+      "value": "In 1937 Highland Avenue was widened from Cahuenga Boulevard to Melrose Avenue. The dedication ceremony took place on October 13th at Hollywood High School. Edward Brown of the Hollywood Chamber of Commerce was in charge of the program and Mayor Frank Shaw, Sheriff Eugene Biscailuz and actress Sheila Darcy were among the speakers.",
+      "controlledVocabList": null
+    },
+    {
+      "key": "descra",
+      "label": "Description",
+      "controlledVocab": false,
+      "searchable": true,
+      "value": "A sign hanging on street car wires strung above Highland Avenue announces the dedication of the street widening on October 13th at 4pm. The rooftop sign for the Hotel Christie is visible in the background.",
+      "controlledVocabList": null
+    },
+    {
+      "key": "subjec",
+      "label": "Subject",
+      "controlledVocab": true,
+      "searchable": true,
+      "value": "Hotel Christie (Los Angeles, Calif.).; Signs and signboards--California--Hollywood (Los Angeles).; Dedications--California--Hollywood (Los Angeles).; Civic improvement--California--Los Angeles.; Central business districts--California--Hollywood (Los Angeles).; Hotels--California--Hollywood (Los Angeles).; Highland Avenue (Los Angeles, Calif.).; Hollywood (Los Angeles, Calif.).; Schultheis Collection photographs.",
+      "controlledVocabList": null
+    },
+    {
+      "key": "format",
+      "label": "Format",
+      "controlledVocab": true,
+      "searchable": true,
+      "value": "Photographic prints",
+      "controlledVocabList": null
+    },
+    {
+      "key": "credit",
+      "label": "Credits",
+      "controlledVocab": false,
+      "searchable": false,
+      "value": "Made accessible through a grant from the John Randolph Haynes and Dora Haynes Foundation.",
+      "controlledVocabList": null
+    },
+    {
+      "key": "reprod",
+      "label": "Reproduction Information",
+      "controlledVocab": false,
+      "searchable": false,
+      "value": "Images available for reproduction and use. Please see the Ordering & Use page at http://tessa.lapl.org/OrderingUse.html for additional information.",
+      "controlledVocabList": null
+    },
+    {
+      "key": "collea",
+      "label": "Sub-Collection Name",
+      "controlledVocab": true,
+      "searchable": true,
+      "value": "Los Angeles Photographers Photo Collection;",
+      "controlledVocabList": null
+    }
+  ],
+  "text": null,
+  "thumbnailUri": "/api/singleitem/collection/photos/id/36808/thumbnail",
+  "downloadUri": "/api/collection/photos/id/36808/download",
+  "imageUri": "https://tessa2.lapl.org//iiif/2/photos:36808/full/full/0/default.jpg",
+  "url": null,
+  "streamUri": null,
+  "iiifInfoUri": "/iiif/2/photos:36808/info.json",
+  "parentId": "-1",
+  "objectInfo": {
+    "code": "-2",
+    "message": "Requested item is not compound"
+  },
+  "hasPrintPDF": false,
+  "fullrsEnabled": false,
+  "cdmalt": null
+}

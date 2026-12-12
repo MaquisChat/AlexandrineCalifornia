@@ -1,0 +1,892 @@
+{
+  "schema_version": 1,
+  "title": "Native-pixel traces: north Hollywood frontage, Sanborn1019",
+  "pixel_convention": "Native downloaded JPEG pixels; origin top-left; x right, y down; rings explicitly closed. No resizing applied to coordinates.",
+  "method": "Manual visual outer-shell tracing from native JPEG crops; no automatic footprint generation or georeferencing in this file. Pixel picks follow centers of printed outline strokes; approximately8px tracing tolerance, separate from registration/date uncertainty.",
+  "scope": "Selected frontage from Highland through McCadden and eastward toward LasPalmas. Source-date comparison geometry; root builder must choose target1939 candidates and clip scene extent. Not a complete building or parcel inventory.",
+  "height_policy": "No story count or prime-marked annotation is converted to metric height here.",
+  "source_files": {
+    "1919": {
+      "relative_path": "raw/1919_1019.jpg",
+      "sha256": "d6a0cf199d7ccf2f0f36b88916c7b9415793daa742f0ff517d14e5e137a1c72f",
+      "native_size_px": [
+        5709,
+        8149
+      ],
+      "source_id": "M19N",
+      "loc_volume_url": "https://www.loc.gov/resource/g4364lm.g4364lm_g00656191910/",
+      "correction_state": "Original 1919 volume scan"
+    },
+    "1950": {
+      "relative_path": "raw/1950_1019.jpg",
+      "sha256": "1f1266ea77d9f47e1b726dce61023901b18039372cf8e28964c4c36e6783989b",
+      "native_size_px": [
+        5653,
+        8150
+      ],
+      "source_id": "M50N",
+      "loc_volume_url": "https://www.loc.gov/resource/g4364lm.g4364lm_g00656195010/",
+      "correction_state": "Revised volume corrected through November 1950; per-pasteover dates unresolved"
+    }
+  },
+  "features": [
+    {
+      "id": "n19_corner_bank_stores",
+      "year": 1919,
+      "sheet": 1019,
+      "source_id": "M19N",
+      "pixel_ring": [
+        [
+          756,
+          7194
+        ],
+        [
+          1284,
+          7188
+        ],
+        [
+          1287,
+          7472
+        ],
+        [
+          758,
+          7479
+        ],
+        [
+          756,
+          7194
+        ]
+      ],
+      "source_labels": [
+        "Bank",
+        "S.",
+        "6785",
+        "6783",
+        "6781",
+        "6779",
+        "6777"
+      ],
+      "notes": "Outer shell combines bank and adjacent stores; internal party walls not modeled. This earlier low corner is replaced by the tower-bank footprint in the revised sheet.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "19-01"
+    },
+    {
+      "id": "n19_store_6771",
+      "year": 1919,
+      "sheet": 1019,
+      "source_id": "M19N",
+      "pixel_ring": [
+        [
+          1334,
+          7377
+        ],
+        [
+          1480,
+          7379
+        ],
+        [
+          1479,
+          7450
+        ],
+        [
+          1334,
+          7453
+        ],
+        [
+          1334,
+          7377
+        ]
+      ],
+      "source_labels": [
+        "S.",
+        "6771"
+      ],
+      "notes": "Small detached frontage store; no surrounding vacant lot included.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "19-02"
+    },
+    {
+      "id": "n19_office_6767",
+      "year": 1919,
+      "sheet": 1019,
+      "source_id": "M19N",
+      "pixel_ring": [
+        [
+          1703,
+          7376
+        ],
+        [
+          1796,
+          7380
+        ],
+        [
+          1797,
+          7462
+        ],
+        [
+          1704,
+          7464
+        ],
+        [
+          1703,
+          7376
+        ]
+      ],
+      "source_labels": [
+        "Off.",
+        "6767"
+      ],
+      "notes": "Small frontage office; not the later full-depth west Toberman shell.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "19-03"
+    },
+    {
+      "id": "n19_offices_6763",
+      "year": 1919,
+      "sheet": 1019,
+      "source_id": "M19N",
+      "pixel_ring": [
+        [
+          1826,
+          7296
+        ],
+        [
+          2064,
+          7299
+        ],
+        [
+          2064,
+          7469
+        ],
+        [
+          1826,
+          7470
+        ],
+        [
+          1826,
+          7296
+        ]
+      ],
+      "source_labels": [
+        "Offices",
+        "6763"
+      ],
+      "notes": "Larger detached frontage office shell; continuity to the 1950 west section is unresolved.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "19-04"
+    },
+    {
+      "id": "n19_mccadden_west_stores",
+      "year": 1919,
+      "sheet": 1019,
+      "source_id": "M19N",
+      "pixel_ring": [
+        [
+          2539,
+          7318
+        ],
+        [
+          2704,
+          7322
+        ],
+        [
+          2706,
+          7472
+        ],
+        [
+          2538,
+          7472
+        ],
+        [
+          2539,
+          7318
+        ]
+      ],
+      "source_labels": [
+        "S.",
+        "S.",
+        "6753\u00bd",
+        "6751"
+      ],
+      "notes": "Outer shell of the two stores at west McCadden corner.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "19-05"
+    },
+    {
+      "id": "n19_mccadden_east_apartments",
+      "year": 1919,
+      "sheet": 1019,
+      "source_id": "M19N",
+      "pixel_ring": [
+        [
+          2972,
+          6711
+        ],
+        [
+          3232,
+          6714
+        ],
+        [
+          3232,
+          6831
+        ],
+        [
+          3182,
+          6831
+        ],
+        [
+          3183,
+          7116
+        ],
+        [
+          3238,
+          7116
+        ],
+        [
+          3239,
+          7470
+        ],
+        [
+          2975,
+          7472
+        ],
+        [
+          2972,
+          6711
+        ]
+      ],
+      "source_labels": [
+        "6 Apartments",
+        "S.",
+        "6737",
+        "6735",
+        "6733"
+      ],
+      "notes": "Compound outer shell for apartments and Hollywood frontage stores. Small first-floor porch and elevated projecting feature excluded; no courtyard infill.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "19-06"
+    },
+    {
+      "id": "n19_store_6731",
+      "year": 1919,
+      "sheet": 1019,
+      "source_id": "M19N",
+      "pixel_ring": [
+        [
+          3249,
+          7115
+        ],
+        [
+          3353,
+          7118
+        ],
+        [
+          3353,
+          7473
+        ],
+        [
+          3249,
+          7472
+        ],
+        [
+          3249,
+          7115
+        ]
+      ],
+      "source_labels": [
+        "S.",
+        "6731"
+      ],
+      "notes": "Narrow store adjacent to McCadden corner compound; rear yellow appendage excluded.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "19-07"
+    },
+    {
+      "id": "n19_printing_store_row",
+      "year": 1919,
+      "sheet": 1019,
+      "source_id": "M19N",
+      "pixel_ring": [
+        [
+          3582,
+          6990
+        ],
+        [
+          3733,
+          6992
+        ],
+        [
+          3735,
+          7470
+        ],
+        [
+          3585,
+          7472
+        ],
+        [
+          3582,
+          6990
+        ]
+      ],
+      "source_labels": [
+        "S.",
+        "Printing",
+        "Elec. Power",
+        "6723",
+        "6721"
+      ],
+      "notes": "Row of small units traced as one outer shell; interior partition lines omitted.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "19-08"
+    },
+    {
+      "id": "n50_bank_ground",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          860,
+          6821
+        ],
+        [
+          1286,
+          6827
+        ],
+        [
+          1276,
+          7483
+        ],
+        [
+          920,
+          7478
+        ],
+        [
+          842,
+          7407
+        ],
+        [
+          860,
+          6821
+        ]
+      ],
+      "source_labels": [
+        "HOLLYWOOD 1ST NATL. BLDG",
+        "BANK",
+        "1928",
+        "JAN.1938",
+        "6777",
+        "6781",
+        "6779"
+      ],
+      "notes": "Ground outer shell only, including southwest chamfer. Internal octagonal/tower divisions and stepped elevations are not adopted as separate upper geometry. JAN.1938 is a local construction/fire-equipment annotation, not a whole-sheet date.",
+      "target_status_recommended": "candidate_inferred_for_1939",
+      "target_status_reason": "1937 H01 establishes bank presence; dated/local labels and historic nomination can support pre-target presence. Exact 1950 shell continuity to January1939 remains inferred.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "50-01"
+    },
+    {
+      "id": "n50_intermediate_factory_stores",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          1297,
+          6336
+        ],
+        [
+          1778,
+          6345
+        ],
+        [
+          1774,
+          7499
+        ],
+        [
+          1290,
+          7487
+        ],
+        [
+          1297,
+          6336
+        ]
+      ],
+      "source_labels": [
+        "CORSET MFG",
+        "S.",
+        "ENTR.",
+        "6773",
+        "6771-69",
+        "6767",
+        "6765"
+      ],
+      "notes": "Full outer shell spans ground storefronts and rear manufacturing area. No footprint/date claim for1939; internal construction/color divisions retained only in raster.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "50-02"
+    },
+    {
+      "id": "n50_toberman_west",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          1789,
+          6796
+        ],
+        [
+          2234,
+          6803
+        ],
+        [
+          2231,
+          7511
+        ],
+        [
+          1780,
+          7500
+        ],
+        [
+          1789,
+          6796
+        ]
+      ],
+      "source_labels": [
+        "1912",
+        "REINF.CONC. BR.&TILE FIREPRF.CONST.",
+        "OFF.",
+        "6763-61",
+        "6759"
+      ],
+      "notes": "West component of continuous commercial frontage; source prints1912. Label is transcribed without resolving its discrepancy with the earlier sheet or treating all later partitions as original.",
+      "target_status_recommended": "candidate_inferred_for_1939",
+      "target_status_reason": "Pre-target commercial building presence is supported by contemporary imagery and historical inventory; 1950 XY shell continuity remains inferred, not proven.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "50-03"
+    },
+    {
+      "id": "n50_toberman_east",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          2234,
+          6803
+        ],
+        [
+          2692,
+          6811
+        ],
+        [
+          2678,
+          7527
+        ],
+        [
+          2231,
+          7511
+        ],
+        [
+          2234,
+          6803
+        ]
+      ],
+      "source_labels": [
+        "1922",
+        "TOBERMAN BLDG",
+        "6757",
+        "6753",
+        "6751"
+      ],
+      "notes": "Eastern named Toberman outer shell. Four-story map annotation is not converted to a metric height. Modern later upper additions must not be carried into1939.",
+      "target_status_recommended": "candidate_inferred_for_1939",
+      "target_status_reason": "Named pre-target commercial building presence supported by H01 and historical inventory; exact dated labels conflict with later inventory and1950 outline continuity remains inferred.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "50-04"
+    },
+    {
+      "id": "n50_mccadden_east_corner",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          2979,
+          6765
+        ],
+        [
+          3219,
+          6769
+        ],
+        [
+          3219,
+          6896
+        ],
+        [
+          3170,
+          6895
+        ],
+        [
+          3171,
+          7165
+        ],
+        [
+          3215,
+          7166
+        ],
+        [
+          3213,
+          7533
+        ],
+        [
+          2978,
+          7530
+        ],
+        [
+          2979,
+          6765
+        ]
+      ],
+      "source_labels": [
+        "REST.",
+        "6747",
+        "6745",
+        "1700-12 N.McCadden"
+      ],
+      "notes": "Outer shell excludes the unroofed rear recess in the east edge and first-floor projection toward McCadden. No attempt to assign1939 restaurant identity.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "50-05"
+    },
+    {
+      "id": "n50_store_6743",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          3225,
+          6769
+        ],
+        [
+          3370,
+          6780
+        ],
+        [
+          3363,
+          7532
+        ],
+        [
+          3221,
+          7533
+        ],
+        [
+          3225,
+          6769
+        ]
+      ],
+      "source_labels": [
+        "S.",
+        "6743"
+      ],
+      "notes": "Long store shell east of corner; visible pasteovers preclude a date-continuity assertion.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "50-06"
+    },
+    {
+      "id": "n50_stores_6739_35",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          3370,
+          7178
+        ],
+        [
+          3586,
+          7180
+        ],
+        [
+          3587,
+          7536
+        ],
+        [
+          3363,
+          7532
+        ],
+        [
+          3370,
+          7178
+        ]
+      ],
+      "source_labels": [
+        "S.",
+        "S.",
+        "6739-35"
+      ],
+      "notes": "Outer shell of adjoining one-story frontage units.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "50-07"
+    },
+    {
+      "id": "n50_stores_6733_31",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          3588,
+          7051
+        ],
+        [
+          3752,
+          7054
+        ],
+        [
+          3743,
+          7539
+        ],
+        [
+          3587,
+          7536
+        ],
+        [
+          3588,
+          7051
+        ]
+      ],
+      "source_labels": [
+        "S.",
+        "6733",
+        "6731"
+      ],
+      "notes": "Outer shell; later apparent frontage identifiers differ from1919 and are not directly matched by address.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "50-08"
+    },
+    {
+      "id": "n50_store_6727",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          3795,
+          7209
+        ],
+        [
+          3882,
+          7210
+        ],
+        [
+          3875,
+          7543
+        ],
+        [
+          3789,
+          7541
+        ],
+        [
+          3795,
+          7209
+        ]
+      ],
+      "source_labels": [
+        "S.",
+        "6727"
+      ],
+      "notes": "Narrow frontage store; thin open strip to west preserved.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "50-09"
+    },
+    {
+      "id": "n50_frontage_6725_21",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          3888,
+          7085
+        ],
+        [
+          3993,
+          7090
+        ],
+        [
+          4010,
+          7067
+        ],
+        [
+          4058,
+          7070
+        ],
+        [
+          4059,
+          7095
+        ],
+        [
+          4128,
+          7098
+        ],
+        [
+          4122,
+          7548
+        ],
+        [
+          3875,
+          7543
+        ],
+        [
+          3888,
+          7085
+        ]
+      ],
+      "source_labels": [
+        "STEEL FRAME (REINF.CONC.)",
+        "S.",
+        "6725-2-21"
+      ],
+      "notes": "Principal outer shell; north attached pink service room omitted as a separately legible addition. Includes source outline step at north.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "50-10"
+    },
+    {
+      "id": "n50_frontage_6719_17",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          4128,
+          7098
+        ],
+        [
+          4323,
+          7100
+        ],
+        [
+          4318,
+          7556
+        ],
+        [
+          4122,
+          7548
+        ],
+        [
+          4128,
+          7098
+        ]
+      ],
+      "source_labels": [
+        "REINF.CONC.",
+        "S.",
+        "6719-17"
+      ],
+      "notes": "Outer building envelope; internal open-to-below/bridge annotations are not a ground-footprint void and are not assigned a height.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "50-11"
+    },
+    {
+      "id": "n50_frontage_6715_01",
+      "year": 1950,
+      "sheet": 1019,
+      "source_id": "M50N",
+      "pixel_ring": [
+        [
+          4323,
+          7100
+        ],
+        [
+          4584,
+          7110
+        ],
+        [
+          4592,
+          6890
+        ],
+        [
+          4950,
+          6912
+        ],
+        [
+          4932,
+          7594
+        ],
+        [
+          4318,
+          7556
+        ],
+        [
+          4323,
+          7100
+        ]
+      ],
+      "source_labels": [
+        "STEEL FRAME (REINF.CONC.)",
+        "S.",
+        "6715-11",
+        "6709-07-05-03",
+        "6701"
+      ],
+      "notes": "Extended eastern context to LasPalmas; some geometry may lie beyond first150m. Retained only for comparison; no January1939 date inference.",
+      "target_status_recommended": "comparison_only",
+      "target_status_reason": "Source state differs from January 1939; no feature-specific continuity evidence establishes this exact outline.",
+      "tracing_tolerance_px": 8,
+      "height_adopted": false,
+      "inspection_label": "50-12"
+    }
+  ]
+}

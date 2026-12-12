@@ -1,0 +1,1237 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22500",
+        "name": "HOLLYWOOD BLVD / HUDSON AVE",
+        "node_id": 22500,
+        "source_feature_objectids": "80055,113832,150791",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33206536995725,
+          34.101592542481114
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22253",
+        "name": "FRANKLIN AVE / LAS PALMAS AVE",
+        "node_id": 22253,
+        "source_feature_objectids": "82509,104574,151878",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33645124072002,
+          34.10518417514274
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22489",
+        "name": "FRANKLIN AVE / HIGHLAND AVE",
+        "node_id": 22489,
+        "source_feature_objectids": "82509,90235,128134",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33748328640387,
+          34.10517762958211
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_51427",
+        "name": "HOLLYWOOD BLVD / ORCHID AVE",
+        "node_id": 51427,
+        "source_feature_objectids": "83881,86945,109701",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34016394904322,
+          34.101546449353435
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_21811",
+        "name": "HOLLYWOOD BLVD / ORANGE DR",
+        "node_id": 21811,
+        "source_feature_objectids": "83881,94119,128118",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34142579635314,
+          34.10154361902068
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_51473",
+        "name": "FRANKLIN AVE / HILLCREST ROAD",
+        "node_id": 51473,
+        "source_feature_objectids": "83895,141012,153929",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33935782067017,
+          34.10413302153019
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_43562",
+        "name": "FRANKLIN AVE / HILLCREST ROAD",
+        "node_id": 43562,
+        "source_feature_objectids": "83895,86955,107397",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33940835809145,
+          34.10413287945998
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22525",
+        "name": "MCCADDEN PL / SELMA AVE",
+        "node_id": 22525,
+        "source_feature_objectids": "84541,110839,156212",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33697689080685,
+          34.09970660149436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22509",
+        "name": "HAWTHORN AVE / MCCADDEN PL",
+        "node_id": 22509,
+        "source_feature_objectids": "84541,97797,123355",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33698559458364,
+          34.100545007733324
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_21799",
+        "name": "HOLLYWOOD BLVD / SYCAMORE AVE",
+        "node_id": 21799,
+        "source_feature_objectids": "85514,91568,113622,137603,144574",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34333578981864,
+          34.10153930917864
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_47074",
+        "name": "EL CERRITO PL / HOLLYWOOD BLVD",
+        "node_id": 47074,
+        "source_feature_objectids": "85514,114723,137602",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34470097123402,
+          34.10160491039532
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22727",
+        "name": "FRANKLIN AVE / ORCHID AVE",
+        "node_id": 22727,
+        "source_feature_objectids": "86945,86955,111168,137616",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.340177049175,
+          34.104130782623166
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22487",
+        "name": "FRANKLIN AVE / WHITLEY AVE",
+        "node_id": 22487,
+        "source_feature_objectids": "88459,88527,94702,388523",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33335844540137,
+          34.10520235766625
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_21800",
+        "name": "FRANKLIN AVE / SYCAMORE AVE",
+        "node_id": 21800,
+        "source_feature_objectids": "91568,99582,128142",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34334826831625,
+          34.104122066505454
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22484",
+        "name": "FRANKLIN AVE / GRACE AVE",
+        "node_id": 22484,
+        "source_feature_objectids": "91749,111032,388522",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33220838354708,
+          34.10524519908289
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22503",
+        "name": "HOLLYWOOD BLVD / LAS PALMAS AVE",
+        "node_id": 22503,
+        "source_feature_objectids": "91758,110840,120269,143302",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33614917861247,
+          34.10156614564042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22260",
+        "name": "LAS PALMAS AVE / YUCCA ST",
+        "node_id": 22260,
+        "source_feature_objectids": "91758,94697,97786,132144",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33615683405533,
+          34.10319328828195
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_51429",
+        "name": "CHEROKEE AVE / HOLLYWOOD BLVD",
+        "node_id": 51429,
+        "source_feature_objectids": "93459,122279,157368",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33476082605267,
+          34.10157513501264
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22208",
+        "name": "LAS PALMAS AVE / MILNER ROAD",
+        "node_id": 22208,
+        "source_feature_objectids": "93646,125961,155965",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33621103390801,
+          34.10786256490911
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_21626",
+        "name": "HAWTHORN AVE / ORANGE DR",
+        "node_id": 21626,
+        "source_feature_objectids": "94119,104582,120479,138511",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34141108823698,
+          34.10033908327607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22524",
+        "name": "HIGHLAND AVE / SELMA AVE",
+        "node_id": 22524,
+        "source_feature_objectids": "94502,96765,104128",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33868826676306,
+          34.099708188151666
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22254",
+        "name": "FRANKLIN PL / LAS PALMAS AVE",
+        "node_id": 22254,
+        "source_feature_objectids": "94697,144764,151878",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33616149002346,
+          34.10415540092751
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22258",
+        "name": "CHEROKEE AVE / FRANKLIN AVE",
+        "node_id": 22258,
+        "source_feature_objectids": "94702,111028,157787",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3347777431261,
+          34.105193867034494
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_43234",
+        "name": "HOLLYWOOD BLVD / WHITLEY AVE",
+        "node_id": 43234,
+        "source_feature_objectids": "95310,122279,143303",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3333407494886,
+          34.10158431108915
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22526",
+        "name": "MCCADDEN PL / SELMA AVE",
+        "node_id": 22526,
+        "source_feature_objectids": "96765,110839,151679",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33758830844373,
+          34.09970717501185
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22507",
+        "name": "HIGHLAND AVE / HILLCREST ROAD",
+        "node_id": 22507,
+        "source_feature_objectids": "96767,97837,156140",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33871053689728,
+          34.10219528112081
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_54184",
+        "name": "HIGHLAND AVE / JOHNNY GRANT WAY",
+        "node_id": 54184,
+        "source_feature_objectids": "97379,131926,156140",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33871462602842,
+          34.10299121067893
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22499",
+        "name": "HOLLYWOOD BLVD / WILCOX AVE",
+        "node_id": 22499,
+        "source_feature_objectids": "97795,103445,113832,155179",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33104961971264,
+          34.10159911807293
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22588",
+        "name": "HAWTHORN AVE / HIGHLAND AVE",
+        "node_id": 22588,
+        "source_feature_objectids": "97797,140516,143861",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33869691394598,
+          34.100546312454064
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22480",
+        "name": "CAHUENGA BLVD / FRANKLIN AVE",
+        "node_id": 22480,
+        "source_feature_objectids": "97828,114036,151711,151882",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33041855412387,
+          34.10524980700522
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22482",
+        "name": "FRANKLIN AVE / WILCOX AVE",
+        "node_id": 22482,
+        "source_feature_objectids": "97828,114037,123580,253792",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33106118821689,
+          34.105246672576726
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_21625",
+        "name": "HAWTHORN AVE / SYCAMORE AVE",
+        "node_id": 21625,
+        "source_feature_objectids": "97835,104582,113622",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34332997232887,
+          34.10033455467895
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_21627",
+        "name": "HAWTHORN AVE / LA BREA AVE",
+        "node_id": 21627,
+        "source_feature_objectids": "97835,123353,134632",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34482442400858,
+          34.100330981936985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22506",
+        "name": "HIGHLAND AVE / HOLLYWOOD BLVD",
+        "node_id": 22506,
+        "source_feature_objectids": "97837,109701,120270,140516",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3387072176223,
+          34.10154954375135
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_21601",
+        "name": "FRANKLIN AVE / OUTPOST DR",
+        "node_id": 21601,
+        "source_feature_objectids": "99582,104328,154968",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34387184958298,
+          34.10412062497647
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22523",
+        "name": "HAWTHORN AVE / HIGHLAND AVE",
+        "node_id": 22523,
+        "source_feature_objectids": "104128,120479,143861",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33869458641107,
+          34.10034544622238
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22488",
+        "name": "FRANKLIN AVE / LAS PALMAS AVE",
+        "node_id": 22488,
+        "source_feature_objectids": "104574,132225,157787",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.3360812542989,
+          34.10518605401607
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_21640",
+        "name": "HAWTHORN AVE / LA BREA AVE",
+        "node_id": 21640,
+        "source_feature_objectids": "104584,123005,123353",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34466406035732,
+          34.099784197406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22528",
+        "name": "LAS PALMAS AVE / SELMA AVE",
+        "node_id": 22528,
+        "source_feature_objectids": "109700,110840,123136",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33612962588202,
+          34.0997057081163
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22527",
+        "name": "LAS PALMAS AVE / SELMA AVE",
+        "node_id": 22527,
+        "source_feature_objectids": "109700,110842,156212",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33632748341657,
+          34.099705919373086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22504",
+        "name": "MCCADDEN PL / YUCCA ST",
+        "node_id": 22504,
+        "source_feature_objectids": "110531,129449,132144",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33743950970344,
+          34.10318537689313
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_51472",
+        "name": "HIGHLAND AVE / YUCCA ST",
+        "node_id": 51472,
+        "source_feature_objectids": "110531,131926,134653",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33871558363252,
+          34.10317708243037
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22522",
+        "name": "HOLLYWOOD BLVD / SCHRADER BLVD",
+        "node_id": 22522,
+        "source_feature_objectids": "110838,143303,150791",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33249148760888,
+          34.10158979322902
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22483",
+        "name": "FRANKLIN AVE / GRACE AVE",
+        "node_id": 22483,
+        "source_feature_objectids": "111032,123580,155180",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33213701778766,
+          34.10524566694136
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_21602",
+        "name": "EL CERRITO PL / FRANKLIN AVE",
+        "node_id": 21602,
+        "source_feature_objectids": "111036,117057,144571,154968",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34485194210066,
+          34.10401694788337
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22207",
+        "name": "BONAIR PL / LAS PALMAS AVE",
+        "node_id": 22207,
+        "source_feature_objectids": "113826,125961,145482",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33633657885885,
+          34.10627065086273
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_21600",
+        "name": "FRANKLIN AVE / SYCAMORE AVE",
+        "node_id": 21600,
+        "source_feature_objectids": "114158,128142,128378",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34282138933415,
+          34.10412352142328
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22508",
+        "name": "HOLLYWOOD BLVD / MCCADDEN PL",
+        "node_id": 22508,
+        "source_feature_objectids": "116024,123355,143302",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33699613272022,
+          34.10156065382897
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22505",
+        "name": "HOLLYWOOD BLVD / MCCADDEN PL",
+        "node_id": 22505,
+        "source_feature_objectids": "116024,120270,129449",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33743150032437,
+          34.10155782870359
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22490",
+        "name": "FRANKLIN AVE / HIGHLAND AVE",
+        "node_id": 22490,
+        "source_feature_objectids": "117058,128134,267335",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33748623018305,
+          34.105054670387155
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_21797",
+        "name": "HOLLYWOOD BLVD / ORANGE DR",
+        "node_id": 21797,
+        "source_feature_objectids": "120079,128118,144574",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34175017440896,
+          34.10154288633263
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_21798",
+        "name": "FRANKLIN AVE / ORANGE DR",
+        "node_id": 21798,
+        "source_feature_objectids": "120079,128378,137616",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.34176265829646,
+          34.1041264372094
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22468",
+        "name": "EMMET TER / LAS PALMAS AVE",
+        "node_id": 22468,
+        "source_feature_objectids": "120099,132225,145482",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33637940783665,
+          34.10598173378696
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22502",
+        "name": "CHEROKEE AVE / HOLLYWOOD BLVD",
+        "node_id": 22502,
+        "source_feature_objectids": "120269,156237,157368",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33504919424203,
+          34.10157328804446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_22492",
+        "name": "FRANKLIN AVE / FRANKLIN PL / HIGHLAND AVE",
+        "node_id": 22492,
+        "source_feature_objectids": "134653,144764,153929,267334",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33837987243105,
+          34.10414100498128
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "control_id": "LA_INT_66750",
+        "name": "FRANKLIN AVE / STOKE LANE",
+        "node_id": 66750,
+        "source_feature_objectids": "388521,388522,388523",
+        "source": "LA City Core Street Information MapServer 9",
+        "source_url": "https://maps.lacity.org/arcgis/rest/services/Core/Street_Information/MapServer/9",
+        "reference_epoch": "current service retrieved 2026-12-12",
+        "historical_status": "Modern check only; historical centerline continuity must be confirmed on each sheet",
+        "source_crs": "EPSG:3857",
+        "output_crs": "EPSG:4326"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -118.33244329928209,
+          34.10524366385254
+        ]
+      }
+    }
+  ]
+}

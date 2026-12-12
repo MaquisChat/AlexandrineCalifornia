@@ -1,0 +1,116 @@
+{
+  "id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656191910:00656_10_1919-1019/georef",
+  "type": "Annotation",
+  "@context": [
+    "http://iiif.io/api/extension/georef/1/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
+  "label": "Los Angeles, California | 1919 | sanborn00656_021 p1019",
+  "metadata": [
+    {
+      "label": "streets",
+      "value": "0"
+    },
+    {
+      "label": "intersections",
+      "value": "0"
+    }
+  ],
+  "created": "2026-09-21T12:48:10Z",
+  "modified": "2026-09-21T12:48:10Z",
+  "motivation": "georeferencing",
+  "target": {
+    "id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656191910:00656_10_1919-1019/selector",
+    "type": "SpecificResource",
+    "source": {
+      "id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656191910:00656_10_1919-1019/info.json",
+      "type": "ImageService2",
+      "height": 8152,
+      "width": 5712
+    },
+    "selector": {
+      "type": "SvgSelector",
+      "value": "<svg><polygon points=\"-0.0,7784.4 -0.0,2375.3 -0.0,2371.9 -0.0,1827.7 1160.2,0.0 4569.3,137.0 4613.6,136.3 5712.0,132.9 5712.0,7764.5 -0.0,7784.4\" /></svg>"
+    }
+  },
+  "body": {
+    "id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364lm:g4364lm_g00656191910:00656_10_1919-1019/gcps",
+    "type": "FeatureCollection",
+    "transformation": {
+      "type": "polynomial",
+      "options": {
+        "order": 1
+      }
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            0.0,
+            0.0
+          ],
+          "type": "corner"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -118.33906407267911,
+            34.10525350828739
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            5712.0,
+            0.0
+          ],
+          "type": "corner"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -118.33580064343893,
+            34.10526355472216
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            5712.0,
+            8152.0
+          ],
+          "type": "corner"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -118.335783448951,
+            34.10137982617566
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            0.0,
+            8152.0
+          ],
+          "type": "corner"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            -118.33904687819118,
+            34.10136977974089
+          ]
+        }
+      }
+    ]
+  }
+}

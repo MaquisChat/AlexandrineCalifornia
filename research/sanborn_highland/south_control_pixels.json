@@ -1,0 +1,222 @@
+{
+  "pixel_frame": "native_downloaded_jpeg_upper_left_origin_y_down",
+  "fit_selection": "Four outer intersection controls; five withheld checks. Assigned before residual computation. MapSnap originals not used for pixel selection.",
+  "controls": [
+    {
+      "sheet_id": "1919_1048",
+      "control_id": "LA_INT_22506",
+      "pixel": [
+        529,
+        505
+      ],
+      "role": "fit",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 25,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1919_1048",
+      "control_id": "LA_INT_22503",
+      "pixel": [
+        5115,
+        498
+      ],
+      "role": "fit",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 12,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1919_1048",
+      "control_id": "LA_INT_22524",
+      "pixel": [
+        533,
+        4391
+      ],
+      "role": "fit",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 25,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1919_1048",
+      "control_id": "LA_INT_22528",
+      "pixel": [
+        5138,
+        4447
+      ],
+      "role": "fit",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 12,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1919_1048",
+      "control_id": "LA_INT_22508",
+      "pixel": [
+        3611,
+        498
+      ],
+      "role": "check",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 12,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1919_1048",
+      "control_id": "LA_INT_22588",
+      "pixel": [
+        525,
+        2670
+      ],
+      "role": "check",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 12,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1919_1048",
+      "control_id": "LA_INT_22509",
+      "pixel": [
+        3609,
+        2686
+      ],
+      "role": "check",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 12,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1919_1048",
+      "control_id": "LA_INT_22525",
+      "pixel": [
+        3608,
+        4416
+      ],
+      "role": "check",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 12,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1919_1048",
+      "control_id": "LA_INT_22526",
+      "pixel": [
+        2518,
+        4409
+      ],
+      "role": "check",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 12,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1950_1048",
+      "control_id": "LA_INT_22506",
+      "pixel": [
+        566,
+        515
+      ],
+      "role": "fit",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 25,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1950_1048",
+      "control_id": "LA_INT_22503",
+      "pixel": [
+        5090,
+        490
+      ],
+      "role": "fit",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 12,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1950_1048",
+      "control_id": "LA_INT_22524",
+      "pixel": [
+        550,
+        4402
+      ],
+      "role": "fit",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 25,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1950_1048",
+      "control_id": "LA_INT_22528",
+      "pixel": [
+        5118,
+        4442
+      ],
+      "role": "fit",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 12,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1950_1048",
+      "control_id": "LA_INT_22508",
+      "pixel": [
+        3592,
+        490
+      ],
+      "role": "check",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 12,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1950_1048",
+      "control_id": "LA_INT_22588",
+      "pixel": [
+        549,
+        2678
+      ],
+      "role": "check",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 12,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1950_1048",
+      "control_id": "LA_INT_22509",
+      "pixel": [
+        3589,
+        2678
+      ],
+      "role": "check",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 12,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1950_1048",
+      "control_id": "LA_INT_22525",
+      "pixel": [
+        3595,
+        4416
+      ],
+      "role": "check",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 12,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    },
+    {
+      "sheet_id": "1950_1048",
+      "control_id": "LA_INT_22526",
+      "pixel": [
+        2520,
+        4417
+      ],
+      "role": "check",
+      "method": "Manual represented road-axis intersection, using neighboring opposing ROW lines; not pipe junction or curb. Highland/Hollywood uses road-axis continuation through locally inconsistent pasteover boundaries.",
+      "pixel_uncertainty": 12,
+      "historical_caveat": "Modern city street centerline used conditionally. Historic street gaps may be diagrammatically compressed; centering is interpreted."
+    }
+  ]
+}

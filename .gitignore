@@ -1,5 +1,7 @@
 # Generated scene/GIS/build artifacts (regenerate from data + tools)
 /build/
+/review/
+/research/sanborn_highland/inspection/
 __pycache__/
 *.py[cod]
 .venv/

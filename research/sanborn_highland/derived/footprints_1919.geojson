@@ -1,0 +1,763 @@
+{
+  "type": "FeatureCollection",
+  "name": "footprints_1919",
+  "crs": {
+    "type": "name",
+    "properties": {
+      "name": "urn:ogc:def:crs:EPSG::32611"
+    }
+  },
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "n19_corner_bank_stores",
+        "label": "Bank / S. / 6785 / 6783 / 6781 / 6779 / 6777",
+        "source_id": "M19N",
+        "source_sheet": "1919_1019",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1019_mapsnap_projected",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 8,
+        "area_m2": 419.1355197513476,
+        "envelope_short_m": 15.063746224157512,
+        "envelope_long_m": 27.91222322068643,
+        "notes": "Outer shell combines bank and adjacent stores; internal party walls not modeled. This earlier low corner is replaced by the tower-bank footprint in the revised sheet.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376525.1401498118,
+              3774255.1507188496
+            ],
+            [
+              376552.9859578586,
+              3774255.206415566
+            ],
+            [
+              376553.0029585071,
+              3774240.194923773
+            ],
+            [
+              376525.1039206638,
+              3774240.0868700277
+            ],
+            [
+              376525.1401498118,
+              3774255.1507188496
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "n19_store_6771",
+        "label": "S. / 6771",
+        "source_id": "M19N",
+        "source_sheet": "1919_1019",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1019_mapsnap_projected",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 8,
+        "area_m2": 29.807149802800268,
+        "envelope_short_m": 4.016940011642873,
+        "envelope_long_m": 7.699302310764324,
+        "notes": "Small detached frontage store; no surrounding vacant lot included.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376555.5286232584,
+              3774245.1926066494
+            ],
+            [
+              376563.2265918872,
+              3774245.014616867
+            ],
+            [
+              376563.13855995884,
+              3774241.262610355
+            ],
+            [
+              376555.49083808664,
+              3774241.1758443536
+            ],
+            [
+              376555.5286232584,
+              3774245.1926066494
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "n19_office_6767",
+        "label": "Off. / 6767",
+        "source_id": "M19N",
+        "source_sheet": "1919_1019",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1019_mapsnap_projected",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 8,
+        "area_m2": 22.030644478159957,
+        "envelope_short_m": 4.651491698343307,
+        "envelope_long_m": 4.905234346806537,
+        "notes": "Small frontage office; not the later full-depth west Toberman shell.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376574.9874583627,
+              3774245.0627645813
+            ],
+            [
+              376579.8896036196,
+              3774244.8053111588
+            ],
+            [
+              376579.901568031,
+              3774240.470940944
+            ],
+            [
+              376574.9964397343,
+              3774240.4112815536
+            ],
+            [
+              376574.9874583627,
+              3774245.0627645813
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "n19_offices_6763",
+        "label": "Offices / 6763",
+        "source_id": "M19N",
+        "source_sheet": "1919_1019",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1019_mapsnap_projected",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 8,
+        "area_m2": 114.10000789049082,
+        "envelope_short_m": 9.196678448468447,
+        "envelope_long_m": 12.55091746558901,
+        "notes": "Larger detached frontage office shell; continuity to the 1950 west section is unresolved.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376581.51334487146,
+              3774249.230037351
+            ],
+            [
+              376594.0622176539,
+              3774248.9536456587
+            ],
+            [
+              376593.97769819066,
+              3774239.9687826284
+            ],
+            [
+              376581.42683671496,
+              3774240.033765779
+            ],
+            [
+              376581.51334487146,
+              3774249.230037351
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "n19_mccadden_west_stores",
+        "label": "S. / S. / 6753½ / 6751",
+        "source_id": "M19N",
+        "source_sheet": "1919_1019",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1019_mapsnap_projected",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 8,
+        "area_m2": 70.53764167637564,
+        "envelope_short_m": 8.139760742895305,
+        "envelope_long_m": 8.8592841931968,
+        "notes": "Outer shell of the two stores at west McCadden corner.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376619.10076734255,
+              3774247.714279619
+            ],
+            [
+              376627.799661464,
+              3774247.4211785467
+            ],
+            [
+              376627.8305507133,
+              3774239.4923680136
+            ],
+            [
+              376618.97147002927,
+              3774239.5755458623
+            ],
+            [
+              376619.10076734255,
+              3774247.714279619
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "n19_mccadden_east_apartments",
+        "label": "6 Apartments / S. / 6737 / 6735 / 6733",
+        "source_id": "M19N",
+        "source_sheet": "1919_1019",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1019_mapsnap_projected",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 8,
+        "area_m2": 513.6172721711919,
+        "envelope_short_m": 13.943193373386748,
+        "envelope_long_m": 40.222562896087766,
+        "notes": "Compound outer shell for apartments and Hollywood frontage stores. Small first-floor porch and elevated projecting feature excluded; no courtyard infill.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376642.2357773542,
+              3774279.581144847
+            ],
+            [
+              376655.94476784527,
+              3774279.2938608173
+            ],
+            [
+              376655.88659856765,
+              3774273.1101609673
+            ],
+            [
+              376653.2499674117,
+              3774273.1349162795
+            ],
+            [
+              376653.1610056406,
+              3774258.0715625635
+            ],
+            [
+              376656.06129991217,
+              3774258.04433172
+            ],
+            [
+              376655.93803318247,
+              3774239.334180657
+            ],
+            [
+              376642.0156263324,
+              3774239.359184434
+            ],
+            [
+              376642.2357773542,
+              3774279.581144847
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "n19_store_6731",
+        "label": "S. / 6731",
+        "source_id": "M19N",
+        "source_sheet": "1919_1019",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1019_mapsnap_projected",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 8,
+        "area_m2": 103.19617676595226,
+        "envelope_short_m": 5.484434522804804,
+        "envelope_long_m": 18.921803585719317,
+        "notes": "Narrow store adjacent to McCadden corner compound; rear yellow appendage excluded.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376656.64185593976,
+              3774258.091737687
+            ],
+            [
+              376662.1245572242,
+              3774257.881690231
+            ],
+            [
+              376661.9480606981,
+              3774239.1191821387
+            ],
+            [
+              376656.464365067,
+              3774239.2235253234
+            ],
+            [
+              376656.64185593976,
+              3774258.091737687
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "n19_printing_store_row",
+        "label": "S. / Printing / Elec. Power / 6723 / 6721",
+        "source_id": "M19N",
+        "source_sheet": "1919_1019",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1019_mapsnap_projected",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 8,
+        "area_m2": 201.3529551010579,
+        "envelope_short_m": 7.9621679548872635,
+        "envelope_long_m": 25.476344784721732,
+        "notes": "Row of small units traced as one outer shell; interior partition lines omitted.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376674.2639661026,
+              3774264.533384242
+            ],
+            [
+              376682.225597847,
+              3774264.352918928
+            ],
+            [
+              376682.0934142496,
+              3774239.08860796
+            ],
+            [
+              376674.1825264351,
+              3774239.0571696255
+            ],
+            [
+              376674.2639661026,
+              3774264.533384242
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "s19_corner_apartments",
+        "label": "4B / TOBERMAN BLDG / 6784-6780",
+        "source_id": "M19S",
+        "source_sheet": "1919_1048",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1048_independent_affine",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 10,
+        "area_m2": 511.3276055129245,
+        "envelope_short_m": 21.980696694052313,
+        "envelope_long_m": 23.526631539687514,
+        "notes": "Earlier four-story corner; superseded by documented1935 conversion. Never use as1939 mass.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376527.1869812633,
+              3774209.24243654
+            ],
+            [
+              376549.0146800206,
+              3774209.147997136
+            ],
+            [
+              376548.9331432799,
+              3774185.6214981717
+            ],
+            [
+              376526.9542392264,
+              3774186.0833801124
+            ],
+            [
+              376527.1869812633,
+              3774209.24243654
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "s19_west_shops",
+        "label": "S. / 6778-6768",
+        "source_id": "M19S",
+        "source_sheet": "1919_1048",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1048_independent_affine",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 10,
+        "area_m2": 519.1978481477126,
+        "envelope_short_m": 21.82799409131985,
+        "envelope_long_m": 24.103030578698963,
+        "notes": "Outer retail envelope; no interior partitions modeled.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376549.0146800206,
+              3774209.147997136
+            ],
+            [
+              376570.8427891462,
+              3774209.1059542904
+            ],
+            [
+              376570.7053790641,
+              3774185.0033153985
+            ],
+            [
+              376548.9331432799,
+              3774185.6214981717
+            ],
+            [
+              376549.0146800206,
+              3774209.147997136
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "s19_hollywood_theatre",
+        "label": "MOVING PICTURES / 6766-6764-6762",
+        "source_id": "M19S",
+        "source_sheet": "1919_1048",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1048_independent_affine",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 10,
+        "area_m2": 567.0194284804165,
+        "envelope_short_m": 14.380769134266302,
+        "envelope_long_m": 39.560467866715044,
+        "notes": "Earlier theatre envelope; revised rear differs. No assumption of identical rear wall in1939.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376570.8427891462,
+              3774209.1059542904
+            ],
+            [
+              376585.22380104865,
+              3774209.0961319474
+            ],
+            [
+              376584.9653323467,
+              3774169.536508444
+            ],
+            [
+              376570.58637228527,
+              3774169.8083135774
+            ],
+            [
+              376570.8427891462,
+              3774209.1059542904
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "s19_middle_shops",
+        "label": "S. / 6760-6756",
+        "source_id": "M19S",
+        "source_sheet": "1919_1048",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1048_independent_affine",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 10,
+        "area_m2": 457.156277352944,
+        "envelope_short_m": 19.413748798309825,
+        "envelope_long_m": 23.631448186468333,
+        "notes": "Outer envelope only; internal light-well voids not represented as occupied floor.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376585.22380104865,
+              3774209.0961319474
+            ],
+            [
+              376604.6367923835,
+              3774208.9073433145
+            ],
+            [
+              376604.4525370604,
+              3774185.381288771
+            ],
+            [
+              376585.09008428035,
+              3774185.465062077
+            ],
+            [
+              376585.22380104865,
+              3774209.0961319474
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "s19_stores_6754",
+        "label": "S. / 6754-6750",
+        "source_id": "M19S",
+        "source_sheet": "1919_1048",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1048_independent_affine",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 10,
+        "area_m2": 393.9817360844463,
+        "envelope_short_m": 18.078528643934987,
+        "envelope_long_m": 21.91340481908992,
+        "notes": "Source-state outline, datecontinuity unresolved.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376604.6367923835,
+              3774208.9073433145
+            ],
+            [
+              376622.7156732519,
+              3774208.8815218257
+            ],
+            [
+              376622.49319042015,
+              3774187.0323793483
+            ],
+            [
+              376604.4660792111,
+              3774187.110375185
+            ],
+            [
+              376604.6367923835,
+              3774208.9073433145
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "s19_golden_hotel_envelope",
+        "label": "HOTEL GLIDDEN / S.",
+        "source_id": "M19S",
+        "source_sheet": "1919_1048",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1048_independent_affine",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 10,
+        "area_m2": 1060.4697825573385,
+        "envelope_short_m": 25.11477416730486,
+        "envelope_long_m": 42.42575122602284,
+        "notes": "Outer envelope only; courtyard/light-well voids not digitized. Comparison, not a solid1939 extrusion. Transcription corrected after enlarged native-source inspection: HOTEL GLIDDEN, 70 ROOMS. The legacy golden ID is retained for traceability and is not a tenant label.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376630.2650786892,
+              3774208.7964603445
+            ],
+            [
+              376655.2774638688,
+              3774208.7406404563
+            ],
+            [
+              376654.9458863609,
+              3774166.404221589
+            ],
+            [
+              376629.83119296713,
+              3774166.5128824557
+            ],
+            [
+              376630.2650786892,
+              3774208.7964603445
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "feature_id": "s19_christie_site_repair",
+        "label": "ELEC. MOTOR CO. / REPAIR SHOP / ROOMS",
+        "source_id": "M19S",
+        "source_sheet": "1919_1048",
+        "source_date": "1919",
+        "target_date": "1939-01",
+        "target_status": "comparison_only",
+        "xy_status": "map_derived_provisional",
+        "height_status": "not_measured",
+        "transform_id": "1919_1048_independent_affine",
+        "position_allowance_m": 5.0,
+        "trace_tolerance_px": 10,
+        "area_m2": 549.6844420079142,
+        "envelope_short_m": 12.634365493489895,
+        "envelope_long_m": 43.70027979789302,
+        "notes": "Earlier Christie site; hotel construction postdates this state.",
+        "source_url": "https://www.loc.gov/item/sanborn00656_021/"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              376655.2774638688,
+              3774208.7406404563
+            ],
+            [
+              376667.9118495024,
+              3774208.6859767074
+            ],
+            [
+              376667.51824313006,
+              3774164.9874695423
+            ],
+            [
+              376654.9368582604,
+              3774165.251497313
+            ],
+            [
+              376655.2774638688,
+              3774208.7406404563
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1712 @@
+{
+  "review_schema_version": 1,
+  "scene_id": "highland_sanborn_review",
+  "target_date": "1939-01",
+  "base_scene_sha256": "3f0223cb4fd44730641f72b3aa261616ea9e9a13b66474b5b305151225a77555",
+  "coordinate_system": {
+    "geographic_origin": {
+      "longitude": -118.338695,
+      "latitude": 34.101545
+    },
+    "projected_crs": "EPSG:32611",
+    "local_axes": "X=grid east,Y=grid north,Z=up",
+    "units": "metres",
+    "origin_status": "approximate modern intersection anchor from G01",
+    "elevation_status": "synthetic flat ground; elevation datum not established"
+  },
+  "bounds_m": [
+    -70,
+    -95,
+    245,
+    100
+  ],
+  "remove_feature_ids": [
+    "road_highland",
+    "road_hollywood_w",
+    "road_hollywood_e",
+    "sidewalk_ne",
+    "sidewalk_se",
+    "sidewalk_nw",
+    "sidewalk_sw",
+    "sidewalk_n_e",
+    "sidewalk_n_w",
+    "sidewalk_s_e",
+    "sidewalk_s_w",
+    "bank_base",
+    "bank_tower",
+    "bank_crown",
+    "mass_n02",
+    "mass_n03",
+    "mass_n04",
+    "mass_n05",
+    "mass_s01",
+    "mass_s02",
+    "mass_s03",
+    "mass_s04",
+    "mass_nw",
+    "mass_sw"
+  ],
+  "features": [
+    {
+      "id": "n50_bank_ground",
+      "name": "First National Bank: provisional ground envelope",
+      "kind": "landmark",
+      "footprint_local_m": [
+        [
+          14.0926,
+          48.29634
+        ],
+        [
+          36.36511,
+          47.84834
+        ],
+        [
+          35.63634,
+          13.71852
+        ],
+        [
+          17.02362,
+          14.09218
+        ],
+        [
+          12.9675,
+          17.81132
+        ],
+        [
+          14.0926,
+          48.29634
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 24.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "M50N",
+        "H01",
+        "P01"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Ground outer shell only, including southwest chamfer. Internal octagonal/tower divisions and stepped elevations are not adopted as separate upper geometry. JAN.1938 is a local construction/fire-equipment annotation, not a whole-sheet date. Height is an unmeasured review extrusion, not 1939 architectural evidence.",
+      "color_rgb": [
+        0.66,
+        0.46,
+        0.3
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "n50_toberman_west",
+      "name": "Western commercial group: provisional",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          62.67536,
+          49.30097
+        ],
+        [
+          85.94101,
+          48.79488
+        ],
+        [
+          85.56193,
+          11.95718
+        ],
+        [
+          61.9838,
+          12.67331
+        ],
+        [
+          62.67536,
+          49.30097
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 8.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "M50N",
+        "H01",
+        "P01"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "West component of continuous commercial frontage; source prints1912. Label is transcribed without resolving its discrepancy with the earlier sheet or treating all later partitions as original. Height is an unmeasured review extrusion, not 1939 architectural evidence.",
+      "color_rgb": [
+        0.64,
+        0.52,
+        0.37
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "n50_toberman_east",
+      "name": "Toberman commercial group: provisional",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          85.94101,
+          48.79488
+        ],
+        [
+          109.88609,
+          48.23262
+        ],
+        [
+          108.92933,
+          10.98216
+        ],
+        [
+          85.56193,
+          11.95718
+        ],
+        [
+          85.94101,
+          48.79488
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 8.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "M50N",
+        "H01",
+        "P01"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Eastern named Toberman outer shell. Four-story map annotation is not converted to a metric height. Modern later upper additions must not be carried into1939. Height is an unmeasured review extrusion, not 1939 architectural evidence.",
+      "color_rgb": [
+        0.69,
+        0.58,
+        0.42
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "s50_bank_southeast",
+      "name": "Bank of America: low 1935 conversion",
+      "kind": "landmark",
+      "footprint_local_m": [
+        [
+          13.16311,
+          -15.11113
+        ],
+        [
+          31.28395,
+          -14.89119
+        ],
+        [
+          31.02964,
+          -39.97548
+        ],
+        [
+          12.02749,
+          -39.9788
+        ],
+        [
+          13.16311,
+          -15.11113
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 5.5,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "M50S",
+        "P01",
+        "H01"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1048_independent_affine",
+      "uncertainty_m": 5.0,
+      "notes": "1935 low-bank identity corroborated byP01;1950shell transferred provisionally, full1939extent not established. Height is an unmeasured review extrusion, not 1939 architectural evidence.",
+      "color_rgb": [
+        0.69,
+        0.62,
+        0.46
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "s50_hollywood_theatre",
+      "name": "Hollywood Theatre: rear extent unresolved",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          52.00089,
+          -14.63989
+        ],
+        [
+          66.58955,
+          -14.70559
+        ],
+        [
+          66.3109,
+          -61.15759
+        ],
+        [
+          51.15336,
+          -60.72067
+        ],
+        [
+          52.00089,
+          -14.63989
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 7.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "M50S",
+        "P01",
+        "H03"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1048_independent_affine",
+      "uncertainty_m": 5.0,
+      "notes": "Theatre identity pre1939 corroboratedP01,H03;sourceaddress6764 vsinventory6766. Rear extends beyond1919outline and timing is unresolved. EntireXY provisional. Height is an unmeasured review extrusion, not 1939 architectural evidence.",
+      "color_rgb": [
+        0.63,
+        0.42,
+        0.32
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "s50_millers_envelope",
+      "name": "6740 commercial shell: provisional",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          104.54507,
+          -14.17483
+        ],
+        [
+          113.05927,
+          -14.24374
+        ],
+        [
+          112.49268,
+          -56.76548
+        ],
+        [
+          104.18772,
+          -56.4364
+        ],
+        [
+          104.54507,
+          -14.17483
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 9.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "M50S",
+        "P01"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1048_independent_affine",
+      "uncertainty_m": 5.0,
+      "notes": "1933remodel at6740 documentedP01;groundshell/datecontinuity provisional; rear relationship to hotel unresolved. Height is an unmeasured review extrusion, not 1939 architectural evidence.",
+      "color_rgb": [
+        0.58,
+        0.49,
+        0.36
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "s50_christie_hotel",
+      "name": "Hotel Christie: provisional shell",
+      "kind": "landmark",
+      "footprint_local_m": [
+        [
+          137.14571,
+          -14.85767
+        ],
+        [
+          149.24211,
+          -14.95557
+        ],
+        [
+          149.76104,
+          -58.27168
+        ],
+        [
+          136.36738,
+          -58.05853
+        ],
+        [
+          137.14571,
+          -14.85767
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 30.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "M50S",
+        "P01",
+        "H01",
+        "PHWIDEN"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1048_independent_affine",
+      "uncertainty_m": 5.0,
+      "notes": "Use targetnameChristie from1937H01/PHWIDEN;Drakeexcluded. Nine-story/basementmapnotation vsinventoryeightstories unresolved. Literal1924labelnot assumeddate. Footprint/date/metricheightprovisional. Height is an unmeasured review extrusion, not 1939 architectural evidence.",
+      "color_rgb": [
+        0.64,
+        0.59,
+        0.46
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "n50_intermediate_factory_stores",
+      "name": "CORSET MFG / S. / ENTR. / 6773 / 6771-69 / 6767 / 6765",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          37.09438,
+          73.39255
+        ],
+        [
+          62.24175,
+          72.77092
+        ],
+        [
+          61.67039,
+          12.72725
+        ],
+        [
+          36.3671,
+          13.50593
+        ],
+        [
+          37.09438,
+          73.39255
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 3.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "not_asserted_for_1939",
+      "source_ids": [
+        "M50N"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Full outer shell spans ground storefronts and rear manufacturing area. No footprint/date claim for1939; internal construction/color divisions retained only in raster. Wire comparison extrusion only; no 1939 or height claim.",
+      "color_rgb": [
+        0.22,
+        0.49,
+        0.62
+      ],
+      "collision": false,
+      "comparison_only": true
+    },
+    {
+      "id": "n50_mccadden_east_corner",
+      "name": "REST. / 6747 / 6745 / 1700-12 N.McCadden",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          124.90698,
+          50.5346
+        ],
+        [
+          137.45468,
+          50.24996
+        ],
+        [
+          137.41482,
+          43.64189
+        ],
+        [
+          134.85305,
+          43.70954
+        ],
+        [
+          134.8206,
+          29.66058
+        ],
+        [
+          137.12092,
+          29.59452
+        ],
+        [
+          136.90116,
+          10.49941
+        ],
+        [
+          124.61458,
+          10.73042
+        ],
+        [
+          124.90698,
+          50.5346
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 3.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "not_asserted_for_1939",
+      "source_ids": [
+        "M50N"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Outer shell excludes the unroofed rear recess in the east edge and first-floor projection toward McCadden. No attempt to assign1939 restaurant identity. Wire comparison extrusion only; no 1939 or height claim.",
+      "color_rgb": [
+        0.22,
+        0.49,
+        0.62
+      ],
+      "collision": false,
+      "comparison_only": true
+    },
+    {
+      "id": "n50_store_6743",
+      "name": "S. / 6743",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          137.7684,
+          50.24804
+        ],
+        [
+          145.34661,
+          49.62947
+        ],
+        [
+          144.74457,
+          10.50362
+        ],
+        [
+          137.31946,
+          10.49686
+        ],
+        [
+          137.7684,
+          50.24804
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 3.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "not_asserted_for_1939",
+      "source_ids": [
+        "M50N"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Long store shell east of corner; visible pasteovers preclude a date-continuity assertion. Wire comparison extrusion only; no 1939 or height claim.",
+      "color_rgb": [
+        0.22,
+        0.49,
+        0.62
+      ],
+      "collision": false,
+      "comparison_only": true
+    },
+    {
+      "id": "n50_stores_6739_35",
+      "name": "S. / S. / 6739-35",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          145.22169,
+          28.92072
+        ],
+        [
+          156.51512,
+          28.7478
+        ],
+        [
+          156.45567,
+          10.22408
+        ],
+        [
+          144.74457,
+          10.50362
+        ],
+        [
+          145.22169,
+          28.92072
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 3.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "not_asserted_for_1939",
+      "source_ids": [
+        "M50N"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Outer shell of adjoining one-story frontage units. Wire comparison extrusion only; no 1939 or height claim.",
+      "color_rgb": [
+        0.22,
+        0.49,
+        0.62
+      ],
+      "collision": false,
+      "comparison_only": true
+    },
+    {
+      "id": "n50_stores_6733_31",
+      "name": "S. / 6733 / 6731",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          156.66018,
+          35.45929
+        ],
+        [
+          165.23436,
+          35.25091
+        ],
+        [
+          164.61155,
+          10.01826
+        ],
+        [
+          156.45567,
+          10.22408
+        ],
+        [
+          156.66018,
+          35.45929
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 3.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "not_asserted_for_1939",
+      "source_ids": [
+        "M50N"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Outer shell; later apparent frontage identifiers differ from1919 and are not directly matched by address. Wire comparison extrusion only; no 1939 or height claim.",
+      "color_rgb": [
+        0.22,
+        0.49,
+        0.62
+      ],
+      "collision": false,
+      "comparison_only": true
+    },
+    {
+      "id": "n50_store_6727",
+      "name": "S. / 6727",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          167.43406,
+          27.17224
+        ],
+        [
+          171.98275,
+          27.09248
+        ],
+        [
+          171.51222,
+          9.76805
+        ],
+        [
+          167.01614,
+          9.89953
+        ],
+        [
+          167.43406,
+          27.17224
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 3.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "not_asserted_for_1939",
+      "source_ids": [
+        "M50N"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Narrow frontage store; thin open strip to west preserved. Wire comparison extrusion only; no 1939 or height claim.",
+      "color_rgb": [
+        0.22,
+        0.49,
+        0.62
+      ],
+      "collision": false,
+      "comparison_only": true
+    },
+    {
+      "id": "n50_frontage_6725_21",
+      "name": "STEEL FRAME (REINF.CONC.) / S. / 6725-2-21",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          172.3357,
+          33.59456
+        ],
+        [
+          177.8243,
+          33.30093
+        ],
+        [
+          178.72041,
+          34.49225
+        ],
+        [
+          181.22925,
+          34.32085
+        ],
+        [
+          181.2737,
+          33.01973
+        ],
+        [
+          184.88058,
+          32.84164
+        ],
+        [
+          184.42561,
+          9.42914
+        ],
+        [
+          171.51222,
+          9.76805
+        ],
+        [
+          172.3357,
+          33.59456
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 3.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "not_asserted_for_1939",
+      "source_ids": [
+        "M50N"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Principal outer shell; north attached pink service room omitted as a separately legible addition. Includes source outline step at north. Wire comparison extrusion only; no 1939 or height claim.",
+      "color_rgb": [
+        0.22,
+        0.49,
+        0.62
+      ],
+      "collision": false,
+      "comparison_only": true
+    },
+    {
+      "id": "n50_frontage_6719_17",
+      "name": "REINF.CONC. / S. / 6719-17",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          184.88058,
+          32.84164
+        ],
+        [
+          195.07597,
+          32.67541
+        ],
+        [
+          194.67141,
+          8.9504
+        ],
+        [
+          184.42561,
+          9.42914
+        ],
+        [
+          184.88058,
+          32.84164
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 3.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "not_asserted_for_1939",
+      "source_ids": [
+        "M50N"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Outer building envelope; internal open-to-below/bridge annotations are not a ground-footprint void and are not assigned a height. Wire comparison extrusion only; no 1939 or height claim.",
+      "color_rgb": [
+        0.22,
+        0.49,
+        0.62
+      ],
+      "collision": false,
+      "comparison_only": true
+    },
+    {
+      "id": "n50_frontage_6715_01",
+      "name": "STEEL FRAME (REINF.CONC.) / S. / 6715-11 / 6709-07-05-03 / 6701",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          195.07597,
+          32.67541
+        ],
+        [
+          208.71982,
+          32.07188
+        ],
+        [
+          209.20717,
+          43.51637
+        ],
+        [
+          227.91912,
+          42.25754
+        ],
+        [
+          226.76389,
+          6.77744
+        ],
+        [
+          194.67141,
+          8.9504
+        ],
+        [
+          195.07597,
+          32.67541
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 3.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "not_asserted_for_1939",
+      "source_ids": [
+        "M50N"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1019_mapsnap_projected",
+      "uncertainty_m": 10.0,
+      "notes": "Extended eastern context to LasPalmas; some geometry may lie beyond first150m. Retained only for comparison; no January1939 date inference. Wire comparison extrusion only; no 1939 or height claim.",
+      "color_rgb": [
+        0.22,
+        0.49,
+        0.62
+      ],
+      "collision": false,
+      "comparison_only": true
+    },
+    {
+      "id": "s50_west_shops",
+      "name": "REST. / S. / 6776-6768",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          31.28395,
+          -14.89119
+        ],
+        [
+          52.00089,
+          -14.63989
+        ],
+        [
+          51.28593,
+          -38.62063
+        ],
+        [
+          31.04032,
+          -38.1949
+        ],
+        [
+          31.28395,
+          -14.89119
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 3.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "not_asserted_for_1939",
+      "source_ids": [
+        "M50S"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1048_independent_affine",
+      "uncertainty_m": 5.0,
+      "notes": "Revised shops; no individual1939 tenancy/roofstate asserted. Wire comparison extrusion only; no 1939 or height claim.",
+      "color_rgb": [
+        0.22,
+        0.49,
+        0.62
+      ],
+      "collision": false,
+      "comparison_only": true
+    },
+    {
+      "id": "s50_middle_shops",
+      "name": "S. / REST. / 6762-6756",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          66.58955,
+          -14.70559
+        ],
+        [
+          86.52838,
+          -14.34325
+        ],
+        [
+          86.2813,
+          -38.22302
+        ],
+        [
+          66.45101,
+          -37.80066
+        ],
+        [
+          66.58955,
+          -14.70559
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 3.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "not_asserted_for_1939",
+      "source_ids": [
+        "M50S"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1048_independent_affine",
+      "uncertainty_m": 5.0,
+      "notes": "Outer envelope; open light-well recesses omitted from grossoutline; no solidcandidate. Wire comparison extrusion only; no 1939 or height claim.",
+      "color_rgb": [
+        0.22,
+        0.49,
+        0.62
+      ],
+      "collision": false,
+      "comparison_only": true
+    },
+    {
+      "id": "s50_stores_6754",
+      "name": "S. / 6754-6750",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          86.52838,
+          -14.34325
+        ],
+        [
+          104.54507,
+          -14.17483
+        ],
+        [
+          104.25204,
+          -37.05917
+        ],
+        [
+          86.29072,
+          -36.65193
+        ],
+        [
+          86.52838,
+          -14.34325
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 3.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "not_asserted_for_1939",
+      "source_ids": [
+        "M50S"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1048_independent_affine",
+      "uncertainty_m": 5.0,
+      "notes": "Revised source-state retail envelope only. Wire comparison extrusion only; no 1939 or height claim.",
+      "color_rgb": [
+        0.22,
+        0.49,
+        0.62
+      ],
+      "collision": false,
+      "comparison_only": true
+    },
+    {
+      "id": "s50_hotel_golden_envelope",
+      "name": "O. / S. / 6738-6728",
+      "kind": "mass",
+      "footprint_local_m": [
+        [
+          113.05927,
+          -14.24374
+        ],
+        [
+          137.14571,
+          -14.85767
+        ],
+        [
+          136.37272,
+          -57.16825
+        ],
+        [
+          112.49268,
+          -56.76548
+        ],
+        [
+          113.05927,
+          -14.24374
+        ]
+      ],
+      "base_z_m": 0.0,
+      "height_m": 3.0,
+      "xy_status": "map_derived_provisional",
+      "z_status": "invented_placeholder",
+      "target_date_status": "not_asserted_for_1939",
+      "source_ids": [
+        "M50S"
+      ],
+      "map_states": [
+        "1950-11"
+      ],
+      "transform_id": "1950_1048_independent_affine",
+      "uncertainty_m": 5.0,
+      "notes": "Grossouterenvelope with untracedlight-wells. Comparisononly; not included in1939solidscene. Wire comparison extrusion only; no 1939 or height claim.",
+      "color_rgb": [
+        0.22,
+        0.49,
+        0.62
+      ],
+      "collision": false,
+      "comparison_only": true
+    },
+    {
+      "id": "bank_upper_provisional",
+      "name": "Synthetic bank tower setback",
+      "kind": "landmark",
+      "footprint_local_m": [
+        [
+          17.64702,
+          20.63408
+        ],
+        [
+          31.68559,
+          20.63408
+        ],
+        [
+          31.68559,
+          41.38078
+        ],
+        [
+          17.64702,
+          41.38078
+        ],
+        [
+          17.64702,
+          20.63408
+        ]
+      ],
+      "base_z_m": 24,
+      "height_m": 22,
+      "xy_status": "invented_placeholder",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "H01"
+      ],
+      "map_states": [],
+      "transform_id": "provisional_layout",
+      "uncertainty_m": 10.0,
+      "notes": "Illustrative tower massing; fractional footprint setbacks are invented. The 24/22/6 m vertical stack is inherited from Stage0 and is not measured from Sanborn.",
+      "color_rgb": [
+        0.7,
+        0.55,
+        0.38
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "bank_crown_provisional",
+      "name": "Synthetic bank tower setback",
+      "kind": "landmark",
+      "footprint_local_m": [
+        [
+          19.98678,
+          24.09187
+        ],
+        [
+          29.34583,
+          24.09187
+        ],
+        [
+          29.34583,
+          37.92299
+        ],
+        [
+          19.98678,
+          37.92299
+        ],
+        [
+          19.98678,
+          24.09187
+        ]
+      ],
+      "base_z_m": 46,
+      "height_m": 6,
+      "xy_status": "invented_placeholder",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "H01"
+      ],
+      "map_states": [],
+      "transform_id": "provisional_layout",
+      "uncertainty_m": 10.0,
+      "notes": "Illustrative tower massing; fractional footprint setbacks are invented. The 24/22/6 m vertical stack is inherited from Stage0 and is not measured from Sanborn.",
+      "color_rgb": [
+        0.7,
+        0.55,
+        0.38
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "review_road_hollywood",
+      "name": "Provisional driving surface",
+      "kind": "road",
+      "footprint_local_m": [
+        [
+          -66.1724,
+          -9.13756
+        ],
+        [
+          178.82417,
+          -10.43294
+        ],
+        [
+          178.92992,
+          9.56678
+        ],
+        [
+          -66.06666,
+          10.86216
+        ],
+        [
+          -66.1724,
+          -9.13756
+        ]
+      ],
+      "base_z_m": -0.24,
+      "height_m": 0.24,
+      "xy_status": "invented_placeholder",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "HWIDEN",
+        "PHWIDEN",
+        "M19S",
+        "M50S",
+        "LA_CITY"
+      ],
+      "map_states": [],
+      "transform_id": "provisional_layout",
+      "uncertainty_m": 5.0,
+      "notes": "The nominal 100 ft / 30.48 m reservation is documented. The 20 m carriageway and 5.24 m sidewalk per side are development placeholders. The axis follows modern City nodes. Side streets and corner returns are incomplete; curb positions and grade are not surveyed.",
+      "color_rgb": [
+        0.19,
+        0.22,
+        0.23
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "review_road_highland_south",
+      "name": "Provisional driving surface",
+      "kind": "road",
+      "footprint_local_m": [
+        [
+          -11.59615,
+          -89.42724
+        ],
+        [
+          8.40357,
+          -89.53299
+        ],
+        [
+          8.82655,
+          -9.5341
+        ],
+        [
+          -11.17317,
+          -9.42836
+        ],
+        [
+          -11.59615,
+          -89.42724
+        ]
+      ],
+      "base_z_m": -0.24,
+      "height_m": 0.24,
+      "xy_status": "invented_placeholder",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "HWIDEN",
+        "PHWIDEN",
+        "M19S",
+        "M50S",
+        "LA_CITY"
+      ],
+      "map_states": [],
+      "transform_id": "provisional_layout",
+      "uncertainty_m": 5.0,
+      "notes": "The nominal 100 ft / 30.48 m reservation is documented. The 20 m carriageway and 5.24 m sidewalk per side are development placeholders. The axis follows modern City nodes. Side streets and corner returns are incomplete; curb positions and grade are not surveyed.",
+      "color_rgb": [
+        0.19,
+        0.22,
+        0.23
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "review_road_highland_north",
+      "name": "Provisional driving surface",
+      "kind": "road",
+      "footprint_local_m": [
+        [
+          -11.06743,
+          10.57136
+        ],
+        [
+          8.93229,
+          10.46562
+        ],
+        [
+          9.36585,
+          92.46447
+        ],
+        [
+          -10.63387,
+          92.57022
+        ],
+        [
+          -11.06743,
+          10.57136
+        ]
+      ],
+      "base_z_m": -0.24,
+      "height_m": 0.24,
+      "xy_status": "invented_placeholder",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "HWIDEN",
+        "PHWIDEN",
+        "M19S",
+        "M50S",
+        "LA_CITY"
+      ],
+      "map_states": [],
+      "transform_id": "provisional_layout",
+      "uncertainty_m": 5.0,
+      "notes": "The nominal 100 ft / 30.48 m reservation is documented. The 20 m carriageway and 5.24 m sidewalk per side are development placeholders. The axis follows modern City nodes. Side streets and corner returns are incomplete; curb positions and grade are not surveyed.",
+      "color_rgb": [
+        0.19,
+        0.22,
+        0.23
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "review_sidewalk_hwood_-1_west",
+      "name": "Provisional sidewalk division",
+      "kind": "sidewalk",
+      "footprint_local_m": [
+        [
+          -66.20011,
+          -14.37749
+        ],
+        [
+          -16.4408,
+          -14.64058
+        ],
+        [
+          -16.4131,
+          -9.40065
+        ],
+        [
+          -66.1724,
+          -9.13756
+        ],
+        [
+          -66.20011,
+          -14.37749
+        ]
+      ],
+      "base_z_m": 0,
+      "height_m": 0.16,
+      "xy_status": "invented_placeholder",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "HWIDEN",
+        "PHWIDEN",
+        "M19S",
+        "M50S",
+        "LA_CITY"
+      ],
+      "map_states": [],
+      "transform_id": "provisional_layout",
+      "uncertainty_m": 5.0,
+      "notes": "The nominal 100 ft / 30.48 m reservation is documented. The 20 m carriageway and 5.24 m sidewalk per side are development placeholders. The axis follows modern City nodes. Side streets and corner returns are incomplete; curb positions and grade are not surveyed.",
+      "color_rgb": [
+        0.55,
+        0.54,
+        0.49
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "review_sidewalk_hwood_-1_east",
+      "name": "Provisional sidewalk division",
+      "kind": "sidewalk",
+      "footprint_local_m": [
+        [
+          14.03877,
+          -14.80174
+        ],
+        [
+          178.79647,
+          -15.67286
+        ],
+        [
+          178.82417,
+          -10.43294
+        ],
+        [
+          14.06647,
+          -9.56181
+        ],
+        [
+          14.03877,
+          -14.80174
+        ]
+      ],
+      "base_z_m": 0,
+      "height_m": 0.16,
+      "xy_status": "invented_placeholder",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "HWIDEN",
+        "PHWIDEN",
+        "M19S",
+        "M50S",
+        "LA_CITY"
+      ],
+      "map_states": [],
+      "transform_id": "provisional_layout",
+      "uncertainty_m": 5.0,
+      "notes": "The nominal 100 ft / 30.48 m reservation is documented. The 20 m carriageway and 5.24 m sidewalk per side are development placeholders. The axis follows modern City nodes. Side streets and corner returns are incomplete; curb positions and grade are not surveyed.",
+      "color_rgb": [
+        0.55,
+        0.54,
+        0.49
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "review_sidewalk_highland_-1_south",
+      "name": "Provisional sidewalk division",
+      "kind": "sidewalk",
+      "footprint_local_m": [
+        [
+          -16.83608,
+          -89.39954
+        ],
+        [
+          -11.59615,
+          -89.42724
+        ],
+        [
+          -11.20088,
+          -14.66829
+        ],
+        [
+          -16.4408,
+          -14.64058
+        ],
+        [
+          -16.83608,
+          -89.39954
+        ]
+      ],
+      "base_z_m": 0,
+      "height_m": 0.16,
+      "xy_status": "invented_placeholder",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "HWIDEN",
+        "PHWIDEN",
+        "M19S",
+        "M50S",
+        "LA_CITY"
+      ],
+      "map_states": [],
+      "transform_id": "provisional_layout",
+      "uncertainty_m": 5.0,
+      "notes": "The nominal 100 ft / 30.48 m reservation is documented. The 20 m carriageway and 5.24 m sidewalk per side are development placeholders. The axis follows modern City nodes. Side streets and corner returns are incomplete; curb positions and grade are not surveyed.",
+      "color_rgb": [
+        0.55,
+        0.54,
+        0.49
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "review_sidewalk_highland_-1_north",
+      "name": "Provisional sidewalk division",
+      "kind": "sidewalk",
+      "footprint_local_m": [
+        [
+          -16.27965,
+          15.83899
+        ],
+        [
+          -11.03972,
+          15.81129
+        ],
+        [
+          -10.63387,
+          92.57022
+        ],
+        [
+          -15.8738,
+          92.59792
+        ],
+        [
+          -16.27965,
+          15.83899
+        ]
+      ],
+      "base_z_m": 0,
+      "height_m": 0.16,
+      "xy_status": "invented_placeholder",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "HWIDEN",
+        "PHWIDEN",
+        "M19S",
+        "M50S",
+        "LA_CITY"
+      ],
+      "map_states": [],
+      "transform_id": "provisional_layout",
+      "uncertainty_m": 5.0,
+      "notes": "The nominal 100 ft / 30.48 m reservation is documented. The 20 m carriageway and 5.24 m sidewalk per side are development placeholders. The axis follows modern City nodes. Side streets and corner returns are incomplete; curb positions and grade are not surveyed.",
+      "color_rgb": [
+        0.55,
+        0.54,
+        0.49
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "review_sidewalk_hwood_1_west",
+      "name": "Provisional sidewalk division",
+      "kind": "sidewalk",
+      "footprint_local_m": [
+        [
+          -66.06666,
+          10.86216
+        ],
+        [
+          -16.30735,
+          10.59907
+        ],
+        [
+          -16.27965,
+          15.83899
+        ],
+        [
+          -66.03895,
+          16.10209
+        ],
+        [
+          -66.06666,
+          10.86216
+        ]
+      ],
+      "base_z_m": 0,
+      "height_m": 0.16,
+      "xy_status": "invented_placeholder",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "HWIDEN",
+        "PHWIDEN",
+        "M19S",
+        "M50S",
+        "LA_CITY"
+      ],
+      "map_states": [],
+      "transform_id": "provisional_layout",
+      "uncertainty_m": 5.0,
+      "notes": "The nominal 100 ft / 30.48 m reservation is documented. The 20 m carriageway and 5.24 m sidewalk per side are development placeholders. The axis follows modern City nodes. Side streets and corner returns are incomplete; curb positions and grade are not surveyed.",
+      "color_rgb": [
+        0.55,
+        0.54,
+        0.49
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "review_sidewalk_hwood_1_east",
+      "name": "Provisional sidewalk division",
+      "kind": "sidewalk",
+      "footprint_local_m": [
+        [
+          14.17222,
+          10.43791
+        ],
+        [
+          178.92992,
+          9.56678
+        ],
+        [
+          178.95762,
+          14.80671
+        ],
+        [
+          14.19992,
+          15.67784
+        ],
+        [
+          14.17222,
+          10.43791
+        ]
+      ],
+      "base_z_m": 0,
+      "height_m": 0.16,
+      "xy_status": "invented_placeholder",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "HWIDEN",
+        "PHWIDEN",
+        "M19S",
+        "M50S",
+        "LA_CITY"
+      ],
+      "map_states": [],
+      "transform_id": "provisional_layout",
+      "uncertainty_m": 5.0,
+      "notes": "The nominal 100 ft / 30.48 m reservation is documented. The 20 m carriageway and 5.24 m sidewalk per side are development placeholders. The axis follows modern City nodes. Side streets and corner returns are incomplete; curb positions and grade are not surveyed.",
+      "color_rgb": [
+        0.55,
+        0.54,
+        0.49
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "review_sidewalk_highland_1_south",
+      "name": "Provisional sidewalk division",
+      "kind": "sidewalk",
+      "footprint_local_m": [
+        [
+          8.40357,
+          -89.53299
+        ],
+        [
+          13.64349,
+          -89.56069
+        ],
+        [
+          14.03877,
+          -14.80174
+        ],
+        [
+          8.79884,
+          -14.77403
+        ],
+        [
+          8.40357,
+          -89.53299
+        ]
+      ],
+      "base_z_m": 0,
+      "height_m": 0.16,
+      "xy_status": "invented_placeholder",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "HWIDEN",
+        "PHWIDEN",
+        "M19S",
+        "M50S",
+        "LA_CITY"
+      ],
+      "map_states": [],
+      "transform_id": "provisional_layout",
+      "uncertainty_m": 5.0,
+      "notes": "The nominal 100 ft / 30.48 m reservation is documented. The 20 m carriageway and 5.24 m sidewalk per side are development placeholders. The axis follows modern City nodes. Side streets and corner returns are incomplete; curb positions and grade are not surveyed.",
+      "color_rgb": [
+        0.55,
+        0.54,
+        0.49
+      ],
+      "collision": true,
+      "comparison_only": false
+    },
+    {
+      "id": "review_sidewalk_highland_1_north",
+      "name": "Provisional sidewalk division",
+      "kind": "sidewalk",
+      "footprint_local_m": [
+        [
+          8.96,
+          15.70554
+        ],
+        [
+          14.19992,
+          15.67784
+        ],
+        [
+          14.60577,
+          92.43676
+        ],
+        [
+          9.36585,
+          92.46447
+        ],
+        [
+          8.96,
+          15.70554
+        ]
+      ],
+      "base_z_m": 0,
+      "height_m": 0.16,
+      "xy_status": "invented_placeholder",
+      "z_status": "invented_placeholder",
+      "target_date_status": "inferred_for_1939",
+      "source_ids": [
+        "HWIDEN",
+        "PHWIDEN",
+        "M19S",
+        "M50S",
+        "LA_CITY"
+      ],
+      "map_states": [],
+      "transform_id": "provisional_layout",
+      "uncertainty_m": 5.0,
+      "notes": "The nominal 100 ft / 30.48 m reservation is documented. The 20 m carriageway and 5.24 m sidewalk per side are development placeholders. The axis follows modern City nodes. Side streets and corner returns are incomplete; curb positions and grade are not surveyed.",
+      "color_rgb": [
+        0.55,
+        0.54,
+        0.49
+      ],
+      "collision": true,
+      "comparison_only": false
+    }
+  ],
+  "notes": "Review candidate only. Seven building shells use provisional map XY with evidence of their identity before January 1939. The 1950 northern sheet has 7.3 m RMS error against independent map checks and a 10 m working review allowance, not a guaranteed bound. Diagnostics from three vertices on one modern bank parcel show closer local agreement but do not prove historical correspondence. Metric Z, tower setbacks, and carriageway/sidewalk division remain synthetic. The 1919/1950 maps are source states, not 1939 snapshots. Canonical Stage0 and Unreal bytes are unchanged."
+}

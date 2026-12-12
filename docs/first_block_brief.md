@@ -1,5 +1,12 @@
 # First-block brief — Highland
 
+**12 December review update:** the original Stage 0 brief below remains the
+baseline. A separate [Sanborn review](../research/sanborn_highland/README.md)
+now provides source-tracked QGIS geometry, independent control results and a
+provisional January 1939 scene patch. Its [validation](validation_sanborn_2026-12-12.md)
+supersedes the baseline's statement that no historical georeferencing exists;
+it does not promote the review geometry into the canonical Unreal scene.
+
 ## Purpose
 
 Validate a source-tracked QGIS → Blender → Unreal workflow using one intersection
