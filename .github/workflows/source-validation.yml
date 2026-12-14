@@ -1,0 +1,26 @@
+name: Source contracts (not Unreal compilation)
+on:
+  push:
+    branches:
+      - main
+      - "feat/**"
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Python scene and integration tests
+        run: python -m unittest discover -s tests -v
+      - name: Validate canonical prototype
+        run: python tools/build.py --validate-only
+      - name: Offline Unreal source preflight
+        run: python tools/check_unreal_source.py
+      - run: echo "Source-only CI passed. Unreal Editor, gameplay and packaging NOT tested."
