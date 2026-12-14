@@ -1,0 +1,27 @@
+name: Manual Unreal first-playable (self-hosted Windows)
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  unreal:
+    # Requires a Windows self-hosted runner with licensed UE5 and a C++ compiler.
+    # Configure UE_ENGINE_ROOT on the runner; hosted GitHub machines lack UE.
+    runs-on: [self-hosted, Windows, unreal-engine]
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compile and package
+        shell: pwsh
+        run: ./unreal/scripts/first_playable.ps1
+      - name: Upload diagnostics
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: first-playable-diagnostics
+          path: |
+            unreal/Saved/FirstPlayable/**
+            unreal/Saved/Logs/**
+          if-no-files-found: ignore
+      # A packaged EXE is intentionally not published as a verified playable
+      # prototype until an actual human or instrumented gameplay test passes.
